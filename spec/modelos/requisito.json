@@ -1,0 +1,43 @@
+{
+  "id": "REQ-001",
+  "tipo": "funcional | não funcional | regra de negócio | conteúdo | integração | restrição",
+  "enunciado": "Um requisito por registro, em linguagem compreensível",
+  "papel": "Quem usa ou é afetado",
+  "necessidade": "Qual tarefa ou resultado atende",
+  "origem": {
+    "tipo": "resposta | documento | observação | hipótese",
+    "referencia": "identificador exato",
+    "data": "AAAA-MM-DD"
+  },
+  "estado": "proposto | esclarecido | em conflito | pendente | substituído",
+  "prioridade": {
+    "classe": "essencial | posterior | fora do escopo",
+    "motivo": "consequência da inclusão ou exclusão"
+  },
+  "condicoes": [],
+  "dados": [],
+  "permissoes": [],
+  "estadosAplicaveis": [],
+  "dependencias": [],
+  "aceite": [
+    {
+      "contexto": "estado e dados iniciais",
+      "acao": "evento",
+      "resultado": "efeito observável",
+      "metodo": "como conferir",
+      "estadoDaVerificacao": "planejada | executada | não disponível",
+      "evidencia": null
+    }
+  ],
+  "medida": {
+    "linhaDeBase": null,
+    "meta": null,
+    "contexto": null,
+    "metodo": null,
+    "responsavel": null
+  },
+  "regrasRelacionadas": [],
+  "decisoesRelacionadas": [],
+  "pendencias": [],
+  "impactoDeMudanca": []
+}

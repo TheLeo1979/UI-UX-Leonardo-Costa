@@ -1,21 +1,21 @@
-# Plano de construção
+# Plano de desenvolvimento
 
-## Preparado nesta etapa
+## Definido
 
-- Pesquisa documentada de Samux e Ale, com lacunas identificadas.
-- Análise estrutural e consultas experimentais da base recebida.
-- Entrevista obrigatória com dez blocos e aprofundamentos por aplicação.
-- Quinze famílias de regras, contratos de requisito e de regra, rastreabilidade e critérios de prontidão.
-- Prévia de engenharia de software e recomendações adicionais de pesquisa/avaliação de UX.
+- Identidade do produto e contrato operacional.
+- Entrevista obrigatória, aprofundamentos e critérios de prontidão.
+- Regras de UX/UI e contratos de requisito e de regra.
+- Processo de engenharia, pesquisa e avaliação.
+- Objetivos de portabilidade e critérios de qualidade.
 
-## Implementação pendente
+## Próximas entregas
 
-1. Consolidar as propostas de engenharia e UX no contrato operacional.
-2. Desdobrar e revisar as regras específicas dos aprendizados recuperados, registrando fonte, condição, obrigação e verificação.
-3. Construir o núcleo SKILL.md, referências e fluxo de entrevista com persistência e retomada.
-4. Implementar busca PT/EN e integrações com catálogos, tokens e stack, preservando procedência e licenças.
-5. Gerar os pacotes por plataforma e a edição compacta em texto.
-6. Executar avaliação comparativa de entrevista, decisões, artefatos e implementação.
-7. Validar compatibilidade e só então publicar uma versão instalável com capacidades demonstradas.
+1. Implementar o núcleo instalável e o fluxo de entrevista.
+2. Consolidar a biblioteca de regras e seu mecanismo de seleção e verificação.
+3. Implementar persistência, retomada e gestão de mudanças.
+4. Integrar busca, catálogos e recursos de implementação conforme a necessidade.
+5. Gerar pacotes por plataforma e a edição compacta em texto.
+6. Avaliar entrevistas, decisões, artefatos e código em casos equivalentes.
+7. Validar os alvos de compatibilidade e preparar a primeira versão instalável.
 
-As etapas não estão concluídas por estarem listadas. A primeira publicação registra o trabalho existente e não anuncia uma versão final.
+Cada entrega terá critérios verificáveis. A documentação atual não significa que o software já foi implementado.

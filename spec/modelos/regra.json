@@ -1,0 +1,30 @@
+{
+  "id": "UX-R-0001",
+  "familia": "R01–R15",
+  "obrigacao": "Comportamento exigido em linguagem verificável",
+  "ativacao": {
+    "quando": [],
+    "dadosNecessarios": [],
+    "plataformas": []
+  },
+  "fundamento": "critério técnico | requisito do projeto | princípio de experiência | decisão documentada",
+  "parametrosDeExemplo": {},
+  "aplicacao": {
+    "procedimento": [],
+    "resultadoEsperado": "efeito observável"
+  },
+  "verificacao": {
+    "metodo": "como conferir",
+    "evidenciaExigida": "artefato ou observação",
+    "limite": "o que esse método não demonstra"
+  },
+  "conflitosConhecidos": [],
+  "excecao": {
+    "motivo": null,
+    "regraAlternativa": null,
+    "decisaoRelacionada": null
+  },
+  "estadoDeCuradoria": "proposta | revisada | avaliada em caso",
+  "estadoNoProjeto": "não avaliada | aplicada e verificada | aplicada com verificação pendente | não aplicável com motivo | conflito explícito a resolver",
+  "justificativa": "Por que esta obrigação atende ao contexto do projeto"
+}

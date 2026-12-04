@@ -1,0 +1,28 @@
+{
+  "produto": "UI | UX - Leonardo Costa",
+  "tipo": "critérios de aceitação, ainda sem resultado de execução",
+  "criterios": [
+    "entrevista aproveita respostas existentes",
+    "perguntas esclarecem lacunas relevantes",
+    "contradições são identificadas",
+    "requisitos possuem aceite observável",
+    "decisões centrais são rastreáveis",
+    "estados e recuperação são especificados",
+    "identidade e arquitetura existentes são respeitadas",
+    "aplicação das regras é registrada",
+    "verificação distingue execução e pendência",
+    "compatibilidade é demonstrada por ambiente"
+  ],
+  "casos": [
+    "brief incompleto",
+    "brief já completo",
+    "regras de gravação contraditórias",
+    "lista vazia e filtro sem resultados",
+    "retorno de detalhe com contexto",
+    "fila com prioridade e dado antigo",
+    "sistema existente",
+    "IA sem execução",
+    "mudança de escopo",
+    "foco durante carregamento"
+  ]
+}

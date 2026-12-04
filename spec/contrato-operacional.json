@@ -1,20 +1,7 @@
 {
-  "versao": 3,
-  "natureza": "Requisito obrigatório da futura skill, revisado por instrução do usuário em 03/12/2026.",
-  "regraCentral": "Aplicar o conhecimento extraído e documentado como regras operacionais obrigatórias. Cada regra deve indicar a condição que a aciona, a ação exigida, a verificação e a fonte. Condição de aplicação não torna a regra opcional: quando a condição ocorrer, executar e conferir.",
-  "coberturaDoConhecimento": {
-    "escopo": "Todo ensinamento efetivamente recuperado dos estudos Samux/Ale e todo recurso preservado da base recebida deve ser rastreado na construção.",
-    "destinos": [
-      "regra obrigatória",
-      "regra obrigatória condicionada ao contexto",
-      "parâmetro de exemplo ligado a uma regra",
-      "recurso cuja seleção segue regra",
-      "conteúdo sem ensinamento, com motivo registrado",
-      "trecho incompleto, com lacuna registrada"
-    ],
-    "criterio": "Nenhum ensinamento acessível pode desaparecer silenciosamente. A matriz de rastreabilidade deve ligar cada unidade de aprendizado a um destino e, quando houver ensinamento, a um identificador de regra.",
-    "limite": "Não converter fala não recuperada em regra inventada. Não atribuir ao autor uma síntese criada por nós. A exigência de regras não transforma preferência visual, promoção ou parâmetro de exemplo em norma universal."
-  },
+  "versao": "0.1.0-especificacao",
+  "natureza": "Contrato de comportamento do produto: levantamento de requisitos, experiência, interface e engenharia de front-end.",
+  "regraCentral": "Aplicar as regras operacionais pertinentes ao contexto do projeto. Cada regra deve ter condição de aplicação, obrigação, justificativa e verificação. Registrar conflitos, exceções e pendências; não declarar execução sem evidência.",
   "entrevista": {
     "obrigatoria": true,
     "inicio": "Em um projeto novo, iniciar pela identificação da pessoa e do projeto, finalidade, função e decisões que a aplicação deve apoiar, antes de propor telas ou código.",
@@ -176,7 +163,7 @@
       "naoSabe": "Oferecer alternativas e consequências, investigar o que já existe ou registrar decisão pendente. Não pressionar por uma escolha arbitrária nem marcar desconhecido como não aplicável.",
       "respostaVaga": "Pedir um exemplo concreto e o resultado esperado. Separar efeito desejado, solução sugerida e restrição real.",
       "contradicao": "Mostrar as duas afirmações, explicar o impacto e esclarecer. Exemplo: alteração imediata com botão Salvar requer definir o que cada ação grava.",
-      "evidencia": "Registrar quem informou, onde foi observado ou qual documento sustenta o requisito. Teste proposto, executado e resultado são estados diferentes.",
+      "evidencia": "Registrar quem informou o requisito, qual documento do projeto o define ou qual observação o sustenta. Avaliação planejada, execução e resultado são estados distintos.",
       "cobertura": "Cada um dos dez blocos recebe estado não iniciado, em exploração, coberto ou não aplicável justificado. Coberto não significa ausência de pendências: pendências materiais impedem o marco correspondente.",
       "retomada": "Recuperar o levantamento salvo, resumir o ponto de parada e perguntar apenas mudanças e lacunas. Se não houver persistência disponível, produzir resumo portátil para reutilização sem alegar memória garantida.",
       "respeitoAoUsuario": "As regras pertencem ao produto e respeitam as instruções atuais do usuário e as permissões do ambiente. Registrar quando a pessoa pede um trabalho exploratório sob hipóteses ou altera o escopo; não apresentar o levantamento como concluído por isso."
@@ -193,8 +180,7 @@
           "dados antigos",
           "atalhos e frequência",
           "migração de rotinas"
-        ],
-        "fontes": "Taggui, VarejoCloud, Foundey; produtos e stacks da base"
+        ]
       },
       {
         "quando": "Compra, assinatura ou pagamento",
@@ -205,8 +191,7 @@
           "falha parcial",
           "cancelamento e recuperação",
           "separação de consulta e confirmação"
-        ],
-        "fontes": "VarejoCloud e Braip; checkout e redesigns do Ale; complementos de engenharia explicitados"
+        ]
       },
       {
         "quando": "Datas, reservas e agenda",
@@ -217,8 +202,7 @@
           "remarcação",
           "limites e validações",
           "formato regional"
-        ],
-        "fontes": "Controles de data do Samux; exemplos de calendário do Ale; localização é complemento desta revisão"
+        ]
       },
       {
         "quando": "Conteúdo, busca, feed ou catálogo",
@@ -230,8 +214,7 @@
           "posição preservada",
           "mídia e alternativa textual",
           "responsável editorial"
-        ],
-        "fontes": "Feeds, paginação e cards do Ale; conteúdo e estados do Samux"
+        ]
       },
       {
         "quando": "Colaboração ou conexão instável",
@@ -243,8 +226,7 @@
           "conflitos",
           "notificação de mudanças",
           "reconexão"
-        ],
-        "fontes": "Colaboração e continuidade dos estudos; concorrência e sincronização são complementos de engenharia"
+        ]
       },
       {
         "quando": "IA dentro do produto",
@@ -255,8 +237,7 @@
           "resposta incorreta ou ausente",
           "controle para corrigir e tentar novamente",
           "latência e custo relevante"
-        ],
-        "fontes": "Demonstrações e limites de IA dos dois perfis; complementos desta revisão"
+        ]
       },
       {
         "quando": "Produto ou design system existente",
@@ -267,8 +248,7 @@
           "problemas demonstrados",
           "compatibilidade e regressão",
           "escopo localizado"
-        ],
-        "fontes": "MASTER/overrides, tokens e stacks da base; Playbook do Samux"
+        ]
       }
     ],
     "criteriosDeProntidao": [
@@ -378,7 +358,7 @@
       "id": "R11",
       "tema": "Movimento",
       "obrigacao": "Definir origem, evento, transição e destino; preservar compreensão, resposta e redução de movimento quando aplicável.",
-      "verificacao": "Movimento comunica a mudança e não impede uso; tempos recuperados são vinculados ao exemplo correspondente."
+      "verificacao": "Movimento comunica a mudança e não impede uso; duração e curva são definidas pelo contexto e verificadas na interação."
     },
     {
       "id": "R12",
@@ -394,8 +374,8 @@
     },
     {
       "id": "R14",
-      "tema": "Referências, ferramentas e IA",
-      "obrigacao": "Selecionar recursos por necessidade; preservar origem, licença e dependências; revisar saídas de IA e não adotar afirmações promocionais como evidência.",
+      "tema": "Recursos, ferramentas e IA",
+      "obrigacao": "Selecionar recursos por necessidade e disponibilidade; respeitar licenças e dependências; revisar saídas de IA e fundamentar afirmações técnicas.",
       "verificacao": "Cada ferramenta tem finalidade; uso indicado não é confundido com execução ou domínio de todo o serviço."
     },
     {
@@ -482,15 +462,14 @@
     "obrigacao": "Preencher para cada jornada e interação central. Marcar campos não aplicáveis com motivo. Gerar estados de componente a partir do contrato da interação, sem excluir foco só porque loading ou erro também está ativo."
   },
   "resolucaoDeConflitos": {
-    "procedimento": "Identificar a divergência, avaliar a condição de uso, confrontar o requisito e as referências pertinentes e registrar a escolha com justificativa. Se a decisão depender de informação ausente, esclarecer ou manter como pendência. Fontes técnicas atuais só são confirmadas quando consultadas.",
-    "obrigacoes": "Aplicar todas as regras pertinentes; padrões equivalentes continuam obrigatórios quando a plataforma muda. Parâmetros de demonstração exigem registro e avaliação, sem se tornarem valores universais.",
+    "procedimento": "Identificar a divergência, examinar requisitos e contexto, registrar a escolha e sua justificativa. Se faltar informação material, esclarecer ou manter pendência explícita.",
+    "obrigacoes": "Aplicar regras pertinentes sem impor a toda plataforma os mesmos controles, ferramentas ou valores.",
     "proibicoes": [
-      "tratar gosto como resultado medido",
-      "copiar números ou atalhos não recuperados",
-      "declarar um fornecedor obrigatório para todas as IAs",
-      "converter promoção em fato",
-      "confundir ausência de teste com aprovação",
-      "atribuir síntese própria ao autor"
+      "inventar requisitos ou métricas",
+      "declarar testes não executados",
+      "tratar preferência como resultado medido",
+      "ignorar conflito material",
+      "substituir stack ou identidade existentes sem necessidade"
     ]
   },
   "schemaRegraObrigatoria": {
@@ -502,13 +481,7 @@
       "dadosNecessarios": [],
       "plataformas": []
     },
-    "fundamento": "norma | orientação de plataforma | aprendizado observado | síntese própria",
-    "fontes": [
-      {
-        "referencia": "publicação, trecho, arquivo ou critério exato",
-        "cobertura": "tipo de leitura efetivamente realizado"
-      }
-    ],
+    "fundamento": "critério técnico | requisito do projeto | princípio de experiência | decisão documentada",
     "parametrosDeExemplo": {},
     "aplicacao": {
       "procedimento": [],
@@ -526,6 +499,13 @@
       "decisaoRelacionada": null
     },
     "estadoDeCuradoria": "proposta | revisada | avaliada em caso",
-    "estadoNoProjeto": "não avaliada | aplicada e verificada | aplicada com verificação pendente | não aplicável com motivo | conflito explícito a resolver"
+    "estadoNoProjeto": "não avaliada | aplicada e verificada | aplicada com verificação pendente | não aplicável com motivo | conflito explícito a resolver",
+    "justificativa": "Por que esta obrigação atende ao contexto do projeto"
+  },
+  "produto": "UI | UX - Leonardo Costa",
+  "coberturaDoProduto": {
+    "escopo": "Requisitos, experiência, interface, implementação e qualidade das entregas.",
+    "criterio": "Cada requisito central deve ter decisões, regras aplicadas e critérios de aceite relacionados.",
+    "limite": "Hipóteses, preferências, parâmetros de exemplo e resultados verificados devem permanecer distintos."
   }
 }
