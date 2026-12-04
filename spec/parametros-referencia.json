@@ -1,0 +1,336 @@
+{
+  "versao": "0.2.0-especificacao",
+  "politica": "Valores normativos são obrigações condicionadas ao critério e ao alvo; exemplos são ajustáveis e sem fonte normativa. Fontes oficiais são fundamentos técnicos, não material promocional.",
+  "parametrosDeExemplo": [
+    {
+      "id": "PAR-01",
+      "nome": "Contraste de texto normal",
+      "tipo": "requisito normativo",
+      "valor": 4.5,
+      "unidade": "razão",
+      "contexto": "WCAG web AA. Exceções incluem texto incidental e logotipos; medir o par efetivo.",
+      "fonte": {
+        "nome": "WCAG 2.2 Contrast (Minimum)",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "criterio": "1.4.3",
+        "nivel": "AA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-02",
+      "nome": "Contraste de texto grande",
+      "tipo": "requisito normativo",
+      "valor": 3,
+      "unidade": "razão",
+      "contexto": "Texto com pelo menos 18 pt ou 14 pt em negrito segundo a definição WCAG. Não confundir esses pt tipográficos com unidade nativa de alvo. Exceções do critério permanecem.",
+      "fonte": {
+        "nome": "WCAG 2.2 Contrast (Minimum)",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "criterio": "1.4.3",
+        "nivel": "AA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-03",
+      "nome": "Contraste não textual",
+      "tipo": "requisito normativo",
+      "valor": 3,
+      "unidade": "razão",
+      "contexto": "Informação visual necessária para identificar componentes/estados e compreender gráficos contra cores adjacentes; exceções incluem controles inativos e aparência nativa não modificada. Não exige que toda borda decorativa tenha esta razão.",
+      "fonte": {
+        "nome": "WCAG 2.2 Non-text Contrast",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+        "criterio": "1.4.11",
+        "nivel": "AA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-04",
+      "nome": "Foco visível",
+      "tipo": "requisito normativo",
+      "valor": "indicador visível",
+      "unidade": "comportamento",
+      "contexto": "Interface operável por teclado deve oferecer modo com foco visível; o critério não fixa espessura universal.",
+      "fonte": {
+        "nome": "WCAG 2.2 Focus Visible",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+        "criterio": "2.4.7",
+        "nivel": "AA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-05",
+      "nome": "Foco não totalmente encoberto",
+      "tipo": "requisito normativo",
+      "valor": "não inteiramente oculto",
+      "unidade": "comportamento",
+      "contexto": "Componente com foco não fica inteiramente escondido por conteúdo criado pelo autor; considerar notas e exceções do critério. Visibilidade integral é meta mais exigente, não este mínimo.",
+      "fonte": {
+        "nome": "WCAG 2.2 Focus Not Obscured (Minimum)",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+        "criterio": "2.4.11",
+        "nivel": "AA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-06",
+      "nome": "Aparência do foco aprimorada",
+      "tipo": "requisito normativo",
+      "valor": {
+        "areaEquivalentePerimetro": 2,
+        "contrasteEntreEstados": 3
+      },
+      "unidade": "CSS px e razão",
+      "contexto": "Somente meta AAA: área pelo menos equivalente ao perímetro de 2 CSS px e razão de 3:1 nos mesmos pixels entre estados, com exceções. Não impor como requisito AA nem como uma única forma de anel.",
+      "fonte": {
+        "nome": "WCAG 2.2 Focus Appearance",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html",
+        "criterio": "2.4.13",
+        "nivel": "AAA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-07",
+      "nome": "Alvo web mínimo",
+      "tipo": "requisito normativo",
+      "valor": [
+        24,
+        24
+      ],
+      "unidade": "CSS px",
+      "contexto": "WCAG web AA: tamanho ou exceção aplicável, incluindo espaçamento, equivalente, inline, agente de usuário e essencial. Área visível não precisa igualar área de interação.",
+      "fonte": {
+        "nome": "WCAG 2.2 Target Size (Minimum)",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+        "criterio": "2.5.8",
+        "nivel": "AA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-08",
+      "nome": "Área de botão Apple",
+      "tipo": "orientação de plataforma",
+      "valor": [
+        44,
+        44
+      ],
+      "unidade": "pt nativos",
+      "contexto": "Referência geral de hit region para botões na HIG; visionOS tem orientação própria. Não converter em requisito web ou aplicar indistintamente a todos os controles e plataformas.",
+      "fonte": {
+        "nome": "Apple HIG Buttons",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/buttons",
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": true
+    },
+    {
+      "id": "PAR-09",
+      "nome": "Alvo Material em Android",
+      "tipo": "orientação de plataforma",
+      "valor": [
+        48,
+        48
+      ],
+      "unidade": "dp",
+      "contexto": "Área interativa conforme orientação Material documentada no Compose. Verificar expansão e sobreposição entre alvos. dp não é CSS px.",
+      "fonte": {
+        "nome": "Android Developers API defaults, Minimum touch target sizes",
+        "url": "https://developer.android.com/develop/ui/compose/accessibility/api-defaults",
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": true
+    },
+    {
+      "id": "PAR-10",
+      "nome": "Movimento de interação desativável",
+      "tipo": "requisito normativo",
+      "valor": "desativável salvo essencial",
+      "unidade": "comportamento",
+      "contexto": "Critério AAA para movimento iniciado por interação. Não confundir com animação automática. A preferência de movimento reduzido é um meio de implementação, não prova isolada de conformidade.",
+      "fonte": {
+        "nome": "WCAG 2.2 Animation from Interactions",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+        "criterio": "2.3.3",
+        "nivel": "AAA",
+        "verificadoEm": "2026-12-03"
+      },
+      "estado": "confirmado na fonte",
+      "naoUniversal": false
+    },
+    {
+      "id": "PAR-11",
+      "nome": "Transição de estado discreta",
+      "tipo": "exemplo ajustável",
+      "valor": [
+        100,
+        200
+      ],
+      "unidade": "ms",
+      "contexto": "Proposta inicial para cor/opacidade ou feedback curto; conferir responsividade, frequência e sistema existente. Sem fonte normativa de duração.",
+      "fonte": {
+        "nome": "Decisão inicial do produto",
+        "url": null,
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": null
+      },
+      "estado": "exemplo ajustável",
+      "naoUniversal": true
+    },
+    {
+      "id": "PAR-12",
+      "nome": "Entrada de painel ou diálogo",
+      "tipo": "exemplo ajustável",
+      "valor": [
+        180,
+        300
+      ],
+      "unidade": "ms",
+      "contexto": "Proposta inicial a ajustar pela distância, tamanho e contexto; evitar bloquear uso pelo efeito.",
+      "fonte": {
+        "nome": "Decisão inicial do produto",
+        "url": null,
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": null
+      },
+      "estado": "exemplo ajustável",
+      "naoUniversal": true
+    },
+    {
+      "id": "PAR-13",
+      "nome": "Transição entre contextos",
+      "tipo": "exemplo ajustável",
+      "valor": [
+        200,
+        400
+      ],
+      "unidade": "ms",
+      "contexto": "Proposta inicial para transição espacial justificada; não é tempo de carregamento nem obrigação geral.",
+      "fonte": {
+        "nome": "Decisão inicial do produto",
+        "url": null,
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": null
+      },
+      "estado": "exemplo ajustável",
+      "naoUniversal": true
+    },
+    {
+      "id": "PAR-14",
+      "nome": "Texto de leitura",
+      "tipo": "exemplo ajustável",
+      "valor": {
+        "corpo": 16,
+        "entrelinha": 1.5,
+        "medida": [
+          45,
+          75
+        ]
+      },
+      "unidade": "CSS px; fator sem unidade; ch",
+      "contexto": "Ponto inicial web, testar fonte, conteúdo, idioma e ampliação; não é mínimo normativo WCAG.",
+      "fonte": {
+        "nome": "Decisão inicial do produto",
+        "url": null,
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": null
+      },
+      "estado": "exemplo ajustável",
+      "naoUniversal": true
+    },
+    {
+      "id": "PAR-15",
+      "nome": "Interface densa",
+      "tipo": "exemplo ajustável",
+      "valor": {
+        "corpo": [
+          14,
+          16
+        ],
+        "entrelinha": [
+          1.4,
+          1.5
+        ]
+      },
+      "unidade": "CSS px; fator sem unidade",
+      "contexto": "Ponto inicial, subordinado à tarefa e legibilidade; não reduzir texto para acomodar conteúdo sem avaliar alternativas.",
+      "fonte": {
+        "nome": "Decisão inicial do produto",
+        "url": null,
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": null
+      },
+      "estado": "exemplo ajustável",
+      "naoUniversal": true
+    },
+    {
+      "id": "PAR-16",
+      "nome": "Escalas de tipo e espaço",
+      "tipo": "exemplo ajustável",
+      "valor": {
+        "tipografia": [
+          12,
+          14,
+          16,
+          20,
+          24,
+          32,
+          40
+        ],
+        "espacamento": [
+          4,
+          8,
+          12,
+          16,
+          24,
+          32,
+          48,
+          64
+        ]
+      },
+      "unidade": "CSS px",
+      "contexto": "Tokens iniciais para web; 12 px não é recomendação para corpo. Adaptar à identidade e conteúdo, sem converter automaticamente para outras plataformas.",
+      "fonte": {
+        "nome": "Decisão inicial do produto",
+        "url": null,
+        "criterio": null,
+        "nivel": null,
+        "verificadoEm": null
+      },
+      "estado": "exemplo ajustável",
+      "naoUniversal": true
+    }
+  ],
+  "movimentoReduzido": "Em prefers-reduced-motion: reduce, suprimir ou substituir movimentos não essenciais e preservar conteúdo, foco, ação e informação de progresso. Não aplicar duração zero global nem depender de animationend para concluir a operação."
+}

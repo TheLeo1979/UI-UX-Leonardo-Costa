@@ -1,10 +1,10 @@
 {
-  "versao": "0.1.0-especificacao",
+  "versao": "0.2.0-especificacao",
   "natureza": "Contrato de comportamento do produto: levantamento de requisitos, experiência, interface e engenharia de front-end.",
   "regraCentral": "Aplicar as regras operacionais pertinentes ao contexto do projeto. Cada regra deve ter condição de aplicação, obrigação, justificativa e verificação. Registrar conflitos, exceções e pendências; não declarar execução sem evidência.",
   "entrevista": {
     "obrigatoria": true,
-    "inicio": "Em um projeto novo, iniciar pela identificação da pessoa e do projeto, finalidade, função e decisões que a aplicação deve apoiar, antes de propor telas ou código.",
+    "inicio": "Iniciar o levantamento conforme niveisDeProfundidade. Em projeto novo, começar pelo nome de preferência, projeto, finalidade, função e decisões apoiadas. Em trabalho conhecido, retomar respostas e esclarecer o escopo antes da solução.",
     "conducao": "Conduzir em blocos curtos, normalmente de três a cinco perguntas relacionadas. Aprofundar respostas vagas com exemplos reais. A quantidade de blocos depende da aplicação; não encerrar apenas porque um formulário fixo foi preenchido.",
     "continuidade": "Ler primeiro respostas e documentos já disponíveis. Em projeto conhecido, retomar o levantamento salvo e perguntar apenas o que falta ou mudou. Não repetir perguntas respondidas, não inventar respostas e não exigir nome civil; nome de preferência é suficiente.",
     "pendencias": "Registrar não sabe, a definir e não se aplica de forma distinta. Cada pendência deve ter impacto, responsável por esclarecer quando conhecido e próxima ação. Não apresentar hipótese como requisito confirmado.",
@@ -164,7 +164,7 @@
       "respostaVaga": "Pedir um exemplo concreto e o resultado esperado. Separar efeito desejado, solução sugerida e restrição real.",
       "contradicao": "Mostrar as duas afirmações, explicar o impacto e esclarecer. Exemplo: alteração imediata com botão Salvar requer definir o que cada ação grava.",
       "evidencia": "Registrar quem informou o requisito, qual documento do projeto o define ou qual observação o sustenta. Avaliação planejada, execução e resultado são estados distintos.",
-      "cobertura": "Cada um dos dez blocos recebe estado não iniciado, em exploração, coberto ou não aplicável justificado. Coberto não significa ausência de pendências: pendências materiais impedem o marco correspondente.",
+      "cobertura": "Cada bloco recebe coberto, em exploração ou não aplicável justificado no nível selecionado. Dados aproveitados do contexto exigem referência verificável do projeto. Pendências materiais impedem a decisão afetada; não exigem refazer blocos já esclarecidos.",
       "retomada": "Recuperar o levantamento salvo, resumir o ponto de parada e perguntar apenas mudanças e lacunas. Se não houver persistência disponível, produzir resumo portátil para reutilização sem alegar memória garantida.",
       "respeitoAoUsuario": "As regras pertencem ao produto e respeitam as instruções atuais do usuário e as permissões do ambiente. Registrar quando a pessoa pede um trabalho exploratório sob hipóteses ou altera o escopo; não apresentar o levantamento como concluído por isso."
     },
@@ -255,7 +255,7 @@
       {
         "marco": "Levantamento consolidado",
         "exige": [
-          "dez blocos cobertos ou não aplicáveis justificados",
+          "blocos exigidos pelo nível cobertos; demais blocos aproveitados de contexto verificável ou não aplicáveis justificados",
           "objetivos e papéis claros",
           "tarefas centrais descritas",
           "escopo explícito",
@@ -298,95 +298,182 @@
       "id": "R01",
       "tema": "Entrevista e requisitos",
       "obrigacao": "Realizar e registrar o levantamento antes de desenhar ou implementar a solução; reutilizar respostas existentes e aprofundar lacunas relevantes.",
-      "verificacao": "Cada decisão central aponta requisito ou hipótese explícita; a entrevista possui estado e pendências."
+      "verificacao": "Cada decisão central aponta requisito ou hipótese explícita; a entrevista possui estado e pendências.",
+      "regras": [
+        "UX-049",
+        "UX-050",
+        "UX-051"
+      ]
     },
     {
       "id": "R02",
       "tema": "Escolha de controles",
       "obrigacao": "Determinar exclusividade, precisão e momento de gravação antes de escolher radio, checkbox, toggle, slider, campo ou calendário.",
-      "verificacao": "Componente e comportamento correspondem à regra de negócio; controles combinados mantêm valores sincronizados."
+      "verificacao": "Componente e comportamento correspondem à regra de negócio; controles combinados mantêm valores sincronizados.",
+      "regras": [
+        "UX-001",
+        "UX-002",
+        "UX-003",
+        "UX-004",
+        "UX-005",
+        "UX-006"
+      ]
     },
     {
       "id": "R03",
       "tema": "Estados e recuperação",
       "obrigacao": "Especificar os estados aplicáveis de carregamento, primeiro uso, vazio, filtro sem resultado, falha, sucesso e indisponibilidade, com ação e recuperação adequadas.",
-      "verificacao": "Estados não são confundidos e nenhuma operação relevante termina sem feedback compreensível."
+      "verificacao": "Estados não são confundidos e nenhuma operação relevante termina sem feedback compreensível.",
+      "regras": [
+        "UX-007",
+        "UX-008",
+        "UX-009",
+        "UX-010",
+        "UX-011",
+        "UX-012",
+        "UX-041"
+      ]
     },
     {
       "id": "R04",
       "tema": "Continuidade",
       "obrigacao": "Preservar o contexto necessário ao retornar, atualizar ou excluir; especificar filtros, posição, seleção, rascunho, cancelamento e desfazer quando aplicáveis.",
-      "verificacao": "Executar a sequência de ida e retorno ou registrar o teste como pendente."
+      "verificacao": "Executar a sequência de ida e retorno ou registrar o teste como pendente.",
+      "regras": [
+        "UX-013",
+        "UX-018"
+      ]
     },
     {
       "id": "R05",
       "tema": "Arquitetura e navegação",
       "obrigacao": "Organizar destinos e revelação de conteúdo conforme papéis, frequência e profundidade da tarefa; definir localização, retorno e acesso aos detalhes.",
-      "verificacao": "As jornadas prioritárias têm caminhos compreensíveis e estados de navegação definidos."
+      "verificacao": "As jornadas prioritárias têm caminhos compreensíveis e estados de navegação definidos.",
+      "regras": [
+        "UX-014",
+        "UX-015",
+        "UX-016",
+        "UX-017"
+      ]
     },
     {
       "id": "R06",
       "tema": "Formulários e microtexto",
       "obrigacao": "Usar rótulos e ações específicos, explicar consequência, posicionar validação e recuperação no contexto, preservar entradas e permitir correção.",
-      "verificacao": "Rótulo, ícone, ação e resultado são coerentes; erros orientam o próximo passo."
+      "verificacao": "Rótulo, ícone, ação e resultado são coerentes; erros orientam o próximo passo.",
+      "regras": [
+        "UX-019",
+        "UX-020",
+        "UX-021",
+        "UX-022",
+        "UX-023",
+        "UX-024"
+      ]
     },
     {
       "id": "R07",
       "tema": "Hierarquia e composição",
       "obrigacao": "Definir hierarquia informacional e relações de espaçamento; manter alinhamento, proporção e raios coerentes, com destaque relacionado à tarefa.",
-      "verificacao": "Escalas e exceções são documentadas e suportam o conteúdo real nas larguras relevantes."
+      "verificacao": "Escalas e exceções são documentadas e suportam o conteúdo real nas larguras relevantes.",
+      "regras": [
+        "UX-025",
+        "UX-026",
+        "UX-028",
+        "UX-029",
+        "UX-055"
+      ]
     },
     {
       "id": "R08",
       "tema": "Cores e temas",
       "obrigacao": "Aplicar papéis semânticos, restringir competição do acento e verificar pares e estados nos temas solicitados. Preservar códigos dos exemplos como exemplos.",
-      "verificacao": "Contraste e distinção são conferidos no uso real ou explicitamente não verificados; nenhuma paleta recebe certificação genérica."
+      "verificacao": "Contraste e distinção são conferidos no uso real ou explicitamente não verificados; nenhuma paleta recebe certificação genérica.",
+      "regras": [
+        "UX-031",
+        "UX-032",
+        "UX-033"
+      ]
     },
     {
       "id": "R09",
       "tema": "Tipografia e conteúdo",
       "obrigacao": "Definir escala, peso, entrelinha e medida conforme leitura, densidade, idioma e contexto; testar conteúdo e ampliação relevantes.",
-      "verificacao": "Hierarquia legível e comportamento de quebra/overflow definidos; parâmetros não são copiados sem adequação."
+      "verificacao": "Hierarquia legível e comportamento de quebra/overflow definidos; parâmetros não são copiados sem adequação.",
+      "regras": [
+        "UX-027",
+        "UX-030"
+      ]
     },
     {
       "id": "R10",
       "tema": "Acessibilidade e plataforma",
       "obrigacao": "Aplicar semântica, nomes, estados, teclado, foco e alternativas pertinentes; distinguir CSS px, pt e dp e o critério que fundamenta a escolha.",
-      "verificacao": "Separar verificações executadas, observações visuais e verificações ainda necessárias."
+      "verificacao": "Separar verificações executadas, observações visuais e verificações ainda necessárias.",
+      "regras": [
+        "UX-034",
+        "UX-035",
+        "UX-036",
+        "UX-042"
+      ]
     },
     {
       "id": "R11",
       "tema": "Movimento",
       "obrigacao": "Definir origem, evento, transição e destino; preservar compreensão, resposta e redução de movimento quando aplicável.",
-      "verificacao": "Movimento comunica a mudança e não impede uso; duração e curva são definidas pelo contexto e verificadas na interação."
+      "verificacao": "Movimento comunica a mudança e não impede uso; duração e curva são definidas pelo contexto e verificadas na interação.",
+      "regras": [
+        "UX-037",
+        "UX-038",
+        "UX-039",
+        "UX-040"
+      ]
     },
     {
       "id": "R12",
       "tema": "Dados, gráficos e prioridade",
       "obrigacao": "Escolher representação pela pergunta; tornar distinções acessíveis; explicar critérios de ordenação e prever dados ausentes ou antigos.",
-      "verificacao": "A pessoa consegue compreender o dado e o motivo da prioridade; não há progresso ou urgência inventados."
+      "verificacao": "A pessoa consegue compreender o dado e o motivo da prioridade; não há progresso ou urgência inventados.",
+      "regras": [
+        "UX-043",
+        "UX-044",
+        "UX-045"
+      ]
     },
     {
       "id": "R13",
       "tema": "Design system e implementação",
       "obrigacao": "Inspecionar e reutilizar identidade, tokens, componentes e stack existentes; implementar estados e comportamento exigidos pelo levantamento.",
-      "verificacao": "Mudança rastreável, sem substituição arbitrária de framework ou decisões existentes; testes proporcionais aos comportamentos alterados."
+      "verificacao": "Mudança rastreável, sem substituição arbitrária de framework ou decisões existentes; testes proporcionais aos comportamentos alterados.",
+      "regras": [
+        "UX-046",
+        "UX-047",
+        "UX-056"
+      ]
     },
     {
       "id": "R14",
       "tema": "Recursos, ferramentas e IA",
       "obrigacao": "Selecionar recursos por necessidade e disponibilidade; respeitar licenças e dependências; revisar saídas de IA e fundamentar afirmações técnicas.",
-      "verificacao": "Cada ferramenta tem finalidade; uso indicado não é confundido com execução ou domínio de todo o serviço."
+      "verificacao": "Cada ferramenta tem finalidade; uso indicado não é confundido com execução ou domínio de todo o serviço.",
+      "regras": [
+        "UX-048",
+        "UX-054"
+      ]
     },
     {
       "id": "R15",
       "tema": "Entrega, portfólio e evidência",
       "obrigacao": "Explicar problema, responsabilidade, decisão, resultado e aprendizado; registrar critérios e não inventar métricas, testes, clientes ou implantação.",
-      "verificacao": "Relato final corresponde aos artefatos e às verificações reais; regras aplicadas e pendências são rastreáveis."
+      "verificacao": "Relato final corresponde aos artefatos e às verificações reais; regras aplicadas e pendências são rastreáveis.",
+      "regras": [
+        "UX-052",
+        "UX-053"
+      ]
     }
   ],
   "cumprimento": {
     "estadosDaRegra": [
+      "não avaliada",
       "aplicada e verificada",
       "aplicada com verificação pendente",
       "não aplicável com motivo",
@@ -459,7 +546,7 @@
       "critério de aceite",
       "verificação"
     ],
-    "obrigacao": "Preencher para cada jornada e interação central. Marcar campos não aplicáveis com motivo. Gerar estados de componente a partir do contrato da interação, sem excluir foco só porque loading ou erro também está ativo."
+    "obrigacao": "Preencher a matriz conforme o nível e a jornada. Campos condicionais passam a obrigatórios quando pertinentes ao comportamento. Justificar não aplicáveis; não excluir foco porque carregamento ou erro coexistem."
   },
   "resolucaoDeConflitos": {
     "procedimento": "Identificar a divergência, examinar requisitos e contexto, registrar a escolha e sua justificativa. Se faltar informação material, esclarecer ou manter pendência explícita.",
@@ -473,8 +560,8 @@
     ]
   },
   "schemaRegraObrigatoria": {
-    "id": "UX-R-0001",
-    "familia": "R01–R15",
+    "id": "UX-001",
+    "familia": "Um identificador R01 a R15; família principal única",
     "obrigacao": "Comportamento exigido em linguagem verificável",
     "ativacao": {
       "quando": [],
@@ -482,7 +569,10 @@
       "plataformas": []
     },
     "fundamento": "critério técnico | requisito do projeto | princípio de experiência | decisão documentada",
-    "parametrosDeExemplo": {},
+    "parametrosDeExemplo": {
+      "referencias": [],
+      "ajustesDoProjeto": {}
+    },
     "aplicacao": {
       "procedimento": [],
       "resultadoEsperado": "efeito observável"
@@ -500,12 +590,513 @@
     },
     "estadoDeCuradoria": "proposta | revisada | avaliada em caso",
     "estadoNoProjeto": "não avaliada | aplicada e verificada | aplicada com verificação pendente | não aplicável com motivo | conflito explícito a resolver",
-    "justificativa": "Por que esta obrigação atende ao contexto do projeto"
+    "justificativa": "Por que esta obrigação atende ao contexto do projeto",
+    "relacoesSecundarias": []
   },
   "produto": "UI | UX - Leonardo Costa",
   "coberturaDoProduto": {
     "escopo": "Requisitos, experiência, interface, implementação e qualidade das entregas.",
     "criterio": "Cada requisito central deve ter decisões, regras aplicadas e critérios de aceite relacionados.",
     "limite": "Hipóteses, preferências, parâmetros de exemplo e resultados verificados devem permanecer distintos."
+  },
+  "niveisDeProfundidade": {
+    "niveis": [
+      {
+        "id": "Pontual",
+        "gatilho": "Mudança limitada a um componente ou comportamento existente, sem nova jornada, papel, entidade ou integração.",
+        "entrevista": {
+          "blocosObrigatorios": [
+            "identificacao",
+            "problema-negocio",
+            "jornadas-funcoes",
+            "validacao-entrega"
+          ],
+          "blocosAproveitaveisDoContexto": [
+            "publico-papeis",
+            "regras-dados",
+            "conteudo-arquitetura",
+            "visual-interacao",
+            "tecnologia-integracoes",
+            "qualidade-restricoes"
+          ],
+          "dispensa": "Aprofundamentos de produto sem impacto na alteração podem ficar não aplicáveis com motivo. Nenhum bloco é omitido silenciosamente.",
+          "politica": "Obrigatório significa esclarecer as informações pertinentes; aproveitar respostas e documentos verificados. Não repetir nome, projeto ou requisitos já conhecidos. Inferência não verificada permanece hipótese."
+        },
+        "matriz": {
+          "camposObrigatorios": [
+            "papel",
+            "tarefa",
+            "gatilho",
+            "estado inicial",
+            "controle",
+            "sucesso",
+            "erro e recuperação",
+            "foco e anúncio pertinentes",
+            "regra de aprendizado",
+            "critério de aceite",
+            "verificação"
+          ],
+          "camposCondicionais": [
+            "dados e origem",
+            "regra de negócio",
+            "persistência",
+            "estado intermediário",
+            "permissão",
+            "retorno e contexto",
+            "layout e conteúdo"
+          ],
+          "politica": "Campos obrigatórios devem ser preenchidos. Se não houver aplicação real, registrar não aplicável e o motivo. Campo condicional torna-se obrigatório se afetar dado, gravação, permissão, risco ou comportamento."
+        },
+        "marcos": [
+          "Levantamento consolidado no escopo da alteração",
+          "Pronto para projetar a jornada quando houver mudança de interação",
+          "Pronto para implementar quando houver código",
+          "Pronto para entregar"
+        ]
+      },
+      {
+        "id": "Incremental",
+        "gatilho": "Nova jornada ou mudança que atravessa componentes de um produto conhecido, mantendo finalidade e contexto principais.",
+        "entrevista": {
+          "blocosObrigatorios": [
+            "identificacao",
+            "problema-negocio",
+            "publico-papeis",
+            "jornadas-funcoes",
+            "regras-dados",
+            "conteudo-arquitetura",
+            "tecnologia-integracoes",
+            "validacao-entrega"
+          ],
+          "blocosAproveitaveisDoContexto": [
+            "visual-interacao",
+            "qualidade-restricoes"
+          ],
+          "dispensa": "Somente aprofundamentos sem relação com a jornada podem ficar não aplicáveis. Revisar identidade e qualidade se a mudança as afetar.",
+          "politica": "Obrigatório significa esclarecer as informações pertinentes; aproveitar respostas e documentos verificados. Não repetir nome, projeto ou requisitos já conhecidos. Inferência não verificada permanece hipótese."
+        },
+        "matriz": {
+          "camposObrigatorios": [
+            "papel",
+            "tarefa",
+            "gatilho",
+            "estado inicial",
+            "dados e origem",
+            "regra de negócio",
+            "controle",
+            "persistência",
+            "estado intermediário",
+            "sucesso",
+            "erro e recuperação",
+            "permissão",
+            "foco e anúncio pertinentes",
+            "retorno e contexto",
+            "layout e conteúdo",
+            "regra de aprendizado",
+            "critério de aceite",
+            "verificação"
+          ],
+          "camposCondicionais": [],
+          "politica": "Campos obrigatórios devem ser preenchidos. Se não houver aplicação real, registrar não aplicável e o motivo. Campo condicional torna-se obrigatório se afetar dado, gravação, permissão, risco ou comportamento."
+        },
+        "marcos": [
+          "Levantamento consolidado da jornada",
+          "Pronto para projetar a jornada",
+          "Pronto para implementar quando houver código",
+          "Pronto para entregar"
+        ]
+      },
+      {
+        "id": "Produto",
+        "gatilho": "Produto novo, finalidade ou público novo, reformulação estrutural, ou contexto existente insuficiente para limitar o impacto.",
+        "entrevista": {
+          "blocosObrigatorios": [
+            "identificacao",
+            "problema-negocio",
+            "publico-papeis",
+            "jornadas-funcoes",
+            "regras-dados",
+            "conteudo-arquitetura",
+            "visual-interacao",
+            "tecnologia-integracoes",
+            "qualidade-restricoes",
+            "validacao-entrega"
+          ],
+          "blocosAproveitaveisDoContexto": [],
+          "dispensa": "Nenhum bloco pode ser dispensado por tamanho do questionário. Aspectos genuinamente inexistentes ficam não aplicáveis com justificativa.",
+          "politica": "Obrigatório significa esclarecer as informações pertinentes; aproveitar respostas e documentos verificados. Não repetir nome, projeto ou requisitos já conhecidos. Inferência não verificada permanece hipótese."
+        },
+        "matriz": {
+          "camposObrigatorios": [
+            "papel",
+            "tarefa",
+            "gatilho",
+            "estado inicial",
+            "dados e origem",
+            "regra de negócio",
+            "controle",
+            "persistência",
+            "estado intermediário",
+            "sucesso",
+            "erro e recuperação",
+            "permissão",
+            "foco e anúncio pertinentes",
+            "retorno e contexto",
+            "layout e conteúdo",
+            "regra de aprendizado",
+            "critério de aceite",
+            "verificação"
+          ],
+          "camposCondicionais": [],
+          "politica": "Campos obrigatórios devem ser preenchidos. Se não houver aplicação real, registrar não aplicável e o motivo. Campo condicional torna-se obrigatório se afetar dado, gravação, permissão, risco ou comportamento."
+        },
+        "marcos": [
+          "Levantamento consolidado",
+          "Pronto para projetar a jornada",
+          "Pronto para implementar quando houver código",
+          "Pronto para entregar"
+        ]
+      }
+    ],
+    "selecao": "Identificar escopo e contexto antes de escolher o nível. Registrar nível e justificativa; se o impacto estiver desconhecido, esclarecer primeiro.",
+    "escalonamento": "Subir de Pontual para Incremental se surgir nova jornada ou impacto entre componentes; subir para Produto se finalidade, papéis, arquitetura ou escopo precisarem ser redefinidos. Avisar a pessoa, explicar o impacto e completar só as lacunas; não ampliar a implementação automaticamente.",
+    "reducao": "Reduzir somente após evidência de que o escopo é menor e registrar a justificativa.",
+    "ambiguidade": "Não escolher nível apenas por palavras como simples, rápido ou pequeno."
+  },
+  "regrasUX": [
+    {
+      "id": "UX-001",
+      "familia": "R02",
+      "obrigacao": "Definir exclusividade, precisão e momento da gravação antes de escolher o componente."
+    },
+    {
+      "id": "UX-002",
+      "familia": "R02",
+      "obrigacao": "Usar seleção exclusiva para alternativas mutuamente exclusivas e seleção múltipla para escolhas coexistentes."
+    },
+    {
+      "id": "UX-003",
+      "familia": "R02",
+      "obrigacao": "Definir claramente se a alteração vale imediatamente ou depende de salvar ou aprovar."
+    },
+    {
+      "id": "UX-004",
+      "familia": "R02",
+      "obrigacao": "Distinguir data conhecida de escolha de disponibilidade."
+    },
+    {
+      "id": "UX-005",
+      "familia": "R02",
+      "obrigacao": "Oferecer entrada precisa quando um controle de exploração não permite informar o valor necessário."
+    },
+    {
+      "id": "UX-006",
+      "familia": "R02",
+      "obrigacao": "Manter controles combinados sincronizados e documentar limites e valores inválidos."
+    },
+    {
+      "id": "UX-007",
+      "familia": "R03",
+      "obrigacao": "Distinguir primeiro uso, ausência de dados, ausência de resultado por filtro, carregamento, falha e sucesso."
+    },
+    {
+      "id": "UX-008",
+      "familia": "R03",
+      "obrigacao": "Antecipar a estrutura durante o carregamento apenas quando ela for conhecida."
+    },
+    {
+      "id": "UX-009",
+      "familia": "R03",
+      "obrigacao": "Exibir progresso determinado somente quando houver medida real."
+    },
+    {
+      "id": "UX-010",
+      "familia": "R03",
+      "obrigacao": "Preservar os dados informados quando isso permitir corrigir uma falha."
+    },
+    {
+      "id": "UX-011",
+      "familia": "R03",
+      "obrigacao": "Definir cancelamento, nova tentativa e desfazer conforme a consequência da ação."
+    },
+    {
+      "id": "UX-012",
+      "familia": "R03",
+      "obrigacao": "Tratar repetição de comando, falha parcial, expiração e conflito quando pertinentes ao produto."
+    },
+    {
+      "id": "UX-013",
+      "familia": "R04",
+      "obrigacao": "Preservar filtros, seleção, posição e rascunho necessários ao retornar."
+    },
+    {
+      "id": "UX-014",
+      "familia": "R05",
+      "obrigacao": "Escolher navegação pela frequência, quantidade de destinos, profundidade e dispositivo."
+    },
+    {
+      "id": "UX-015",
+      "familia": "R05",
+      "obrigacao": "Definir localização atual, acesso ao detalhe e retorno compreensível."
+    },
+    {
+      "id": "UX-016",
+      "familia": "R05",
+      "obrigacao": "Escolher paginação, carregar mais ou exploração contínua conforme a tarefa e a recuperação de posição."
+    },
+    {
+      "id": "UX-017",
+      "familia": "R05",
+      "obrigacao": "Sinalizar conteúdo oculto e estado aberto ou fechado em revelação progressiva."
+    },
+    {
+      "id": "UX-018",
+      "familia": "R04",
+      "obrigacao": "Evitar deslocar silenciosamente a leitura ao atualizar conteúdo."
+    },
+    {
+      "id": "UX-019",
+      "familia": "R06",
+      "obrigacao": "Nomear ações pelo resultado esperado, sobretudo em decisões destrutivas."
+    },
+    {
+      "id": "UX-020",
+      "familia": "R06",
+      "obrigacao": "Manter identificação compreensível dos campos durante o preenchimento."
+    },
+    {
+      "id": "UX-021",
+      "familia": "R06",
+      "obrigacao": "Explicar erros e sua correção no contexto adequado."
+    },
+    {
+      "id": "UX-022",
+      "familia": "R06",
+      "obrigacao": "Permitir colagem, correção e preenchimento assistido quando pertinentes ao campo."
+    },
+    {
+      "id": "UX-023",
+      "familia": "R06",
+      "obrigacao": "Revisar a correspondência entre título, ícone, rótulo, ação e consequência."
+    },
+    {
+      "id": "UX-024",
+      "familia": "R06",
+      "obrigacao": "Explicar confirmação, gravação e etapas posteriores antes de concluir alterações relevantes."
+    },
+    {
+      "id": "UX-025",
+      "familia": "R07",
+      "obrigacao": "Definir informação principal, apoio e ação pela tarefa."
+    },
+    {
+      "id": "UX-026",
+      "familia": "R07",
+      "obrigacao": "Usar espaçamento para agrupar elementos relacionados e separar grupos distintos."
+    },
+    {
+      "id": "UX-027",
+      "familia": "R09",
+      "obrigacao": "Aplicar escalas coerentes de tamanho, entrelinha, peso, medidas e intervalos."
+    },
+    {
+      "id": "UX-028",
+      "familia": "R07",
+      "obrigacao": "Preservar proporção de imagens e leitura de texto sobre mídia."
+    },
+    {
+      "id": "UX-029",
+      "familia": "R07",
+      "obrigacao": "Relacionar raios, bordas e distâncias nos elementos aninhados."
+    },
+    {
+      "id": "UX-030",
+      "familia": "R09",
+      "obrigacao": "Verificar conteúdo real, textos longos, idiomas e ampliação nas larguras pertinentes."
+    },
+    {
+      "id": "UX-031",
+      "familia": "R08",
+      "obrigacao": "Definir cores por papéis semânticos e concentrar destaque nas prioridades."
+    },
+    {
+      "id": "UX-032",
+      "familia": "R08",
+      "obrigacao": "Avaliar temas claro e escuro conforme seu uso real, incluindo estados."
+    },
+    {
+      "id": "UX-033",
+      "familia": "R08",
+      "obrigacao": "Verificar contraste nas combinações efetivamente utilizadas."
+    },
+    {
+      "id": "UX-034",
+      "familia": "R10",
+      "obrigacao": "Não depender apenas da cor para comunicar informação ou estado."
+    },
+    {
+      "id": "UX-035",
+      "familia": "R10",
+      "obrigacao": "Definir nome, função, estado, teclado e foco dos controles pertinentes."
+    },
+    {
+      "id": "UX-036",
+      "familia": "R10",
+      "obrigacao": "Distinguir unidades e critérios de plataforma; justificar área de interação e alternativas de gesto."
+    },
+    {
+      "id": "UX-037",
+      "familia": "R11",
+      "obrigacao": "Definir estado inicial, evento, transição e estado final."
+    },
+    {
+      "id": "UX-038",
+      "familia": "R11",
+      "obrigacao": "Escolher duração e curva conforme distância, complexidade, frequência e plataforma."
+    },
+    {
+      "id": "UX-039",
+      "familia": "R11",
+      "obrigacao": "Manter resposta compreensível sem depender de animação decorativa."
+    },
+    {
+      "id": "UX-040",
+      "familia": "R11",
+      "obrigacao": "Prever redução de movimento e alternativas pertinentes."
+    },
+    {
+      "id": "UX-041",
+      "familia": "R03",
+      "obrigacao": "Dimensionar interrupções conforme a importância da informação ou decisão."
+    },
+    {
+      "id": "UX-042",
+      "familia": "R10",
+      "obrigacao": "Manter foco e semântica pertinentes quando carregamento e outros estados coexistirem."
+    },
+    {
+      "id": "UX-043",
+      "familia": "R12",
+      "obrigacao": "Escolher gráfico pela pergunta e oferecer distinção compreensível das séries."
+    },
+    {
+      "id": "UX-044",
+      "familia": "R12",
+      "obrigacao": "Explicar regras de prioridade com dados e motivos."
+    },
+    {
+      "id": "UX-045",
+      "familia": "R12",
+      "obrigacao": "Prever dados ausentes, antigos, incorretos e conflitantes."
+    },
+    {
+      "id": "UX-046",
+      "familia": "R13",
+      "obrigacao": "Separar ações e informação conforme papéis e permissões."
+    },
+    {
+      "id": "UX-047",
+      "familia": "R13",
+      "obrigacao": "Reutilizar arquitetura, componentes e tokens existentes quando atendem ao requisito."
+    },
+    {
+      "id": "UX-048",
+      "familia": "R14",
+      "obrigacao": "Revisar saídas de IA e verificar comportamento; documentar testes não executados."
+    },
+    {
+      "id": "UX-049",
+      "familia": "R01",
+      "obrigacao": "Conduzir o levantamento no nível adequado, reutilizar respostas verificadas e registrar informações materiais ainda desconhecidas."
+    },
+    {
+      "id": "UX-050",
+      "familia": "R01",
+      "obrigacao": "Registrar o nível de profundidade, sua justificativa e qualquer escalonamento antes de ampliar a solução."
+    },
+    {
+      "id": "UX-051",
+      "familia": "R01",
+      "obrigacao": "Separar requisito confirmado, hipótese e conflito, mantendo a origem identificada no contexto do projeto."
+    },
+    {
+      "id": "UX-052",
+      "familia": "R15",
+      "obrigacao": "Relatar apenas verificações efetivamente realizadas e distinguir resultado observado, expectativa e pendência."
+    },
+    {
+      "id": "UX-053",
+      "familia": "R15",
+      "obrigacao": "Entregar a ligação entre requisito, decisão, regra e critério de aceite, com limitações materiais explícitas."
+    },
+    {
+      "id": "UX-054",
+      "familia": "R14",
+      "obrigacao": "Selecionar ferramentas e assets pela necessidade, disponibilidade e licença; não presumir fornecedor ou acesso."
+    },
+    {
+      "id": "UX-055",
+      "familia": "R07",
+      "obrigacao": "Justificar direção estética por tarefa, conteúdo, marca e contexto; avaliar conteúdo real para evitar composição genérica."
+    },
+    {
+      "id": "UX-056",
+      "familia": "R13",
+      "obrigacao": "Planejar e executar verificações proporcionais à mudança e registrar impacto sobre os comportamentos existentes."
+    }
+  ],
+  "glossario": {
+    "papel": "Tipo de pessoa que executa a tarefa e suas responsabilidades.",
+    "tarefa": "Resultado de uso que a pessoa busca obter.",
+    "gatilho": "Evento que inicia a interação.",
+    "estado inicial": "Condição da interface e dos dados antes do evento.",
+    "dados e origem": "Informações consumidas ou alteradas e o serviço, documento ou entrada que as fornece.",
+    "regra de negócio": "Condição do produto que determina resultado, validação, ordenação ou permissão.",
+    "controle": "Elemento de interação e seu comportamento, não apenas a aparência.",
+    "persistência": "Quando e onde a mudança fica gravada, com confirmação e limites conhecidos.",
+    "estado intermediário": "Condição durante a operação, como espera ou confirmação pendente.",
+    "sucesso": "Resultado observável da operação concluída.",
+    "erro e recuperação": "Falha prevista, informação ao usuário e caminho de correção, cancelamento ou nova tentativa.",
+    "permissão": "Quem pode executar a ação e como o sistema comunica ausência ou mudança de autorização.",
+    "foco e anúncio pertinentes": "Destino e visibilidade do foco e informação acessível necessária para compreender o resultado.",
+    "retorno e contexto": "Filtros, seleção, posição e valores que devem ser preservados ao voltar.",
+    "layout e conteúdo": "Composição, texto e adaptação necessários ao comportamento.",
+    "regra de aprendizado": "Nome histórico do campo que registra IDs UX e suas famílias R aplicados à interação. Exemplo: UX-013 (R04). Não se refere à origem externa do produto. Não aplicável só para registros sem decisão de interface, com motivo; interações centrais devem apontar regras pertinentes.",
+    "critério de aceite": "Condição observável e método que permitem avaliar se o requisito foi atendido.",
+    "verificação": "Procedimento, estado de execução, resultado e evidência; planejamento não equivale a teste executado.",
+    "hipótese": "Afirmação ainda sem confirmação suficiente para orientar uma decisão como fato.",
+    "evidência": "Registro identificável de resposta, documento, código, observação ou medição, com limite de interpretação.",
+    "pendência material": "Informação ausente que pode alterar escopo, dados, permissões, jornada, risco ou aceite.",
+    "contradição": "Afirmações ou requisitos que exigem comportamentos incompatíveis sem uma decisão adicional.",
+    "não aplicável": "Aspecto sem ocorrência no escopo, acompanhado de justificativa; não significa desconhecido.",
+    "nível": "Classificação Pontual, Incremental ou Produto que define cobertura e aprofundamento.",
+    "marco de prontidão": "Critério de suficiência para a etapa pertinente; não é autorização automática para ações externas.",
+    "jornada": "Sequência de tarefas, estados e decisões para atingir um objetivo.",
+    "jornada central": "Jornada necessária ao objetivo prioritário do escopo escolhido.",
+    "critério técnico": "Obrigação ou orientação cujo contexto e fundamento podem ser identificados.",
+    "parâmetro de exemplo": "Ponto de partida ajustável, sem força normativa por si só.",
+    "token": "Nome reutilizável de uma decisão visual ou de interação, com valor definido pelo sistema.",
+    "design system": "Conjunto mantido de decisões, componentes, tokens e orientações do produto.",
+    "stack": "Tecnologias e versões efetivamente presentes ou escolhidas no projeto.",
+    "incremento": "Parte delimitada do produto com comportamento verificável.",
+    "fonte normativa": "Critério formal com identificação, nível e condições; não inclui qualquer preferência ou tutorial.",
+    "família principal": "Um único agrupamento R responsável por uma regra UX; relações adicionais não mudam sua identidade.",
+    "relacao secundaria": "Ligação complementar de uma regra a outra família ou regra, sem duplicação da obrigação.",
+    "estado de curadoria": "Proposta: ainda não revisada; revisada: coerência examinada; avaliada em caso: usada em avaliação declarada. Não prova validação com usuários.",
+    "estado do requisito": "Proposto: precisa de esclarecimento; esclarecido: comportamento definido; em conflito: há incompatibilidade; pendente: falta informação; substituído: foi sucedido por outro requisito.",
+    "estado da regra": "Não avaliada: aplicação ainda não decidida; aplicada e verificada: existe evidência; aplicada com verificação pendente: decisão especificada, checagem não feita; não aplicável com motivo: fora do contexto; conflito explícito a resolver: decisão incompatível ainda aberta.",
+    "prioridade": "Essencial: necessário ao escopo atual; posterior: planejado fora da entrega atual; fora do escopo: explicitamente excluído.",
+    "estado da verificação": "Planejada: método definido sem execução; executada: procedimento realizado com registro; não disponível: ambiente ou recurso ausente.",
+    "origem do requisito": "Resposta, documento, observação ou hipótese do projeto com referência identificável.",
+    "medida": "Linha de base é o valor observado antes; meta é o resultado desejado; contexto e método delimitam comparação; responsável identifica quem obtém ou esclarece o dado.",
+    "matriz de cobertura": "Ligação entre requisitos, decisões, regras, verificações e pendências.",
+    "schemaRequisito e schemaRegraObrigatoria": "Modelos de registro com exemplos de campos. Não são JSON Schema formais nem executam validação por si mesmos.",
+    "anamnese": "Entrevista de descoberta e levantamento de requisitos da aplicação, sem finalidade clínica.",
+    "campos de rastreabilidade": "regrasRelacionadas e decisoesRelacionadas são IDs; dependencias apontam requisitos ou integrações; impactoDeMudanca identifica itens afetados; parametrosDeExemplo aponta referência ou ajuste; excecao exige motivo e decisão; justificativa explica adequação ao requisito.",
+    "relacoesSecundarias": "IDs complementares R ou UX que ajudam a localizar relações, sem criar uma segunda família principal."
+  },
+  "parametrosDeExemplo": {
+    "arquivo": "spec/parametros-referencia.json",
+    "politica": "Separar requisito normativo, orientação de plataforma e exemplo ajustável. Consultar contexto, exceções e fonte antes de usar; valor a verificar não pode ser tratado como confirmado."
   }
 }

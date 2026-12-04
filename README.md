@@ -1,35 +1,38 @@
 # UI | UX - Leonardo Costa
 
-Skill de UX, UI e engenharia de front-end em desenvolvimento.
+Skill de UX, UI e engenharia de front-end com levantamento obrigatório de requisitos, regras contextualizadas e verificação rastreável.
 
-O produto conduz o levantamento de requisitos, organiza jornadas e decisões, especifica interfaces e orienta implementação e verificação. Seu processo conecta necessidade, requisito, experiência, interface, código e evidência.
+**Versão 0.2.0-especificacao.** O pacote contém o ponto de entrada Agent Skills, contratos, regras, parâmetros e exemplos fictícios. Validação estrutural e avaliação do comportamento da IA são atividades diferentes; compatibilidade entre plataformas só é declarada após teste no ambiente.
 
-## Estado do produto
+## Usar
 
-Versão **0.1.0 — especificação**. O contrato operacional e a documentação estão definidos. O núcleo instalável, a busca e os pacotes por plataforma ainda serão implementados e avaliados.
+O ponto de entrada é [SKILL.md](SKILL.md). Instale ou copie o pacote completo em uma pasta chamada `ui-ux-leonardo-costa` no diretório de skills aceito pelo agente. O nome público do repositório continua UI-UX-Leonardo-Costa. A pasta de instalação deve corresponder ao campo name.
+
+O núcleo não exige biblioteca externa nem rede. Quando houver Python, o validador e os testes usam apenas a biblioteca padrão. Sem execução, a skill ainda orienta entrevista e especificação, mas deve declarar verificações não realizadas.
 
 ## Documentação
 
-- [Visão e funcionamento](docs/visao-produto.md)
-- [Entrevista e requisitos](docs/entrevista.md)
-- [Regras de UX e UI](docs/regras-design.md)
-- [Engenharia de front-end](docs/engenharia-front-end.md)
-- [Pesquisa e avaliação da experiência](docs/pesquisa-experiencia.md)
-- [Compatibilidade e capacidades](docs/compatibilidade.md)
+- [Visão e profundidade](docs/visao-produto.md)
+- [Entrevista](docs/entrevista.md)
+- [Regras e famílias](docs/regras-design.md)
+- [Parâmetros](docs/parametros-referencia.md)
+- [Glossário](docs/glossario.md)
+- [Engenharia](docs/engenharia-front-end.md)
+- [Pesquisa de experiência](docs/pesquisa-experiencia.md)
+- [Compatibilidade](docs/compatibilidade.md)
 - [Contrato operacional](spec/contrato-operacional.json)
 - [Critérios de qualidade](spec/criterios-qualidade.json)
+- [Caso fictício de fila](exemplos/fila-prioridade.md)
+- [Caso fictício de lista](exemplos/lista-vazia.md)
 - [Plano de desenvolvimento](ROADMAP.md)
 
-## Processo
+## Verificar o pacote
 
-1. Entrevistar e consolidar requisitos.
-2. Esclarecer prioridades, restrições, hipóteses e conflitos.
-3. Investigar a experiência e definir jornadas.
-4. Especificar interface, dados, estados e recuperação.
-5. Implementar incrementos no contexto tecnológico do projeto.
-6. Verificar critérios de aceite e registrar resultados e pendências.
-7. Acompanhar mudanças e evolução.
+```text
+python scripts/validar_skill.py
+python -m unittest discover -s tests
+```
 
-Regras são obrigatórias quando suas condições se aplicam. A execução respeita o escopo solicitado e as ferramentas disponíveis; etapas não realizadas ficam identificadas.
+Os comandos verificam estrutura e contratos. Não certificam UX, acessibilidade de uma implementação ou desempenho de um agente.
 
 Responsável pelo produto: **Leonardo Costa**.

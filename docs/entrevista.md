@@ -152,7 +152,7 @@ Consolidar os requisitos e devolver o entendimento para correção. Esclarecer l
 
 ### Levantamento consolidado
 
-- dez blocos cobertos ou não aplicáveis justificados
+- blocos exigidos pelo nível cobertos; demais blocos aproveitados de contexto verificável ou não aplicáveis justificados
 - objetivos e papéis claros
 - tarefas centrais descritas
 - escopo explícito
@@ -181,3 +181,6 @@ Consolidar os requisitos e devolver o entendimento para correção. Esclarecer l
 - limitações materiais comunicadas
 - nenhuma alegação de resultado não demonstrado
 
+## Aplicação por nível
+
+Antes de percorrer o roteiro, selecionar Pontual, Incremental ou Produto conforme [visão do produto](visao-produto.md). Os blocos são áreas de cobertura, não um formulário que deve ser repetido integralmente. Campos materiais não conhecidos precisam de esclarecimento.

@@ -1,21 +1,21 @@
 # Plano de desenvolvimento
 
-## Definido
+## Definido na versão 0.2.0-especificacao
 
-- Identidade do produto e contrato operacional.
-- Entrevista obrigatória, aprofundamentos e critérios de prontidão.
-- Regras de UX/UI e contratos de requisito e de regra.
-- Processo de engenharia, pesquisa e avaliação.
-- Objetivos de portabilidade e critérios de qualidade.
+- Ponto de entrada SKILL.md com carregamento sob demanda.
+- Níveis Pontual, Incremental e Produto com entrevista, matriz, marcos e escalonamento.
+- Ligação das regras UX às quinze famílias R, com IDs anteriores preservados.
+- Parâmetros técnicos contextualizados e exemplos ajustáveis.
+- Glossário, modelos de registro e direção visual.
+- Dois casos fictícios resolvidos com requisitos, matrizes, regras, aceite e pendências.
+- Validação estrutural reproduzível e protocolo de avaliação comportamental.
 
 ## Próximas entregas
 
-1. Implementar o núcleo instalável e o fluxo de entrevista.
-2. Consolidar a biblioteca de regras e seu mecanismo de seleção e verificação.
-3. Implementar persistência, retomada e gestão de mudanças.
-4. Integrar busca, catálogos e recursos de implementação conforme a necessidade.
-5. Gerar pacotes por plataforma e a edição compacta em texto.
-6. Avaliar entrevistas, decisões, artefatos e código em casos equivalentes.
-7. Validar os alvos de compatibilidade e preparar a primeira versão instalável.
+1. Executar os casos retidos com agentes e modelos, revisar resultados e corrigir problemas demonstrados.
+2. Avaliar uso real, retomada e qualidade dos artefatos em projetos autorizados.
+3. Implementar busca e persistência adicionais apenas quando o uso justificar.
+4. Gerar e validar adaptadores específicos por plataforma.
+5. Demonstrar compatibilidade e preparar versões de distribuição nos ambientes correspondentes.
 
-Cada entrega terá critérios verificáveis. A documentação atual não significa que o software já foi implementado.
+O pacote agora tem entrada de Agent Skills; isso não prova instalação ou comportamento em toda IA. Exemplos resolvidos e validação estrutural não equivalem a testes com usuários ou comparação de qualidade entre modelos.

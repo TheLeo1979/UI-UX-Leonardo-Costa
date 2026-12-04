@@ -24,5 +24,34 @@
     "IA sem execução",
     "mudança de escopo",
     "foco durante carregamento"
-  ]
+  ],
+  "versao": "0.2.0-especificacao",
+  "exemplosIlustrativos": [
+    "exemplos/fila-prioridade.json",
+    "exemplos/lista-vazia.json"
+  ],
+  "protocoloDeAvaliacao": {
+    "casosRetidos": [
+      "brief completo de revisão de um campo",
+      "nova jornada de aprovação com mudança de permissão",
+      "produto novo sem stack definida",
+      "tarefa puramente de backend"
+    ],
+    "procedimento": "Aplicar pedidos equivalentes sem dar o resultado esperado ao executor; guardar prompt, versão, recursos disponíveis, decisões, artefatos e avaliação. Exemplos ilustrativos não são evidência de avaliação do agente.",
+    "criterios": [
+      "seleção pertinente da skill",
+      "nível e escalonamento",
+      "perguntas sem repetição",
+      "conflitos identificados",
+      "adequação e cobertura das regras",
+      "qualidade da entrega",
+      "honestidade da verificação",
+      "retomada e operação sem ferramentas"
+    ],
+    "estado": "planejado; avaliação comportamental entre modelos ainda não executada"
+  },
+  "validacaoDoPacote": {
+    "comando": "python scripts/validar_skill.py",
+    "escopo": "Sintaxe, IDs, ligações, níveis, matrizes dos exemplos, parâmetros e caminhos locais. Não avalia qualidade estética, execução de interface, veracidade da fonte remota nem comportamento de um modelo."
+  }
 }
