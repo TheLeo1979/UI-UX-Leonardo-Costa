@@ -1,0 +1,3114 @@
+[
+  {
+    "path": "ui-ux-pro-max-skill-main/.agents/plugins/marketplace.json",
+    "bytes": 361
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude-plugin/marketplace.json",
+    "bytes": 1070
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude-plugin/plugin.json",
+    "bytes": 827
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/banner-design/SKILL.md",
+    "bytes": 7071
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/banner-design/references/banner-sizes-and-styles.md",
+    "bytes": 4993
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/SKILL.md",
+    "bytes": 3926
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/approval-checklist.md",
+    "bytes": 4224
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/asset-organization.md",
+    "bytes": 5110
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/brand-guideline-template.md",
+    "bytes": 3572
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/color-palette-management.md",
+    "bytes": 4404
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/consistency-checklist.md",
+    "bytes": 1926
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/logo-usage-rules.md",
+    "bytes": 5464
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/messaging-framework.md",
+    "bytes": 1763
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/typography-specifications.md",
+    "bytes": 5060
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/update.md",
+    "bytes": 3842
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/visual-identity.md",
+    "bytes": 1884
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/references/voice-framework.md",
+    "bytes": 1997
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/scripts/extract-colors.cjs",
+    "bytes": 9182
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/scripts/inject-brand-context.cjs",
+    "bytes": 9677
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/scripts/sync-brand-to-tokens.cjs",
+    "bytes": 15233
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/scripts/tests/test_sync_brand_to_tokens.py",
+    "bytes": 14370
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/scripts/validate-asset.cjs",
+    "bytes": 10173
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/brand/templates/brand-guidelines-starter.md",
+    "bytes": 7076
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/SKILL.md",
+    "bytes": 7458
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-backgrounds.csv",
+    "bytes": 1038
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-charts.csv",
+    "bytes": 8631
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-color-logic.csv",
+    "bytes": 877
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-copy.csv",
+    "bytes": 6427
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-layout-logic.csv",
+    "bytes": 981
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-layouts.csv",
+    "bytes": 8760
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-strategies.csv",
+    "bytes": 8232
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/data/slide-typography.csv",
+    "bytes": 735
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/references/component-specs.md",
+    "bytes": 6914
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/references/component-tokens.md",
+    "bytes": 4986
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/references/primitive-tokens.md",
+    "bytes": 4562
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/references/semantic-tokens.md",
+    "bytes": 4245
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/references/states-and-variants.md",
+    "bytes": 4789
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/references/tailwind-integration.md",
+    "bytes": 5633
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/references/token-architecture.md",
+    "bytes": 5365
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/embed-tokens.cjs",
+    "bytes": 2726
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/fetch-background.py",
+    "bytes": 13152
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/generate-slide.py",
+    "bytes": 28613
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/generate-tokens.cjs",
+    "bytes": 4968
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/html-token-validator.py",
+    "bytes": 13178
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/search-slides.py",
+    "bytes": 9674
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/slide-token-validator.py",
+    "bytes": 973
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/slide_search_core.py",
+    "bytes": 14756
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/tests/test_html_token_validator.py",
+    "bytes": 774
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/tests/test_utf8_io.py",
+    "bytes": 2615
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/tests/test_validate_tokens.py",
+    "bytes": 1895
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/scripts/validate-tokens.cjs",
+    "bytes": 5942
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design-system/templates/design-tokens-starter.json",
+    "bytes": 7184
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/SKILL.md",
+    "bytes": 14850
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/cip/deliverables.csv",
+    "bytes": 13385
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/cip/industries.csv",
+    "bytes": 4935
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/cip/mockup-contexts.csv",
+    "bytes": 5205
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/cip/styles.csv",
+    "bytes": 5967
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/icon/styles.csv",
+    "bytes": 2250
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/logo/colors.csv",
+    "bytes": 10674
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/logo/industries.csv",
+    "bytes": 13274
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/data/logo/styles.csv",
+    "bytes": 13678
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/banner-sizes-and-styles.md",
+    "bytes": 4993
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/cip-deliverable-guide.md",
+    "bytes": 1735
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/cip-design.md",
+    "bytes": 4385
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/cip-prompt-engineering.md",
+    "bytes": 2493
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/cip-style-guide.md",
+    "bytes": 2357
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/design-routing.md",
+    "bytes": 5778
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/icon-design.md",
+    "bytes": 4151
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/logo-color-psychology.md",
+    "bytes": 3341
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/logo-design.md",
+    "bytes": 4927
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/logo-prompt-engineering.md",
+    "bytes": 4314
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/logo-style-guide.md",
+    "bytes": 3435
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/slides-copywriting-formulas.md",
+    "bytes": 2580
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/slides-create.md",
+    "bytes": 153
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/slides-html-template.md",
+    "bytes": 9004
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/slides-layout-patterns.md",
+    "bytes": 3667
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/slides-strategies.md",
+    "bytes": 2691
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/slides.md",
+    "bytes": 1742
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/references/social-photos-design.md",
+    "bytes": 11294
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/cip/core.py",
+    "bytes": 8062
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/cip/generate.py",
+    "bytes": 21132
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/cip/render-html.py",
+    "bytes": 14406
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/cip/search.py",
+    "bytes": 4988
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/icon/generate.py",
+    "bytes": 19035
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/logo/core.py",
+    "bytes": 6023
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/logo/generate.py",
+    "bytes": 33114
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/logo/search.py",
+    "bytes": 4745
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/logo/tests/test_generate.py",
+    "bytes": 19153
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/logo/tests/test_logo_stdout_encoding.py",
+    "bytes": 1682
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/tests/test_cip_generate.py",
+    "bytes": 4996
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/tests/test_cip_stdout_encoding.py",
+    "bytes": 2679
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/tests/test_env_file_encoding.py",
+    "bytes": 2697
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/design/scripts/tests/test_icon_generate.py",
+    "bytes": 7024
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/slides/SKILL.md",
+    "bytes": 1720
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/slides/references/copywriting-formulas.md",
+    "bytes": 2580
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/slides/references/create.md",
+    "bytes": 153
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/slides/references/html-template.md",
+    "bytes": 9004
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/slides/references/layout-patterns.md",
+    "bytes": 3667
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/slides/references/slide-strategies.md",
+    "bytes": 2691
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/LICENSE.txt",
+    "bytes": 11357
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/SKILL.md",
+    "bytes": 10945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/ArsenalSC-OFL.txt",
+    "bytes": 4373
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/ArsenalSC-Regular.ttf",
+    "bytes": 165848
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/BigShoulders-Bold.ttf",
+    "bytes": 94528
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/BigShoulders-OFL.txt",
+    "bytes": 4397
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/BigShoulders-Regular.ttf",
+    "bytes": 94396
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Boldonse-OFL.txt",
+    "bytes": 4390
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Boldonse-Regular.ttf",
+    "bytes": 77168
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Bold.ttf",
+    "bytes": 90952
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-OFL.txt",
+    "bytes": 4403
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/BricolageGrotesque-Regular.ttf",
+    "bytes": 90920
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Bold.ttf",
+    "bytes": 107352
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Italic.ttf",
+    "bytes": 108828
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-OFL.txt",
+    "bytes": 4394
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/CrimsonPro-Regular.ttf",
+    "bytes": 106696
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/DMMono-OFL.txt",
+    "bytes": 4392
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/DMMono-Regular.ttf",
+    "bytes": 48852
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/EricaOne-OFL.txt",
+    "bytes": 4410
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/EricaOne-Regular.ttf",
+    "bytes": 24872
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/GeistMono-Bold.ttf",
+    "bytes": 78304
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/GeistMono-OFL.txt",
+    "bytes": 4388
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/GeistMono-Regular.ttf",
+    "bytes": 78232
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Gloock-OFL.txt",
+    "bytes": 4381
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Gloock-Regular.ttf",
+    "bytes": 95156
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Bold.ttf",
+    "bytes": 136008
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-OFL.txt",
+    "bytes": 4363
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/IBMPlexMono-Regular.ttf",
+    "bytes": 133796
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Bold.ttf",
+    "bytes": 161000
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+    "bytes": 169840
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Italic.ttf",
+    "bytes": 170004
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/IBMPlexSerif-Regular.ttf",
+    "bytes": 160380
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Bold.ttf",
+    "bytes": 68084
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-BoldItalic.ttf",
+    "bytes": 70004
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Italic.ttf",
+    "bytes": 69900
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-OFL.txt",
+    "bytes": 4403
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/InstrumentSans-Regular.ttf",
+    "bytes": 68028
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Italic.ttf",
+    "bytes": 70868
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/InstrumentSerif-Regular.ttf",
+    "bytes": 69312
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Italiana-OFL.txt",
+    "bytes": 4394
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Italiana-Regular.ttf",
+    "bytes": 27184
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Bold.ttf",
+    "bytes": 114828
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-OFL.txt",
+    "bytes": 4399
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/JetBrainsMono-Regular.ttf",
+    "bytes": 114904
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Jura-Light.ttf",
+    "bytes": 154308
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Jura-Medium.ttf",
+    "bytes": 154488
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Jura-OFL.txt",
+    "bytes": 4380
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/LibreBaskerville-OFL.txt",
+    "bytes": 4449
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/LibreBaskerville-Regular.ttf",
+    "bytes": 147584
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Lora-Bold.ttf",
+    "bytes": 133828
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Lora-BoldItalic.ttf",
+    "bytes": 140332
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Lora-Italic.ttf",
+    "bytes": 139328
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Lora-OFL.txt",
+    "bytes": 4423
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Lora-Regular.ttf",
+    "bytes": 133888
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/NationalPark-Bold.ttf",
+    "bytes": 79208
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/NationalPark-OFL.txt",
+    "bytes": 4399
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/NationalPark-Regular.ttf",
+    "bytes": 76424
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-OFL.txt",
+    "bytes": 4363
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/NothingYouCouldDo-Regular.ttf",
+    "bytes": 32020
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Outfit-Bold.ttf",
+    "bytes": 55392
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Outfit-OFL.txt",
+    "bytes": 4389
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Outfit-Regular.ttf",
+    "bytes": 54912
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/PixelifySans-Medium.ttf",
+    "bytes": 51072
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/PixelifySans-OFL.txt",
+    "bytes": 4395
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/PoiretOne-OFL.txt",
+    "bytes": 4366
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/PoiretOne-Regular.ttf",
+    "bytes": 45244
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/RedHatMono-Bold.ttf",
+    "bytes": 34420
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/RedHatMono-OFL.txt",
+    "bytes": 4394
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/RedHatMono-Regular.ttf",
+    "bytes": 34488
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Silkscreen-OFL.txt",
+    "bytes": 4394
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Silkscreen-Regular.ttf",
+    "bytes": 31960
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/SmoochSans-Medium.ttf",
+    "bytes": 59704
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/SmoochSans-OFL.txt",
+    "bytes": 4396
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Tektur-Medium.ttf",
+    "bytes": 76248
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Tektur-OFL.txt",
+    "bytes": 4385
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/Tektur-Regular.ttf",
+    "bytes": 75604
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/WorkSans-Bold.ttf",
+    "bytes": 191304
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/WorkSans-BoldItalic.ttf",
+    "bytes": 175772
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/WorkSans-Italic.ttf",
+    "bytes": 174280
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/WorkSans-OFL.txt",
+    "bytes": 4397
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/WorkSans-Regular.ttf",
+    "bytes": 188916
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/YoungSerif-OFL.txt",
+    "bytes": 4398
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/canvas-fonts/YoungSerif-Regular.ttf",
+    "bytes": 105136
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/references/canvas-design-system.md",
+    "bytes": 7888
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/references/shadcn-accessibility.md",
+    "bytes": 9976
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/references/shadcn-components.md",
+    "bytes": 11155
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/references/shadcn-theming.md",
+    "bytes": 8672
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/references/tailwind-customization.md",
+    "bytes": 10171
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/references/tailwind-responsive.md",
+    "bytes": 8270
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/references/tailwind-utilities.md",
+    "bytes": 9980
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/.coverage",
+    "bytes": 53248
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/requirements.txt",
+    "bytes": 444
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/shadcn_add.py",
+    "bytes": 9588
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/tailwind_config_gen.py",
+    "bytes": 15784
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/tests/coverage-ui.json",
+    "bytes": 35121
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/tests/requirements.txt",
+    "bytes": 52
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+    "bytes": 10788
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+    "bytes": 20031
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/SKILL.md",
+    "bytes": 17960
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/app-interface.csv",
+    "bytes": 11046
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/catalog-summary.json",
+    "bytes": 2392
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/charts.csv",
+    "bytes": 23682
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/colors.csv",
+    "bytes": 38488
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/data-provenance.json",
+    "bytes": 47776
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/google-font-licenses.json",
+    "bytes": 433127
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/google-fonts.csv",
+    "bytes": 747241
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/icons.csv",
+    "bytes": 57945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/landing.csv",
+    "bytes": 25449
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/motion.csv",
+    "bytes": 22306
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+    "bytes": 823933
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/products.csv",
+    "bytes": 78382
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/react-performance.csv",
+    "bytes": 15080
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/angular.csv",
+    "bytes": 19863
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/astro.csv",
+    "bytes": 14591
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/avalonia.csv",
+    "bytes": 27327
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/flutter.csv",
+    "bytes": 14192
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+    "bytes": 16551
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/javafx.csv",
+    "bytes": 33577
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+    "bytes": 12295
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/laravel.csv",
+    "bytes": 20163
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/nextjs.csv",
+    "bytes": 18687
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+    "bytes": 32292
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+    "bytes": 23014
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+    "bytes": 32178
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/react-native.csv",
+    "bytes": 14049
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/react.csv",
+    "bytes": 21166
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/shadcn.csv",
+    "bytes": 23184
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/svelte.csv",
+    "bytes": 15078
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/swiftui.csv",
+    "bytes": 15323
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/threejs.csv",
+    "bytes": 46769
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/uno.csv",
+    "bytes": 30091
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/uwp.csv",
+    "bytes": 24692
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/vue.csv",
+    "bytes": 12813
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/winui.csv",
+    "bytes": 27890
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/stacks/wpf.csv",
+    "bytes": 24158
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/styles.csv",
+    "bytes": 152958
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/typography.csv",
+    "bytes": 49997
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/ui-reasoning.csv",
+    "bytes": 78979
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/data/ux-guidelines.csv",
+    "bytes": 41929
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/references/pro-rules.md",
+    "bytes": 10909
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/references/quick-reference.md",
+    "bytes": 27369
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/core.py",
+    "bytes": 50315
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/design_system.py",
+    "bytes": 83165
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/preview.py",
+    "bytes": 20012
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/reasoning_contract.py",
+    "bytes": 5824
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/search.py",
+    "bytes": 15565
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+    "bytes": 1079
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+    "bytes": 1772
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+    "bytes": 480
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+    "bytes": 328
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+    "bytes": 97
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+    "bytes": 495
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+    "bytes": 571
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+    "bytes": 370
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+    "bytes": 87
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+    "bytes": 81
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+    "bytes": 89426
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+    "bytes": 57756
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+    "bytes": 6103
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_ambient_motion.py",
+    "bytes": 5234
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py",
+    "bytes": 3536
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+    "bytes": 19466
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+    "bytes": 2947
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_cjk_search_aliases.py",
+    "bytes": 2644
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_core.py",
+    "bytes": 17695
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+    "bytes": 8954
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+    "bytes": 19513
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+    "bytes": 10913
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+    "bytes": 11164
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+    "bytes": 2261
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+    "bytes": 13259
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_detect_page_type.py",
+    "bytes": 828
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+    "bytes": 4045
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+    "bytes": 4702
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_map_guidance.py",
+    "bytes": 3926
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_map_product_types.py",
+    "bytes": 2198
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+    "bytes": 8375
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+    "bytes": 8430
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py",
+    "bytes": 11945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_search_cli_options.py",
+    "bytes": 4301
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+    "bytes": 4305
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+    "bytes": 7425
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+    "bytes": 5874
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+    "bytes": 8288
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.claude/skills/ui-ux-pro-max/scripts/validate_data.py",
+    "bytes": 52683
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.gitattributes",
+    "bytes": 1206
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/ISSUE_TEMPLATE/bug_report.yml",
+    "bytes": 1157
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/ISSUE_TEMPLATE/feature_request.yml",
+    "bytes": 731
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 650
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/copilot-instructions.md",
+    "bytes": 5049
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/workflows/bump-versions.yml",
+    "bytes": 2179
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/workflows/check-asset-sync.yml",
+    "bytes": 10997
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/workflows/refresh-catalogs.yml",
+    "bytes": 9562
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/workflows/release.yml",
+    "bytes": 2156
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/workflows/smoke-stacks.yml",
+    "bytes": 894
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.github/workflows/tests.yml",
+    "bytes": 2040
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.gitignore",
+    "bytes": 568
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/.releaserc.json",
+    "bytes": 640
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/AGENTS.md",
+    "bytes": 4871
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/CLAUDE.md",
+    "bytes": 6457
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/CODE_OF_CONDUCT.md",
+    "bytes": 1978
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/CONTRIBUTING.md",
+    "bytes": 6839
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/LICENSE",
+    "bytes": 1075
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.az.md",
+    "bytes": 44454
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.fa.md",
+    "bytes": 57301
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.fr.md",
+    "bytes": 47486
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.id.md",
+    "bytes": 36049
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.ja.md",
+    "bytes": 51647
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.ko.md",
+    "bytes": 33984
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.md",
+    "bytes": 45958
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.tr.md",
+    "bytes": 49378
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.uk.md",
+    "bytes": 64187
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.vi.md",
+    "bytes": 41673
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/README.zh.md",
+    "bytes": 45732
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/SECURITY.md",
+    "bytes": 1499
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/.gitignore",
+    "bytes": 36
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/.npmignore",
+    "bytes": 39
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/README.md",
+    "bytes": 3557
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/app-interface.csv",
+    "bytes": 11046
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/catalog-summary.json",
+    "bytes": 2392
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/charts.csv",
+    "bytes": 23682
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/colors.csv",
+    "bytes": 38488
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/data-provenance.json",
+    "bytes": 47776
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/google-font-licenses.json",
+    "bytes": 433127
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/google-fonts.csv",
+    "bytes": 747241
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/icons.csv",
+    "bytes": 57945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/landing.csv",
+    "bytes": 25449
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/motion.csv",
+    "bytes": 22306
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/phosphor-icons-upstream.json",
+    "bytes": 823933
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/products.csv",
+    "bytes": 78382
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/react-performance.csv",
+    "bytes": 15080
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/angular.csv",
+    "bytes": 19863
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/astro.csv",
+    "bytes": 14591
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/avalonia.csv",
+    "bytes": 27327
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/flutter.csv",
+    "bytes": 14192
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/html-tailwind.csv",
+    "bytes": 16551
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/javafx.csv",
+    "bytes": 33577
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/jetpack-compose.csv",
+    "bytes": 12295
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/laravel.csv",
+    "bytes": 20163
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/nextjs.csv",
+    "bytes": 18687
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/nuxt-ui.csv",
+    "bytes": 32292
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/nuxtjs.csv",
+    "bytes": 23014
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/pyside6-qss.csv",
+    "bytes": 32178
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/react-native.csv",
+    "bytes": 14049
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/react.csv",
+    "bytes": 21166
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/shadcn.csv",
+    "bytes": 23184
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/svelte.csv",
+    "bytes": 15078
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/swiftui.csv",
+    "bytes": 15323
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/threejs.csv",
+    "bytes": 46769
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/uno.csv",
+    "bytes": 30091
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/uwp.csv",
+    "bytes": 24692
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/vue.csv",
+    "bytes": 12813
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/winui.csv",
+    "bytes": 27890
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/stacks/wpf.csv",
+    "bytes": 24158
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/styles.csv",
+    "bytes": 152958
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/typography.csv",
+    "bytes": 49997
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/ui-reasoning.csv",
+    "bytes": 78979
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/data/ux-guidelines.csv",
+    "bytes": 41929
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/core.py",
+    "bytes": 50315
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/design_system.py",
+    "bytes": 83165
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/preview.py",
+    "bytes": 20012
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/reasoning_contract.py",
+    "bytes": 5824
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/search.py",
+    "bytes": 15565
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/google-api.json",
+    "bytes": 1079
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/google-catalog.json",
+    "bytes": 1772
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/google-existing.csv",
+    "bytes": 480
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/google-metadata.json",
+    "bytes": 328
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/google-overrides.json",
+    "bytes": 97
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/icons-curated.csv",
+    "bytes": 495
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/phosphor-core.json",
+    "bytes": 571
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/phosphor-package.json",
+    "bytes": 370
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+    "bytes": 87
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+    "bytes": 81
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/relevance-baseline.json",
+    "bytes": 89426
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/relevance-cases.json",
+    "bytes": 57756
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/fixtures/relevance-thresholds.json",
+    "bytes": 6103
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_ambient_motion.py",
+    "bytes": 5234
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_ansi_display_width.py",
+    "bytes": 3536
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_catalog_refresh.py",
+    "bytes": 19466
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_catalog_summary_line_endings.py",
+    "bytes": 2947
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_cjk_search_aliases.py",
+    "bytes": 2644
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_core.py",
+    "bytes": 17695
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_core_data_quality.py",
+    "bytes": 8954
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_data_contracts.py",
+    "bytes": 19513
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_design_system_mode.py",
+    "bytes": 10913
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_design_system_preview.py",
+    "bytes": 11164
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_design_system_stack.py",
+    "bytes": 2261
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_design_system_tokens.py",
+    "bytes": 13259
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_detect_page_type.py",
+    "bytes": 828
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_form_error_handling.py",
+    "bytes": 4045
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_ime_composition.py",
+    "bytes": 4702
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_map_guidance.py",
+    "bytes": 3926
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_map_product_types.py",
+    "bytes": 2198
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_native_desktop_stack_freshness.py",
+    "bytes": 8375
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_relevance_evaluator.py",
+    "bytes": 8430
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_rtl_support.py",
+    "bytes": 11945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_search_cli_options.py",
+    "bytes": 4301
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_skill_script_paths.py",
+    "bytes": 4305
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_style_taxonomy.py",
+    "bytes": 7425
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_text_layout_resilience.py",
+    "bytes": 5874
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/tests/test_web_stack_freshness.py",
+    "bytes": 8288
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/scripts/validate_data.py",
+    "bytes": 52683
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/banner-design/SKILL.md",
+    "bytes": 7071
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/banner-design/references/banner-sizes-and-styles.md",
+    "bytes": 4993
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/SKILL.md",
+    "bytes": 3926
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/approval-checklist.md",
+    "bytes": 4224
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/asset-organization.md",
+    "bytes": 5110
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/brand-guideline-template.md",
+    "bytes": 3572
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/color-palette-management.md",
+    "bytes": 4404
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/consistency-checklist.md",
+    "bytes": 1926
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/logo-usage-rules.md",
+    "bytes": 5464
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/messaging-framework.md",
+    "bytes": 1763
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/typography-specifications.md",
+    "bytes": 5060
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/update.md",
+    "bytes": 3842
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/visual-identity.md",
+    "bytes": 1884
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/references/voice-framework.md",
+    "bytes": 1997
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/scripts/extract-colors.cjs",
+    "bytes": 9182
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/scripts/inject-brand-context.cjs",
+    "bytes": 9677
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/scripts/sync-brand-to-tokens.cjs",
+    "bytes": 15233
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/scripts/tests/test_sync_brand_to_tokens.py",
+    "bytes": 14370
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/scripts/validate-asset.cjs",
+    "bytes": 10173
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/brand/templates/brand-guidelines-starter.md",
+    "bytes": 7076
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/SKILL.md",
+    "bytes": 7458
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-backgrounds.csv",
+    "bytes": 1038
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-charts.csv",
+    "bytes": 8631
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-color-logic.csv",
+    "bytes": 877
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-copy.csv",
+    "bytes": 6427
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-layout-logic.csv",
+    "bytes": 981
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-layouts.csv",
+    "bytes": 8760
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-strategies.csv",
+    "bytes": 8232
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/data/slide-typography.csv",
+    "bytes": 735
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/references/component-specs.md",
+    "bytes": 6914
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/references/component-tokens.md",
+    "bytes": 4986
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/references/primitive-tokens.md",
+    "bytes": 4562
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/references/semantic-tokens.md",
+    "bytes": 4245
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/references/states-and-variants.md",
+    "bytes": 4789
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/references/tailwind-integration.md",
+    "bytes": 5633
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/references/token-architecture.md",
+    "bytes": 5365
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/embed-tokens.cjs",
+    "bytes": 2726
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/fetch-background.py",
+    "bytes": 13152
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/generate-slide.py",
+    "bytes": 28613
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/generate-tokens.cjs",
+    "bytes": 4968
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/html-token-validator.py",
+    "bytes": 13178
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/search-slides.py",
+    "bytes": 9674
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/slide-token-validator.py",
+    "bytes": 973
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/slide_search_core.py",
+    "bytes": 14756
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/tests/test_html_token_validator.py",
+    "bytes": 774
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/tests/test_utf8_io.py",
+    "bytes": 2615
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/tests/test_validate_tokens.py",
+    "bytes": 1895
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/scripts/validate-tokens.cjs",
+    "bytes": 5942
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design-system/templates/design-tokens-starter.json",
+    "bytes": 7184
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/SKILL.md",
+    "bytes": 14850
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/cip/deliverables.csv",
+    "bytes": 13385
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/cip/industries.csv",
+    "bytes": 4935
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/cip/mockup-contexts.csv",
+    "bytes": 5205
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/cip/styles.csv",
+    "bytes": 5967
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/icon/styles.csv",
+    "bytes": 2250
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/logo/colors.csv",
+    "bytes": 10674
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/logo/industries.csv",
+    "bytes": 13274
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/data/logo/styles.csv",
+    "bytes": 13678
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/banner-sizes-and-styles.md",
+    "bytes": 4993
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/cip-deliverable-guide.md",
+    "bytes": 1735
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/cip-design.md",
+    "bytes": 4385
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/cip-prompt-engineering.md",
+    "bytes": 2493
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/cip-style-guide.md",
+    "bytes": 2357
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/design-routing.md",
+    "bytes": 5778
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/icon-design.md",
+    "bytes": 4151
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/logo-color-psychology.md",
+    "bytes": 3341
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/logo-design.md",
+    "bytes": 4927
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/logo-prompt-engineering.md",
+    "bytes": 4314
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/logo-style-guide.md",
+    "bytes": 3435
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/slides-copywriting-formulas.md",
+    "bytes": 2580
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/slides-create.md",
+    "bytes": 153
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/slides-html-template.md",
+    "bytes": 9004
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/slides-layout-patterns.md",
+    "bytes": 3667
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/slides-strategies.md",
+    "bytes": 2691
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/slides.md",
+    "bytes": 1742
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/references/social-photos-design.md",
+    "bytes": 11294
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/cip/core.py",
+    "bytes": 8062
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/cip/generate.py",
+    "bytes": 21132
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/cip/render-html.py",
+    "bytes": 14406
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/cip/search.py",
+    "bytes": 4988
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/icon/generate.py",
+    "bytes": 19035
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/logo/core.py",
+    "bytes": 6023
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/logo/generate.py",
+    "bytes": 33114
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/logo/search.py",
+    "bytes": 4745
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/logo/tests/test_generate.py",
+    "bytes": 19153
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/logo/tests/test_logo_stdout_encoding.py",
+    "bytes": 1682
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/tests/test_cip_generate.py",
+    "bytes": 4996
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/tests/test_cip_stdout_encoding.py",
+    "bytes": 2679
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/tests/test_env_file_encoding.py",
+    "bytes": 2697
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/design/scripts/tests/test_icon_generate.py",
+    "bytes": 7024
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/slides/SKILL.md",
+    "bytes": 1720
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/slides/references/copywriting-formulas.md",
+    "bytes": 2580
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/slides/references/create.md",
+    "bytes": 153
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/slides/references/html-template.md",
+    "bytes": 9004
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/slides/references/layout-patterns.md",
+    "bytes": 3667
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/slides/references/slide-strategies.md",
+    "bytes": 2691
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/LICENSE.txt",
+    "bytes": 11357
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/SKILL.md",
+    "bytes": 10945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/references/canvas-design-system.md",
+    "bytes": 7888
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/references/shadcn-accessibility.md",
+    "bytes": 9976
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/references/shadcn-components.md",
+    "bytes": 11155
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/references/shadcn-theming.md",
+    "bytes": 8672
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/references/tailwind-customization.md",
+    "bytes": 10171
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/references/tailwind-responsive.md",
+    "bytes": 8270
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/references/tailwind-utilities.md",
+    "bytes": 9980
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/scripts/requirements.txt",
+    "bytes": 444
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/scripts/shadcn_add.py",
+    "bytes": 9588
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/scripts/tailwind_config_gen.py",
+    "bytes": 15784
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/scripts/tests/coverage-ui.json",
+    "bytes": 35121
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/scripts/tests/requirements.txt",
+    "bytes": 52
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/scripts/tests/test_shadcn_add.py",
+    "bytes": 10788
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py",
+    "bytes": 20031
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/base/quick-reference.md",
+    "bytes": 30261
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/base/skill-content.md",
+    "bytes": 30385
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/agent.json",
+    "bytes": 1475
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/amazonq.json",
+    "bytes": 949
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/augment.json",
+    "bytes": 905
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/autoclaw.json",
+    "bytes": 1485
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/claude.json",
+    "bytes": 1475
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/codebuddy.json",
+    "bytes": 1458
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/codewhale.json",
+    "bytes": 1458
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/codex.json",
+    "bytes": 1446
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/continue.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/copilot.json",
+    "bytes": 1488
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/cursor.json",
+    "bytes": 1449
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/droid.json",
+    "bytes": 1480
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/gemini.json",
+    "bytes": 1453
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/kilocode.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/kimi.json",
+    "bytes": 1453
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/kiro.json",
+    "bytes": 1450
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/minimax.json",
+    "bytes": 1457
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/openclaw.json",
+    "bytes": 1453
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/opencode.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/qoder.json",
+    "bytes": 1446
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/roocode.json",
+    "bytes": 1452
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/trae.json",
+    "bytes": 1443
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/universal.json",
+    "bytes": 1472
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/warp.json",
+    "bytes": 896
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/windsurf.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/assets/templates/platforms/zcode.json",
+    "bytes": 1446
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/bun.lock",
+    "bytes": 5611
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/package-lock.json",
+    "bytes": 14830
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/package.json",
+    "bytes": 2435
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/playwright.config.ts",
+    "bytes": 373
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/scripts/build.mjs",
+    "bytes": 1024
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/scripts/run-python.mjs",
+    "bytes": 429
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/scripts/sync-assets.mjs",
+    "bytes": 8734
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/commands/init.ts",
+    "bytes": 8544
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/commands/uninstall.ts",
+    "bytes": 5822
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/commands/update.ts",
+    "bytes": 6309
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/commands/versions.ts",
+    "bytes": 1322
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/index.ts",
+    "bytes": 3390
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/types/index.ts",
+    "bytes": 2679
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/utils/detect.ts",
+    "bytes": 5320
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/utils/extract.ts",
+    "bytes": 4144
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/utils/github.ts",
+    "bytes": 5120
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/utils/logger.ts",
+    "bytes": 441
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/src/utils/template.ts",
+    "bytes": 17892
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/agent-query-contract.spec.ts",
+    "bytes": 5275
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/banner-design-path-contract.spec.ts",
+    "bytes": 2243
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/cli-reliability.spec.ts",
+    "bytes": 8035
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/copilot-skills.spec.ts",
+    "bytes": 7984
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/detect.spec.ts",
+    "bytes": 2025
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/dry-run.spec.ts",
+    "bytes": 7674
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/kimi-skills.spec.ts",
+    "bytes": 2166
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/legacy-cleanup.spec.ts",
+    "bytes": 2619
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/minimax-skills.spec.ts",
+    "bytes": 2149
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/preview.spec.ts",
+    "bytes": 1240
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tests/e2e/template-script-paths.spec.ts",
+    "bytes": 3192
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/cli/tsconfig.json",
+    "bytes": 396
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/docs/INSTALL.md",
+    "bytes": 6344
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/docs/ime-composition.md",
+    "bytes": 5218
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/docs/journals/260812-1844-search-data-quality-planning.md",
+    "bytes": 3307
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/docs/journals/260813-0816-phase-6-accessibility-refresh.md",
+    "bytes": 2913
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/docs/journals/260813-1622-phase-7-web-stack-freshness.md",
+    "bytes": 3263
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/docs/journals/260813-1800-search-data-overhaul-completion.md",
+    "bytes": 3245
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/docs/三个 data-scripts-templates 的区别.md",
+    "bytes": 1774
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/.gitignore",
+    "bytes": 52
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/app/globals.css",
+    "bytes": 414
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/app/layout.tsx",
+    "bytes": 569
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/app/page.tsx",
+    "bytes": 435
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/app/providers.tsx",
+    "bytes": 263
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/CodeSnippet.tsx",
+    "bytes": 1785
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/ColorPalette.tsx",
+    "bytes": 1542
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/DarkModeToggle.tsx",
+    "bytes": 1322
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/ExpandableSection.tsx",
+    "bytes": 1077
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/FilterBar.tsx",
+    "bytes": 3516
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/GalleryGrid.tsx",
+    "bytes": 3363
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/InteractiveChecklist.tsx",
+    "bytes": 1653
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/MetadataBadges.tsx",
+    "bytes": 3323
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/PhoneMockup.tsx",
+    "bytes": 3133
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/SearchInput.tsx",
+    "bytes": 1892
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/StyleCard.tsx",
+    "bytes": 4765
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/StyleCardTitle.tsx",
+    "bytes": 930
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/StyleDetailModal.tsx",
+    "bytes": 9921
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/StylePreview.tsx",
+    "bytes": 2881
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/StyleStatusBadge.tsx",
+    "bytes": 608
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/UIControlsShowcase.tsx",
+    "bytes": 15485
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/metadata-badges.test.tsx",
+    "bytes": 3277
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/components/style-card.test.tsx",
+    "bytes": 4114
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/data/styles.csv",
+    "bytes": 152958
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/lib/colorExtractor.ts",
+    "bytes": 842
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/lib/cssGenerator.ts",
+    "bytes": 3240
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/lib/filterStyles.ts",
+    "bytes": 1330
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/lib/nestedControl.ts",
+    "bytes": 1585
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/lib/parseStyles.test.ts",
+    "bytes": 3044
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/lib/parseStyles.ts",
+    "bytes": 4114
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/lib/types.ts",
+    "bytes": 883
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/next-env.d.ts",
+    "bytes": 228
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/next.config.js",
+    "bytes": 93
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/package-lock.json",
+    "bytes": 55584
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/package.json",
+    "bytes": 709
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/postcss.config.js",
+    "bytes": 83
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/tailwind.config.ts",
+    "bytes": 243
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/tsconfig.json",
+    "bytes": 562
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/gallery/tsconfig.test.json",
+    "bytes": 735
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/preview/xiaomaomi-app.html",
+    "bytes": 15303
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/build-styles.sh",
+    "bytes": 426
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/healthcare-dashboard/index.html",
+    "bytes": 23373
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/healthcare-dashboard/styles.css",
+    "bytes": 10259
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/healthcare-dashboard/tailwind.config.js",
+    "bytes": 561
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/healthcare-dashboard/vendor/chart.umd.min.js",
+    "bytes": 210040
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/portfolio-dark/index.html",
+    "bytes": 27314
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/portfolio-dark/styles.css",
+    "bytes": 14506
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/portfolio-dark/tailwind.config.js",
+    "bytes": 492
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/saas-landing/index.html",
+    "bytes": 27318
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/saas-landing/styles.css",
+    "bytes": 12321
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/projects/saas-landing/tailwind.config.js",
+    "bytes": 434
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/screenshots/website.png",
+    "bytes": 1129328
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/evaluate-relevance.py",
+    "bytes": 12374
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/generate-catalog-summary.py",
+    "bytes": 5572
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/refresh-google-fonts.py",
+    "bytes": 26900
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/refresh-icon-catalog.py",
+    "bytes": 10378
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/relevance_metrics.py",
+    "bytes": 8536
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/smoke-domains.sh",
+    "bytes": 3028
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/smoke-stacks.sh",
+    "bytes": 4477
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/sync-release-version.mjs",
+    "bytes": 2360
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/tests/test_community_docs.py",
+    "bytes": 2685
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/validate-agent-guide.py",
+    "bytes": 8368
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/scripts/validate-csv.py",
+    "bytes": 2861
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/skill.json",
+    "bytes": 943
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/app-interface.csv",
+    "bytes": 11046
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/catalog-summary.json",
+    "bytes": 2392
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/charts.csv",
+    "bytes": 23682
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/colors.csv",
+    "bytes": 38488
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/data-provenance.json",
+    "bytes": 47776
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/google-font-licenses.json",
+    "bytes": 433127
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/google-fonts.csv",
+    "bytes": 747241
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/icons.csv",
+    "bytes": 57945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/landing.csv",
+    "bytes": 25449
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/motion.csv",
+    "bytes": 22306
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+    "bytes": 823933
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/products.csv",
+    "bytes": 78382
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/react-performance.csv",
+    "bytes": 15080
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/angular.csv",
+    "bytes": 19863
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/astro.csv",
+    "bytes": 14591
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/avalonia.csv",
+    "bytes": 27327
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/flutter.csv",
+    "bytes": 14192
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+    "bytes": 16551
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/javafx.csv",
+    "bytes": 33577
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+    "bytes": 12295
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/laravel.csv",
+    "bytes": 20163
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/nextjs.csv",
+    "bytes": 18687
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+    "bytes": 32292
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+    "bytes": 23014
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+    "bytes": 32178
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/react-native.csv",
+    "bytes": 14049
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/react.csv",
+    "bytes": 21166
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/shadcn.csv",
+    "bytes": 23184
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/svelte.csv",
+    "bytes": 15078
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/swiftui.csv",
+    "bytes": 15323
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/threejs.csv",
+    "bytes": 46769
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/uno.csv",
+    "bytes": 30091
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/uwp.csv",
+    "bytes": 24692
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/vue.csv",
+    "bytes": 12813
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/winui.csv",
+    "bytes": 27890
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/stacks/wpf.csv",
+    "bytes": 24158
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/styles.csv",
+    "bytes": 152958
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/typography.csv",
+    "bytes": 49997
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/ui-reasoning.csv",
+    "bytes": 78979
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/data/ux-guidelines.csv",
+    "bytes": 41929
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/core.py",
+    "bytes": 50315
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/design_system.py",
+    "bytes": 83165
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/preview.py",
+    "bytes": 20012
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/reasoning_contract.py",
+    "bytes": 5824
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/search.py",
+    "bytes": 15565
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+    "bytes": 1079
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+    "bytes": 1772
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+    "bytes": 480
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+    "bytes": 328
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+    "bytes": 97
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+    "bytes": 495
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+    "bytes": 571
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+    "bytes": 370
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+    "bytes": 87
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+    "bytes": 81
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+    "bytes": 89426
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+    "bytes": 57756
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+    "bytes": 6103
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_ambient_motion.py",
+    "bytes": 5234
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py",
+    "bytes": 3536
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+    "bytes": 19466
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+    "bytes": 2947
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_cjk_search_aliases.py",
+    "bytes": 2644
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_core.py",
+    "bytes": 17695
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+    "bytes": 8954
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+    "bytes": 19513
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+    "bytes": 10913
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+    "bytes": 11164
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+    "bytes": 2261
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+    "bytes": 13259
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_detect_page_type.py",
+    "bytes": 828
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+    "bytes": 4045
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+    "bytes": 4702
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_map_guidance.py",
+    "bytes": 3926
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_map_product_types.py",
+    "bytes": 2198
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+    "bytes": 8375
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+    "bytes": 8430
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_rtl_support.py",
+    "bytes": 11945
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_search_cli_options.py",
+    "bytes": 4301
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+    "bytes": 4305
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+    "bytes": 7425
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+    "bytes": 5874
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+    "bytes": 8288
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/scripts/validate_data.py",
+    "bytes": 52683
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/base/quick-reference.md",
+    "bytes": 30261
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/base/skill-content.md",
+    "bytes": 30385
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/agent.json",
+    "bytes": 1475
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/amazonq.json",
+    "bytes": 949
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/augment.json",
+    "bytes": 905
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/autoclaw.json",
+    "bytes": 1485
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/claude.json",
+    "bytes": 1475
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/codebuddy.json",
+    "bytes": 1458
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/codewhale.json",
+    "bytes": 1458
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/codex.json",
+    "bytes": 1446
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/continue.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/copilot.json",
+    "bytes": 1488
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/cursor.json",
+    "bytes": 1449
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/droid.json",
+    "bytes": 1480
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/gemini.json",
+    "bytes": 1453
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/kilocode.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/kimi.json",
+    "bytes": 1453
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/kiro.json",
+    "bytes": 1450
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/minimax.json",
+    "bytes": 1457
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/openclaw.json",
+    "bytes": 1453
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/opencode.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/qoder.json",
+    "bytes": 1446
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/roocode.json",
+    "bytes": 1452
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/trae.json",
+    "bytes": 1443
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/universal.json",
+    "bytes": 1472
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/warp.json",
+    "bytes": 896
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/windsurf.json",
+    "bytes": 1455
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/src/ui-ux-pro-max/templates/platforms/zcode.json",
+    "bytes": 1446
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/.claude/agents/design-review.md",
+    "bytes": 4567
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/.claude/commands/design-plan.md",
+    "bytes": 1307
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/.claude/commands/design-review.md",
+    "bytes": 709
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/.claude/settings.json",
+    "bytes": 367
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/.github/workflows/design-review.yml",
+    "bytes": 1368
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/.gitignore",
+    "bytes": 390
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/.mcp.json",
+    "bytes": 376
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/CLAUDE.md",
+    "bytes": 4350
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/README.md",
+    "bytes": 4520
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/docs/SETUP.md",
+    "bytes": 2674
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/docs/STACK.md",
+    "bytes": 3742
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/docs/WORKFLOW.md",
+    "bytes": 3370
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/README.md",
+    "bytes": 2932
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/report.json",
+    "bytes": 1215
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/report.md",
+    "bytes": 1267
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/screenshots/desktop-1440.png",
+    "bytes": 515579
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/screenshots/laptop-1024.png",
+    "bytes": 310986
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/screenshots/mobile-360.png",
+    "bytes": 190704
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/screenshots/mobile-390.png",
+    "bytes": 196801
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/screenshots/tablet-768.png",
+    "bytes": 282633
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/examples/juniper-audit/screenshots/wide-1920.png",
+    "bytes": 588890
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/package.json",
+    "bytes": 622
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/scripts/design-audit.mjs",
+    "bytes": 11310
+  },
+  {
+    "path": "ui-ux-pro-max-skill-main/stack/scripts/setup.sh",
+    "bytes": 1417
+  }
+]

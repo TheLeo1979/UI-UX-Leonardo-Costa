@@ -1,0 +1,531 @@
+{
+  "versao": 3,
+  "natureza": "Requisito obrigatório da futura skill, revisado por instrução do usuário em 03/12/2026.",
+  "regraCentral": "Aplicar o conhecimento extraído e documentado como regras operacionais obrigatórias. Cada regra deve indicar a condição que a aciona, a ação exigida, a verificação e a fonte. Condição de aplicação não torna a regra opcional: quando a condição ocorrer, executar e conferir.",
+  "coberturaDoConhecimento": {
+    "escopo": "Todo ensinamento efetivamente recuperado dos estudos Samux/Ale e todo recurso preservado da base recebida deve ser rastreado na construção.",
+    "destinos": [
+      "regra obrigatória",
+      "regra obrigatória condicionada ao contexto",
+      "parâmetro de exemplo ligado a uma regra",
+      "recurso cuja seleção segue regra",
+      "conteúdo sem ensinamento, com motivo registrado",
+      "trecho incompleto, com lacuna registrada"
+    ],
+    "criterio": "Nenhum ensinamento acessível pode desaparecer silenciosamente. A matriz de rastreabilidade deve ligar cada unidade de aprendizado a um destino e, quando houver ensinamento, a um identificador de regra.",
+    "limite": "Não converter fala não recuperada em regra inventada. Não atribuir ao autor uma síntese criada por nós. A exigência de regras não transforma preferência visual, promoção ou parâmetro de exemplo em norma universal."
+  },
+  "entrevista": {
+    "obrigatoria": true,
+    "inicio": "Em um projeto novo, iniciar pela identificação da pessoa e do projeto, finalidade, função e decisões que a aplicação deve apoiar, antes de propor telas ou código.",
+    "conducao": "Conduzir em blocos curtos, normalmente de três a cinco perguntas relacionadas. Aprofundar respostas vagas com exemplos reais. A quantidade de blocos depende da aplicação; não encerrar apenas porque um formulário fixo foi preenchido.",
+    "continuidade": "Ler primeiro respostas e documentos já disponíveis. Em projeto conhecido, retomar o levantamento salvo e perguntar apenas o que falta ou mudou. Não repetir perguntas respondidas, não inventar respostas e não exigir nome civil; nome de preferência é suficiente.",
+    "pendencias": "Registrar não sabe, a definir e não se aplica de forma distinta. Cada pendência deve ter impacto, responsável por esclarecer quando conhecido e próxima ação. Não apresentar hipótese como requisito confirmado.",
+    "critica": "Detectar contradições, necessidades incompatíveis e soluções pedidas sem problema claro; explicá-las e aprofundar com a pessoa. Oferecer opções compreensíveis quando ela não souber responder.",
+    "conclusao": "Consolidar o entendimento e devolver o levantamento para correção. Resolver lacunas que alterem escopo, fluxos centrais, dados, permissões ou critérios de sucesso antes de produzir a solução correspondente. Questões secundárias podem permanecer registradas como pendências explícitas.",
+    "blocos": [
+      {
+        "id": "identificacao",
+        "nome": "Pessoa, projeto e intenção",
+        "perguntas": [
+          "Como você prefere ser chamada ou chamado?",
+          "Qual é o nome do projeto, mesmo que provisório?",
+          "O que você quer criar ou melhorar?",
+          "Para que serve essa aplicação e qual é sua função principal?",
+          "Que tarefas ela executa e que decisões ela deve ajudar alguém a tomar?",
+          "Qual é sua participação e quais decisões você pode tomar no projeto?"
+        ],
+        "saida": "Identificação de preferência, projeto, finalidade, escopo inicial e responsáveis por decisões."
+      },
+      {
+        "id": "problema-negocio",
+        "nome": "Problema, contexto e resultado",
+        "perguntas": [
+          "Qual problema motivou o projeto?",
+          "Como isso é feito hoje e onde falha?",
+          "Pode contar uma situação real recente?",
+          "Que resultado a pessoa usuária e a organização precisam obter?",
+          "Como saberemos que o projeto funcionou? Existe uma medida atual para comparar?",
+          "O que já existe, o que deve ser preservado e o que está fora do escopo?"
+        ],
+        "saida": "Problemas, evidências disponíveis, hipóteses, objetivos, limites e critérios de sucesso."
+      },
+      {
+        "id": "publico-papeis",
+        "nome": "Público, papéis e uso",
+        "perguntas": [
+          "Quem vai usar e quais tipos de usuário existem?",
+          "Quais tarefas e permissões são diferentes para cada papel?",
+          "Quem usa com frequência e quem usa ocasionalmente?",
+          "Qual a familiaridade dessas pessoas com a tarefa e com tecnologia?",
+          "Em quais dispositivos, idiomas e condições de conexão usarão?",
+          "Quais necessidades de acessibilidade, leitura, ampliação de texto, teclado ou assistência precisam ser consideradas?"
+        ],
+        "saida": "Perfis e necessidades baseados no contexto informado, matriz inicial de papéis e condições de uso."
+      },
+      {
+        "id": "jornadas-funcoes",
+        "nome": "Tarefas, funções e jornadas",
+        "perguntas": [
+          "Qual é a tarefa mais importante? Descreva do começo ao fim.",
+          "O que dispara a tarefa, o que a pessoa precisa saber e qual resultado a encerra?",
+          "Quais outras funções são indispensáveis e quais podem ficar para depois?",
+          "Onde há busca, comparação, cadastro, edição, aprovação, pagamento ou colaboração?",
+          "O que pode dar errado e como a pessoa corrige, volta, cancela ou desfaz?",
+          "Quais filtros, seleção, rascunho e posição precisam ser preservados no retorno?"
+        ],
+        "saida": "Jornadas por papel, requisitos funcionais, caminhos alternativos, recuperação e prioridades."
+      },
+      {
+        "id": "regras-dados",
+        "nome": "Regras de negócio e informação",
+        "perguntas": [
+          "Quais regras determinam cálculos, validações, estados, limites e prioridades?",
+          "Quando uma alteração passa a valer: imediatamente, ao salvar ou após aprovação?",
+          "Quais dados entram, de onde vêm, quem altera e com que frequência se atualizam?",
+          "Como tratar dado ausente, incorreto, duplicado, antigo ou conflitante?",
+          "Quem pode visualizar, criar, editar, aprovar e excluir cada informação?",
+          "Existem registros de histórico, auditoria, exportação, importação ou retenção necessários?"
+        ],
+        "saida": "Regras verificáveis, entidades e campos, permissões, ciclo de vida e exceções."
+      },
+      {
+        "id": "conteudo-arquitetura",
+        "nome": "Conteúdo e organização",
+        "perguntas": [
+          "Quais informações e ações precisam aparecer em cada etapa?",
+          "Qual o volume habitual e máximo de registros?",
+          "Como as pessoas procuram e nomeiam essas informações?",
+          "Quais seções, menus, buscas, filtros, ordenações e comparações serão necessários?",
+          "Quem produz os textos, imagens e demais conteúdos? Já existem?",
+          "Quais mensagens, notificações, orientações e relatórios a aplicação precisa emitir?"
+        ],
+        "saida": "Inventário de conteúdo, navegação inicial, vocabulário e responsabilidades editoriais."
+      },
+      {
+        "id": "visual-interacao",
+        "nome": "Identidade visual e experiência desejada",
+        "perguntas": [
+          "Já existe marca, design system, biblioteca de componentes ou interface que deve ser preservada?",
+          "Que sensação e grau de formalidade combinam com o projeto?",
+          "Quais referências você gosta ou rejeita e por quê?",
+          "Há cores, fontes, assets, temas claro/escuro ou restrições de marca?",
+          "A prioridade é operação rápida e densa, exploração, leitura ou apresentação?",
+          "Que movimentos, gestos ou efeitos realmente ajudam a tarefa? Há limitações relevantes?"
+        ],
+        "saida": "Restrições visuais, referências justificadas, densidade e critérios de interação; sem escolher estilo apenas pelo setor."
+      },
+      {
+        "id": "tecnologia-integracoes",
+        "nome": "Plataforma, front-end e integrações",
+        "perguntas": [
+          "É web, aplicativo, desktop ou combinação?",
+          "Já há repositório, framework, componentes, APIs ou infraestrutura definidos?",
+          "Quais serviços, login, pagamentos, mensagens, arquivos ou sistemas externos precisam se integrar?",
+          "O que precisa funcionar sem conexão ou com conexão lenta?",
+          "Quais navegadores, dispositivos e tamanhos devem ser atendidos?",
+          "Quem implementa, mantém e publica? Quais ferramentas estão disponíveis neste ambiente?"
+        ],
+        "saida": "Stack existente ou decisão pendente, integrações, contratos, ambiente e limites de execução."
+      },
+      {
+        "id": "qualidade-restricoes",
+        "nome": "Qualidade, riscos e restrições",
+        "perguntas": [
+          "Quais requisitos de desempenho, acessibilidade, confiabilidade e disponibilidade são necessários?",
+          "Que informações exigem proteção e quais políticas existentes se aplicam?",
+          "Quais erros têm maior consequência e como devem ser recuperados?",
+          "Quais são prazo, recursos disponíveis, equipe e dependências?",
+          "Há migração, compatibilidade com sistema antigo ou treinamento?",
+          "Quais restrições podem alterar o escopo ou a ordem da entrega?"
+        ],
+        "saida": "Requisitos não funcionais verificáveis, riscos reais, dependências e restrições."
+      },
+      {
+        "id": "validacao-entrega",
+        "nome": "Validação, prioridade e entrega",
+        "perguntas": [
+          "O que precisa existir na primeira versão e o que ficará depois?",
+          "Quem avaliará o resultado e quem pode representar os usuários nas avaliações?",
+          "Que tarefas precisam ser testadas e quais resultados indicam sucesso?",
+          "Quais artefatos são necessários: requisitos, fluxos, protótipo, código, tokens ou documentação?",
+          "Quais critérios precisam ser atendidos para considerar cada função pronta?",
+          "O que no entendimento consolidado está incorreto, incompleto ou ainda precisa de decisão?"
+        ],
+        "saida": "Escopo priorizado, critérios de aceite por requisito, plano de avaliação e entrega, pendências e entendimento consolidado."
+      }
+    ],
+    "artefatosObrigatorios": [
+      "Brief consolidado",
+      "Objetivos e critérios de sucesso",
+      "Papéis e permissões",
+      "Requisitos funcionais identificados",
+      "Requisitos não funcionais verificáveis",
+      "Regras de negócio e dados",
+      "Jornadas e estados relevantes",
+      "Escopo inicial e itens posteriores",
+      "Restrições e integrações",
+      "Critérios de aceite",
+      "Hipóteses, contradições e pendências",
+      "Ligação requisito → decisão de UX/UI → regra aplicada → verificação"
+    ],
+    "protocoloAdaptativo": {
+      "abertura": "Começar pelo nome de preferência, projeto, finalidade, função e decisões apoiadas. Reutilizar o que já foi dito e perguntar os pontos iniciais que faltarem.",
+      "unidadeDeConversa": "Fazer um pequeno bloco relacionado; começar com relato aberto, aprofundar e confirmar o entendimento local. Não enviar as 60 perguntas de uma vez nem impor três perguntas quando uma resolve a lacuna.",
+      "proximaPergunta": "Priorizar lacunas pelo impacto na tarefa central, dependências e possibilidade de resposta pelo interlocutor. Contextualizar termos técnicos em linguagem comum e oferecer exemplos sem induzir a preferência.",
+      "naoSabe": "Oferecer alternativas e consequências, investigar o que já existe ou registrar decisão pendente. Não pressionar por uma escolha arbitrária nem marcar desconhecido como não aplicável.",
+      "respostaVaga": "Pedir um exemplo concreto e o resultado esperado. Separar efeito desejado, solução sugerida e restrição real.",
+      "contradicao": "Mostrar as duas afirmações, explicar o impacto e esclarecer. Exemplo: alteração imediata com botão Salvar requer definir o que cada ação grava.",
+      "evidencia": "Registrar quem informou, onde foi observado ou qual documento sustenta o requisito. Teste proposto, executado e resultado são estados diferentes.",
+      "cobertura": "Cada um dos dez blocos recebe estado não iniciado, em exploração, coberto ou não aplicável justificado. Coberto não significa ausência de pendências: pendências materiais impedem o marco correspondente.",
+      "retomada": "Recuperar o levantamento salvo, resumir o ponto de parada e perguntar apenas mudanças e lacunas. Se não houver persistência disponível, produzir resumo portátil para reutilização sem alegar memória garantida.",
+      "respeitoAoUsuario": "As regras pertencem ao produto e respeitam as instruções atuais do usuário e as permissões do ambiente. Registrar quando a pessoa pede um trabalho exploratório sob hipóteses ou altera o escopo; não apresentar o levantamento como concluído por isso."
+    },
+    "aprofundamentos": [
+      {
+        "quando": "Operação B2B, ERP ou filas",
+        "investigar": [
+          "volume e densidade",
+          "ações em lote",
+          "papéis e permissões",
+          "filtros e retorno",
+          "prioridade explicável",
+          "dados antigos",
+          "atalhos e frequência",
+          "migração de rotinas"
+        ],
+        "fontes": "Taggui, VarejoCloud, Foundey; produtos e stacks da base"
+      },
+      {
+        "quando": "Compra, assinatura ou pagamento",
+        "investigar": [
+          "preço e condições",
+          "estados do pedido e pagamento",
+          "tentativa repetida",
+          "falha parcial",
+          "cancelamento e recuperação",
+          "separação de consulta e confirmação"
+        ],
+        "fontes": "VarejoCloud e Braip; checkout e redesigns do Ale; complementos de engenharia explicitados"
+      },
+      {
+        "quando": "Datas, reservas e agenda",
+        "investigar": [
+          "data conhecida ou disponibilidade",
+          "fuso horário",
+          "conflito de horário",
+          "remarcação",
+          "limites e validações",
+          "formato regional"
+        ],
+        "fontes": "Controles de data do Samux; exemplos de calendário do Ale; localização é complemento desta revisão"
+      },
+      {
+        "quando": "Conteúdo, busca, feed ou catálogo",
+        "investigar": [
+          "origem e atualização",
+          "taxonomia",
+          "sem resultado versus sem conteúdo",
+          "paginação",
+          "posição preservada",
+          "mídia e alternativa textual",
+          "responsável editorial"
+        ],
+        "fontes": "Feeds, paginação e cards do Ale; conteúdo e estados do Samux"
+      },
+      {
+        "quando": "Colaboração ou conexão instável",
+        "investigar": [
+          "quem altera o quê",
+          "mudanças simultâneas",
+          "rascunhos",
+          "sincronização",
+          "conflitos",
+          "notificação de mudanças",
+          "reconexão"
+        ],
+        "fontes": "Colaboração e continuidade dos estudos; concorrência e sincronização são complementos de engenharia"
+      },
+      {
+        "quando": "IA dentro do produto",
+        "investigar": [
+          "capacidade e limite prometidos",
+          "entrada e dados enviados",
+          "revisão humana",
+          "resposta incorreta ou ausente",
+          "controle para corrigir e tentar novamente",
+          "latência e custo relevante"
+        ],
+        "fontes": "Demonstrações e limites de IA dos dois perfis; complementos desta revisão"
+      },
+      {
+        "quando": "Produto ou design system existente",
+        "investigar": [
+          "componentes e tokens",
+          "versões e stacks reais",
+          "decisões a preservar",
+          "problemas demonstrados",
+          "compatibilidade e regressão",
+          "escopo localizado"
+        ],
+        "fontes": "MASTER/overrides, tokens e stacks da base; Playbook do Samux"
+      }
+    ],
+    "criteriosDeProntidao": [
+      {
+        "marco": "Levantamento consolidado",
+        "exige": [
+          "dez blocos cobertos ou não aplicáveis justificados",
+          "objetivos e papéis claros",
+          "tarefas centrais descritas",
+          "escopo explícito",
+          "contradições materiais resolvidas ou exposição do impedimento"
+        ]
+      },
+      {
+        "marco": "Pronto para projetar a jornada",
+        "exige": [
+          "dados, regras e permissões pertinentes esclarecidos",
+          "caminhos alternativos e recuperação",
+          "conteúdo mínimo e restrições",
+          "critério observável para avaliar",
+          "decisões ainda hipotéticas identificadas"
+        ]
+      },
+      {
+        "marco": "Pronto para implementar",
+        "exige": [
+          "stack e sistema existente conhecidos quando disponíveis",
+          "contrato das interações",
+          "tokens e componentes pertinentes definidos",
+          "dependências e integrações declaradas",
+          "aceite e verificação planejados"
+        ]
+      },
+      {
+        "marco": "Pronto para entregar",
+        "exige": [
+          "requisitos e regras com estado registrado",
+          "verificações executadas com evidência ou pendência explícita",
+          "limitações materiais comunicadas",
+          "nenhuma alegação de resultado não demonstrado"
+        ]
+      }
+    ]
+  },
+  "familiasDeRegras": [
+    {
+      "id": "R01",
+      "tema": "Entrevista e requisitos",
+      "obrigacao": "Realizar e registrar o levantamento antes de desenhar ou implementar a solução; reutilizar respostas existentes e aprofundar lacunas relevantes.",
+      "verificacao": "Cada decisão central aponta requisito ou hipótese explícita; a entrevista possui estado e pendências."
+    },
+    {
+      "id": "R02",
+      "tema": "Escolha de controles",
+      "obrigacao": "Determinar exclusividade, precisão e momento de gravação antes de escolher radio, checkbox, toggle, slider, campo ou calendário.",
+      "verificacao": "Componente e comportamento correspondem à regra de negócio; controles combinados mantêm valores sincronizados."
+    },
+    {
+      "id": "R03",
+      "tema": "Estados e recuperação",
+      "obrigacao": "Especificar os estados aplicáveis de carregamento, primeiro uso, vazio, filtro sem resultado, falha, sucesso e indisponibilidade, com ação e recuperação adequadas.",
+      "verificacao": "Estados não são confundidos e nenhuma operação relevante termina sem feedback compreensível."
+    },
+    {
+      "id": "R04",
+      "tema": "Continuidade",
+      "obrigacao": "Preservar o contexto necessário ao retornar, atualizar ou excluir; especificar filtros, posição, seleção, rascunho, cancelamento e desfazer quando aplicáveis.",
+      "verificacao": "Executar a sequência de ida e retorno ou registrar o teste como pendente."
+    },
+    {
+      "id": "R05",
+      "tema": "Arquitetura e navegação",
+      "obrigacao": "Organizar destinos e revelação de conteúdo conforme papéis, frequência e profundidade da tarefa; definir localização, retorno e acesso aos detalhes.",
+      "verificacao": "As jornadas prioritárias têm caminhos compreensíveis e estados de navegação definidos."
+    },
+    {
+      "id": "R06",
+      "tema": "Formulários e microtexto",
+      "obrigacao": "Usar rótulos e ações específicos, explicar consequência, posicionar validação e recuperação no contexto, preservar entradas e permitir correção.",
+      "verificacao": "Rótulo, ícone, ação e resultado são coerentes; erros orientam o próximo passo."
+    },
+    {
+      "id": "R07",
+      "tema": "Hierarquia e composição",
+      "obrigacao": "Definir hierarquia informacional e relações de espaçamento; manter alinhamento, proporção e raios coerentes, com destaque relacionado à tarefa.",
+      "verificacao": "Escalas e exceções são documentadas e suportam o conteúdo real nas larguras relevantes."
+    },
+    {
+      "id": "R08",
+      "tema": "Cores e temas",
+      "obrigacao": "Aplicar papéis semânticos, restringir competição do acento e verificar pares e estados nos temas solicitados. Preservar códigos dos exemplos como exemplos.",
+      "verificacao": "Contraste e distinção são conferidos no uso real ou explicitamente não verificados; nenhuma paleta recebe certificação genérica."
+    },
+    {
+      "id": "R09",
+      "tema": "Tipografia e conteúdo",
+      "obrigacao": "Definir escala, peso, entrelinha e medida conforme leitura, densidade, idioma e contexto; testar conteúdo e ampliação relevantes.",
+      "verificacao": "Hierarquia legível e comportamento de quebra/overflow definidos; parâmetros não são copiados sem adequação."
+    },
+    {
+      "id": "R10",
+      "tema": "Acessibilidade e plataforma",
+      "obrigacao": "Aplicar semântica, nomes, estados, teclado, foco e alternativas pertinentes; distinguir CSS px, pt e dp e o critério que fundamenta a escolha.",
+      "verificacao": "Separar verificações executadas, observações visuais e verificações ainda necessárias."
+    },
+    {
+      "id": "R11",
+      "tema": "Movimento",
+      "obrigacao": "Definir origem, evento, transição e destino; preservar compreensão, resposta e redução de movimento quando aplicável.",
+      "verificacao": "Movimento comunica a mudança e não impede uso; tempos recuperados são vinculados ao exemplo correspondente."
+    },
+    {
+      "id": "R12",
+      "tema": "Dados, gráficos e prioridade",
+      "obrigacao": "Escolher representação pela pergunta; tornar distinções acessíveis; explicar critérios de ordenação e prever dados ausentes ou antigos.",
+      "verificacao": "A pessoa consegue compreender o dado e o motivo da prioridade; não há progresso ou urgência inventados."
+    },
+    {
+      "id": "R13",
+      "tema": "Design system e implementação",
+      "obrigacao": "Inspecionar e reutilizar identidade, tokens, componentes e stack existentes; implementar estados e comportamento exigidos pelo levantamento.",
+      "verificacao": "Mudança rastreável, sem substituição arbitrária de framework ou decisões existentes; testes proporcionais aos comportamentos alterados."
+    },
+    {
+      "id": "R14",
+      "tema": "Referências, ferramentas e IA",
+      "obrigacao": "Selecionar recursos por necessidade; preservar origem, licença e dependências; revisar saídas de IA e não adotar afirmações promocionais como evidência.",
+      "verificacao": "Cada ferramenta tem finalidade; uso indicado não é confundido com execução ou domínio de todo o serviço."
+    },
+    {
+      "id": "R15",
+      "tema": "Entrega, portfólio e evidência",
+      "obrigacao": "Explicar problema, responsabilidade, decisão, resultado e aprendizado; registrar critérios e não inventar métricas, testes, clientes ou implantação.",
+      "verificacao": "Relato final corresponde aos artefatos e às verificações reais; regras aplicadas e pendências são rastreáveis."
+    }
+  ],
+  "cumprimento": {
+    "estadosDaRegra": [
+      "aplicada e verificada",
+      "aplicada com verificação pendente",
+      "não aplicável com motivo",
+      "conflito explícito a resolver"
+    ],
+    "excecoes": "Não ignorar uma regra silenciosamente. Registrar incompatibilidade com requisito, plataforma, sistema existente ou instrução atual do usuário e resolver segundo esse contexto, respeitando a intenção e a autorização do usuário.",
+    "criterioDeEntrega": "Entregar a matriz de cobertura e aplicação pertinente ao trabalho; qualquer pendência material permanece explícita. Não marcar uma regra como verificada apenas porque consta no checklist."
+  },
+  "schemaRequisito": {
+    "id": "REQ-001",
+    "tipo": "funcional | não funcional | regra de negócio | conteúdo | integração | restrição",
+    "enunciado": "Um requisito por registro, em linguagem compreensível",
+    "papel": "Quem usa ou é afetado",
+    "necessidade": "Qual tarefa ou resultado atende",
+    "origem": {
+      "tipo": "resposta | documento | observação | hipótese",
+      "referencia": "identificador exato",
+      "data": "AAAA-MM-DD"
+    },
+    "estado": "proposto | esclarecido | em conflito | pendente | substituído",
+    "prioridade": {
+      "classe": "essencial | posterior | fora do escopo",
+      "motivo": "consequência da inclusão ou exclusão"
+    },
+    "condicoes": [],
+    "dados": [],
+    "permissoes": [],
+    "estadosAplicaveis": [],
+    "dependencias": [],
+    "aceite": [
+      {
+        "contexto": "estado e dados iniciais",
+        "acao": "evento",
+        "resultado": "efeito observável",
+        "metodo": "como conferir",
+        "estadoDaVerificacao": "planejada | executada | não disponível",
+        "evidencia": null
+      }
+    ],
+    "medida": {
+      "linhaDeBase": null,
+      "meta": null,
+      "contexto": null,
+      "metodo": null,
+      "responsavel": null
+    },
+    "regrasRelacionadas": [],
+    "decisoesRelacionadas": [],
+    "pendencias": [],
+    "impactoDeMudanca": []
+  },
+  "matrizDeInteracao": {
+    "campos": [
+      "papel",
+      "tarefa",
+      "gatilho",
+      "estado inicial",
+      "dados e origem",
+      "regra de negócio",
+      "controle",
+      "persistência",
+      "estado intermediário",
+      "sucesso",
+      "erro e recuperação",
+      "permissão",
+      "foco e anúncio pertinentes",
+      "retorno e contexto",
+      "layout e conteúdo",
+      "regra de aprendizado",
+      "critério de aceite",
+      "verificação"
+    ],
+    "obrigacao": "Preencher para cada jornada e interação central. Marcar campos não aplicáveis com motivo. Gerar estados de componente a partir do contrato da interação, sem excluir foco só porque loading ou erro também está ativo."
+  },
+  "resolucaoDeConflitos": {
+    "procedimento": "Identificar a divergência, avaliar a condição de uso, confrontar o requisito e as referências pertinentes e registrar a escolha com justificativa. Se a decisão depender de informação ausente, esclarecer ou manter como pendência. Fontes técnicas atuais só são confirmadas quando consultadas.",
+    "obrigacoes": "Aplicar todas as regras pertinentes; padrões equivalentes continuam obrigatórios quando a plataforma muda. Parâmetros de demonstração exigem registro e avaliação, sem se tornarem valores universais.",
+    "proibicoes": [
+      "tratar gosto como resultado medido",
+      "copiar números ou atalhos não recuperados",
+      "declarar um fornecedor obrigatório para todas as IAs",
+      "converter promoção em fato",
+      "confundir ausência de teste com aprovação",
+      "atribuir síntese própria ao autor"
+    ]
+  },
+  "schemaRegraObrigatoria": {
+    "id": "UX-R-0001",
+    "familia": "R01–R15",
+    "obrigacao": "Comportamento exigido em linguagem verificável",
+    "ativacao": {
+      "quando": [],
+      "dadosNecessarios": [],
+      "plataformas": []
+    },
+    "fundamento": "norma | orientação de plataforma | aprendizado observado | síntese própria",
+    "fontes": [
+      {
+        "referencia": "publicação, trecho, arquivo ou critério exato",
+        "cobertura": "tipo de leitura efetivamente realizado"
+      }
+    ],
+    "parametrosDeExemplo": {},
+    "aplicacao": {
+      "procedimento": [],
+      "resultadoEsperado": "efeito observável"
+    },
+    "verificacao": {
+      "metodo": "como conferir",
+      "evidenciaExigida": "artefato ou observação",
+      "limite": "o que esse método não demonstra"
+    },
+    "conflitosConhecidos": [],
+    "excecao": {
+      "motivo": null,
+      "regraAlternativa": null,
+      "decisaoRelacionada": null
+    },
+    "estadoDeCuradoria": "proposta | revisada | avaliada em caso",
+    "estadoNoProjeto": "não avaliada | aplicada e verificada | aplicada com verificação pendente | não aplicável com motivo | conflito explícito a resolver"
+  }
+}

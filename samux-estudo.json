@@ -1,0 +1,894 @@
+{
+  "titulo": "Samux.ui — registro verificável de estudo",
+  "dataReferencia": "2026-11-30",
+  "timezone": "America/Manaus",
+  "estado": "EM ANDAMENTO — não constitui análise audiovisual integral",
+  "pedido": "Roteiro detalhado por fonte. Concluir Samux antes de iniciar Ale.uiux.",
+  "proximaFonte": {
+    "url": "https://www.instagram.com/ale.uiux/",
+    "estado": "AGUARDANDO — não iniciar antes de concluir a fonte atual"
+  },
+  "cobertura": {
+    "cabecalhoInstagram": 81,
+    "linksUnicosEncontrados": 83,
+    "reels": 24,
+    "outrasPublicacoes": 59,
+    "carrosseisIdentificados": 25,
+    "destaques": 8,
+    "nota": "83 links distintos na união das abas Posts e Reels; divergência em relação ao cabeçalho preservada, causa não confirmada. Legendas lidas não significam vídeos integralmente assistidos."
+  },
+  "limitacoes": [
+    "Duas publicações adicionais foram identificadas nas prévias de 02/12/2026; suas legendas foram lidas, mas os vídeos ainda não. O catálogo inicial de 83 itens é de 30/11/2026, não um inventário completo atualizado em 02/12/2026.",
+    "Recuperar as falas e verificar a sequência inteira dos 24 Reels.",
+    "Verificar integralmente os vídeos dentro de carrosséis e stories; há textos pequenos ainda não legíveis.",
+    "Rever vídeo de apresentação do site; a capa de perfil DJSj5JNPcIS foi recuperada em 02/12/2026.",
+    "Conferir comentários que ainda não carregaram e respostas do autor nas outras publicações; os 24 Reels receberam revisão complementar das legendas e respostas expostas.",
+    "Brief externo da Foundey lido em 02/12/2026. Outros links externos adicionais ainda não foram todos percorridos.",
+    "Quatro tutoriais foram estudados pelas transcrições; o canal completo do YouTube não foi analisado e não substitui os Reels.",
+    "Ale.uiux permanece aguardando a conclusão efetiva de Samux."
+  ],
+  "itens": [
+    {
+      "id": "DgTizBnpJsR",
+      "tipo": "Reel",
+      "titulo": "Reação a vídeo de construção",
+      "url": "https://www.instagram.com/samux.ui/reel/DgTizBnpJsR/",
+      "resumo": "Comentário sobre tecnologia/IA num vídeo de obra. A legenda não contém uma lição de UI; argumentação falada pendente.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DgRHaVyJtlV",
+      "tipo": "Reel",
+      "titulo": "Termos e privacidade com interação",
+      "url": "https://www.instagram.com/samux.ui/reel/DgRHaVyJtlV/",
+      "resumo": "Apresenta progresso de leitura, etapas acompanhando as seções, ilustrações 3D e passagem entre termos e privacidade. É uma demonstração; eficácia com usuários não foi demonstrada.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DgPkjJPR-ZV",
+      "tipo": "Reel",
+      "titulo": "Posição do checkbox",
+      "url": "https://www.instagram.com/samux.ui/reel/DgPkjJPR-ZV/",
+      "resumo": "A sequência visual compara checkbox à direita e à esquerda. O autor apresenta como referência a consistência da Revolut: checkbox à esquerda e valores à direita. Aponta que centralizar o controle num bloco de texto longo o afasta do título e apresenta alinhamento superior. Nas duas respostas públicas lidas, confirma que prefere alinhar o checkbox à primeira linha quando o texto quebra.",
+      "status": "Legenda, trechos de legendas incorporadas e três respostas do autor examinados em 02/12/2026. Regra esclarecida; áudio e continuidade integral ainda não verificados.",
+      "evidenciasAdicionais": [
+        "https://www.instagram.com/p/DgPkjJPR-ZV/c/18121109543073576/",
+        "https://www.instagram.com/p/DgPkjJPR-ZV/c/18107208971334502/"
+      ],
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DgNSapaJcBN",
+      "tipo": "Reel",
+      "titulo": "Radio ou checkbox",
+      "url": "https://www.instagram.com/samux.ui/reel/DgNSapaJcBN/",
+      "resumo": "Escolha única e mutuamente exclusiva pede radio; opções que podem coexistir pedem checkbox. Exemplo: prazo de entrega versus adicionais. Em comentários, associa checkbox ao aceite explícito de cada termo/política. Isso não implica que toda seleção múltipla precise ser obrigatória; a obrigatoriedade é uma regra do formulário.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DgFrCkGppu0",
+      "tipo": "Reel",
+      "titulo": "Posicionamento no LinkedIn",
+      "url": "https://www.instagram.com/samux.ui/reel/DgFrCkGppu0/",
+      "resumo": "Recomenda cuidar do comportamento público numa rede profissional e concentrar contribuições na área de atuação. Opinião de carreira.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DgB0M4qBT7y",
+      "tipo": "Reel",
+      "titulo": "Digitação de data ou calendário",
+      "url": "https://www.instagram.com/samux.ui/reel/DgB0M4qBT7y/",
+      "resumo": "Para datas conhecidas ou consultadas, propõe digitação com máscara; para escolher uma data, propõe calendário. Exemplo: nascimento versus reserva.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DgA9o2TJ3vv",
+      "tipo": "Reel",
+      "titulo": "Homenagem em nomes de bots",
+      "url": "https://www.instagram.com/samux.ui/reel/DgA9o2TJ3vv/",
+      "resumo": "Relato pessoal sobre nomes de bots no OpenBot. Não é uma explicação de UX na legenda.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "Df67dDHpY8z",
+      "tipo": "Reel",
+      "titulo": "Skeleton ou spinner",
+      "url": "https://www.instagram.com/samux.ui/reel/Df67dDHpY8z/",
+      "resumo": "Propõe skeleton quando a estrutura final é previsível e spinner quando os dados decidirão entre estruturas diferentes. Exemplo: saldo de poupança versus oferta de abertura. Nas respostas, confirma skeleton para busca com estrutura de card conhecida. Diferencia produto novo no carrinho de alteração de quantidade num item existente: no segundo caso, a estrutura já existe e, se a espera exigir indicador, o resumo pode usar skeleton. Observa que atualizações muito rápidas podem dispensar o indicador. O comportamento de Mercado Livre foi relatado pelo autor, não testado nesta pesquisa.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação.",
+      "evidenciasAdicionais": [
+        "https://www.instagram.com/p/Df67dDHpY8z/c/18100683194122155/",
+        "https://www.instagram.com/p/Df67dDHpY8z/c/17957707272057847/",
+        "https://www.instagram.com/p/Df67dDHpY8z/c/18134258131772319/"
+      ]
+    },
+    {
+      "id": "Df4gJxapsp2",
+      "tipo": "Reel",
+      "titulo": "Slider ou campo numérico",
+      "url": "https://www.instagram.com/samux.ui/reel/Df4gJxapsp2/",
+      "resumo": "Slider favorece exploração de faixa; campo favorece precisão. Para as duas necessidades, combinar controles sincronizados. Exemplo: valor de empréstimo.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "Df2OZ9xpsTg",
+      "tipo": "Reel",
+      "titulo": "Interação por voz no Antigravity",
+      "url": "https://www.instagram.com/samux.ui/reel/Df2OZ9xpsTg/",
+      "resumo": "Relata atualização com conversa por voz. Procedimento completo e comportamento da ferramenta não foram confirmados fora da publicação.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DfzsZVAJZVV",
+      "tipo": "Reel",
+      "titulo": "Toggle ou checkbox",
+      "url": "https://www.instagram.com/samux.ui/reel/DfzsZVAJZVV/",
+      "resumo": "Toggle comunica aplicação imediata; checkbox pode registrar uma escolha confirmada no envio. Exemplo: modo escuro versus aceite num cadastro.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DfiMD06phKf",
+      "tipo": "Reel",
+      "titulo": "Design Mode no Antigravity",
+      "url": "https://www.instagram.com/samux.ui/reel/DfiMD06phKf/",
+      "resumo": "Descreve selecionar uma área, usar Quote, editar o comentário por texto ou voz e encaminhar ao chat. Relato de funcionalidade da versão usada pelo autor.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DffLAxepHuV",
+      "tipo": "Reel",
+      "titulo": "Plugin de apontamento visual no DeepSeek",
+      "url": "https://www.instagram.com/samux.ui/reel/DffLAxepHuV/",
+      "resumo": "Descreve identificar componente, seletor, caixa e estilos, comentar e enviar contexto ao chat. Informa execução local sem chave de API. Comando citado não foi executado nem validado.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DfV8FGRJXvn",
+      "tipo": "Reel",
+      "titulo": "Blender, IA e MCP",
+      "url": "https://www.instagram.com/samux.ui/reel/DfV8FGRJXvn/",
+      "resumo": "Compara tentativas pessoais de geração 3D com modelos diferentes. Ensina experimentar e revisar imperfeições; não apresenta benchmark controlado de custo ou qualidade. Em comentário, atribui a aparência mais branca/desbotada à câmera do celular; não avaliar a fidelidade de cor do resultado a partir dessa gravação sem essa ressalva.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DfC6J0cp3jl",
+      "tipo": "Reel",
+      "titulo": "Falhas no envio de contexto e na medição de uso",
+      "url": "https://www.instagram.com/samux.ui/reel/DfC6J0cp3jl/",
+      "resumo": "Relata correções para elemento selecionado que não chegava ao chat e uso de modelo que não entrava no medidor. Lição extraída: conferir o resultado real além da mensagem de sucesso.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "Dejz1tlJDvS",
+      "tipo": "Reel",
+      "titulo": "Figcraft e Figma",
+      "url": "https://www.instagram.com/samux.ui/reel/Dejz1tlJDvS/",
+      "resumo": "Opinião sobre comparação de ferramentas e engenharia reversa. Justificativa depende da fala, não recuperada.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DeeTnKlJ95v",
+      "tipo": "Reel",
+      "titulo": "Guias verticais no Chrome",
+      "url": "https://www.instagram.com/samux.ui/reel/DeeTnKlJ95v/",
+      "resumo": "Apresenta organização de abas e leitura dos títulos. É relato de recurso e produtividade; instruções e versão pendentes.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DecgJySJmYL",
+      "tipo": "Reel",
+      "titulo": "Conteúdo copiado sem estudo",
+      "url": "https://www.instagram.com/samux.ui/reel/DecgJySJmYL/",
+      "resumo": "Crítica a conteúdo sobre ferramentas/engenharia reversa. Argumentação oral pendente.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DbVs3AhpGzt",
+      "tipo": "Reel",
+      "titulo": "EmptyStash",
+      "url": "https://www.instagram.com/samux.ui/reel/DbVs3AhpGzt/",
+      "resumo": "Apresenta biblioteca coesa para estados vazios: 30 temas, 240 ilustrações e oito variações por tema. São números declarados pelo autor. As oito variações de cada tema são descritas como duas de objetos, duas de personagens masculinos, duas de femininos e duas com ambos. A identidade inclui personagem com bigode handlebar.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DUYosYRiZyN",
+      "tipo": "Reel",
+      "titulo": "DailyUI 018 — gráficos",
+      "url": "https://www.instagram.com/samux.ui/reel/DUYosYRiZyN/",
+      "resumo": "Exercício que combina UI e motion. Quadro observado mostra gráfico com legenda, séries e tooltip. Não há critério completo de escolha de gráfico na legenda.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DTtT3NhiQ6H",
+      "tipo": "Reel",
+      "titulo": "DailyUI 017 — recibo",
+      "url": "https://www.instagram.com/samux.ui/reel/DTtT3NhiQ6H/",
+      "resumo": "Usa exercício de recibo como laboratório de animações e microinterações.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DTGFCjeCTVs",
+      "tipo": "Reel",
+      "titulo": "DailyUI 016 — pop-up de recrutamento",
+      "url": "https://www.instagram.com/samux.ui/reel/DTGFCjeCTVs/",
+      "resumo": "Relata construção no Rive para testar estados, transições e ritmo de uma interface de recrutamento.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DSyJCcBiWEk",
+      "tipo": "Reel",
+      "titulo": "DailyUI 015 — switch",
+      "url": "https://www.instagram.com/samux.ui/reel/DSyJCcBiWEk/",
+      "resumo": "Primeiro exercício do autor animado integralmente no Rive. Mostra que uma microinteração curta pode exigir bastante refinamento.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DNLcz9dNSng",
+      "tipo": "Reel",
+      "titulo": "Resposta do Flaticon a uma sugestão",
+      "url": "https://www.instagram.com/samux.ui/reel/DNLcz9dNSng/",
+      "resumo": "Legenda anuncia uma resposta do serviço, mas não explica qual foi a sugestão. Conteúdo principal depende do áudio.",
+      "status": "Legenda lida; quadros visuais parciais; áudio e sequência integral pendentes",
+      "revisaoComplementar": "Legenda e comentários expostos pela interface revisitados em 02/12/2026. Foram abertas respostas disponíveis; a sequência audiovisual integral continua sem verificação."
+    },
+    {
+      "id": "DeZ700xjPET",
+      "tipo": "Post de imagem",
+      "titulo": "Diferenciação por pensamento",
+      "url": "https://www.instagram.com/samux.ui/p/DeZ700xjPET/",
+      "resumo": "Defende que o projeto deve ser pensado para gerar resultado, além de existir como aplicativo.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeZnQb1iNW9",
+      "tipo": "Post de imagem",
+      "titulo": "Investimento em design",
+      "url": "https://www.instagram.com/samux.ui/p/DeZnQb1iNW9/",
+      "resumo": "Defende avaliar retorno e adequação, além de preço e velocidade. Não há cálculo de ROI no post.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeSNeBjDIzy",
+      "tipo": "Post de imagem",
+      "titulo": "UX e resultado",
+      "url": "https://www.instagram.com/samux.ui/p/DeSNeBjDIzy/",
+      "resumo": "Relaciona UX a conversão, retenção e crescimento. É posicionamento breve, sem estudo de caso ou métricas anexas.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeR42JEgbqe",
+      "tipo": "Post de imagem",
+      "titulo": "Vantagem competitiva",
+      "url": "https://www.instagram.com/samux.ui/p/DeR42JEgbqe/",
+      "resumo": "Apresenta pensamento estratégico como diferencial. Não comprova crescimento causal.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DePopttiKXH",
+      "tipo": "Post de imagem",
+      "titulo": "Entender o problema",
+      "url": "https://www.instagram.com/samux.ui/p/DePopttiKXH/",
+      "resumo": "Recomenda questionar e analisar o briefing antes de executar.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DePUB3DEQ3T",
+      "tipo": "Post de imagem",
+      "titulo": "Design como investimento",
+      "url": "https://www.instagram.com/samux.ui/p/DePUB3DEQ3T/",
+      "resumo": "Associa pensamento de design a crescimento; mensagem de posicionamento, sem evidência quantitativa.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeMvTGKAcL7",
+      "tipo": "Post de imagem",
+      "titulo": "Estratégia e conversão",
+      "url": "https://www.instagram.com/samux.ui/p/DeMvTGKAcL7/",
+      "resumo": "Defende funcionalidade e objetivo de negócio para avaliar o design, além de gosto visual.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeMTzbfjFpM",
+      "tipo": "Post de imagem",
+      "titulo": "Estratégia com IA",
+      "url": "https://www.instagram.com/samux.ui/p/DeMTzbfjFpM/",
+      "resumo": "Defende combinar automação e estratégia. Não detalha procedimento neste post.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeKKchfgb_S",
+      "tipo": "Post de imagem",
+      "titulo": "IA como ampliação",
+      "url": "https://www.instagram.com/samux.ui/p/DeKKchfgb_S/",
+      "resumo": "Apresenta IA como ferramenta para ampliar o trabalho do designer.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeKKb_OFG9r",
+      "tipo": "Post de imagem",
+      "titulo": "AI Product Engineer",
+      "url": "https://www.instagram.com/samux.ui/p/DeKKb_OFG9r/",
+      "resumo": "Posicionamento profissional do autor na interseção entre produto, design e IA.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeJu-AhjhDw",
+      "tipo": "Post de imagem",
+      "titulo": "Tempo economizado com IA",
+      "url": "https://www.instagram.com/samux.ui/p/DeJu-AhjhDw/",
+      "resumo": "Propõe reinvestir economia de execução em estratégia. Tempos citados são relatos pessoais.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DeHKLSQlCHK",
+      "tipo": "Post de imagem",
+      "titulo": "Eficiência e análise",
+      "url": "https://www.instagram.com/samux.ui/p/DeHKLSQlCHK/",
+      "resumo": "Repete a proposta de reservar o tempo poupado pela IA para pensamento e análise.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "Dd_3ULsgWzo",
+      "tipo": "Post de imagem",
+      "titulo": "Ferramenta e julgamento",
+      "url": "https://www.instagram.com/samux.ui/p/Dd_3ULsgWzo/",
+      "resumo": "Cita geração de fluxos com Antigravity/Figma Make e revisão humana do fluxo adequado.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "Dd_b01blDQ-",
+      "tipo": "Post de imagem",
+      "titulo": "Atenção ao detalhe",
+      "url": "https://www.instagram.com/samux.ui/p/Dd_b01blDQ-/",
+      "resumo": "Defende cuidado com detalhes. Não apresenta uma técnica específica.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "Dd9Lsw6DzhX",
+      "tipo": "Post de imagem",
+      "titulo": "Parceria estratégica",
+      "url": "https://www.instagram.com/samux.ui/p/Dd9Lsw6DzhX/",
+      "resumo": "Defende questionar pedidos e participar da definição do problema.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "Dd7JMxJjftE",
+      "tipo": "Post de imagem",
+      "titulo": "Propósito de cada elemento",
+      "url": "https://www.instagram.com/samux.ui/p/Dd7JMxJjftE/",
+      "resumo": "Defende fundamentar decisões para melhorar a conversão. Percentual de preparação é linguagem do autor, não regra medida.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "Dd4CFKlgXA8",
+      "tipo": "Post de imagem",
+      "titulo": "Questionar antes de desenhar",
+      "url": "https://www.instagram.com/samux.ui/p/Dd4CFKlgXA8/",
+      "resumo": "Recomenda examinar o briefing em vez de apenas recebê-lo como solução pronta.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "Dd3mliuGOig",
+      "tipo": "Post de imagem",
+      "titulo": "Pesquisa antes da interface",
+      "url": "https://www.instagram.com/samux.ui/p/Dd3mliuGOig/",
+      "resumo": "Cita comportamento, eye tracking e dados do aplicativo como insumos. Não ensina um protocolo de pesquisa neste post.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "Dd1_joJjR2P",
+      "tipo": "Post de imagem",
+      "titulo": "Qualidade da decisão",
+      "url": "https://www.instagram.com/samux.ui/p/Dd1_joJjR2P/",
+      "resumo": "Mensagem sobre pensar e questionar antes de acelerar entregas.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DdtTW9rlCrn",
+      "tipo": "Post de imagem",
+      "titulo": "Resultado versus horas",
+      "url": "https://www.instagram.com/samux.ui/p/DdtTW9rlCrn/",
+      "resumo": "Defende avaliar o acerto da entrega em vez de apenas horas ou rapidez.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DcQo5urkcFW",
+      "tipo": "Post de imagem",
+      "titulo": "Preparação invisível",
+      "url": "https://www.instagram.com/samux.ui/p/DcQo5urkcFW/",
+      "resumo": "Cita referências, concorrentes, psicologia e mapeamento de fluxo antes do desenho. A proporção 95/5 não é comprovada como padrão.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DalZ4sVoOJL",
+      "tipo": "Carrossel",
+      "titulo": "Pokédex — Challenge26",
+      "url": "https://www.instagram.com/samux.ui/p/DalZ4sVoOJL/",
+      "resumo": "Conceito para buscar, filtrar e explorar Pokémon por região. Duas páginas, uma delas vídeo; observados CTA, identidade, ficha e barras de atributos.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DZLV1hlj4x2",
+      "tipo": "Carrossel",
+      "titulo": "VoxList — tarefas com IA",
+      "url": "https://www.instagram.com/samux.ui/p/DZLV1hlj4x2/",
+      "resumo": "Nove páginas: identidade, captura por voz, onboarding, login, calendário, colaboradores, permissões, listas com progresso, detalhes, prioridade e recorrência.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DYcLLUYjrU4",
+      "tipo": "Post de imagem",
+      "titulo": "Trabalho inteligente",
+      "url": "https://www.instagram.com/samux.ui/p/DYcLLUYjrU4/",
+      "resumo": "Defende planejamento e análise antes da execução. Usa metáfora da águia.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DX1nMeCjWQ7",
+      "tipo": "Post de imagem",
+      "titulo": "Por que fazer",
+      "url": "https://www.instagram.com/samux.ui/p/DX1nMeCjWQ7/",
+      "resumo": "Propõe perguntar a razão de uma decisão antes de discutir sua execução.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXrCWNmjgQ6",
+      "tipo": "Post de imagem",
+      "titulo": "Preparar para reduzir retrabalho",
+      "url": "https://www.instagram.com/samux.ui/p/DXrCWNmjgQ6/",
+      "resumo": "Defende preparação extensa. Não apresenta evidência de eliminação completa do retrabalho.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXpl8u6D9_W",
+      "tipo": "Post de imagem",
+      "titulo": "Convicção e testes",
+      "url": "https://www.instagram.com/samux.ui/p/DXpl8u6D9_W/",
+      "resumo": "Afirma testar elementos repetidamente. Não informa método, amostra ou resultados desses testes.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXh0HQ5j8r3",
+      "tipo": "Post de imagem",
+      "titulo": "Design e estratégia de negócio",
+      "url": "https://www.instagram.com/samux.ui/p/DXh0HQ5j8r3/",
+      "resumo": "Posiciona o design como atividade que influencia o resultado do produto.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXWX_cMDpTT",
+      "tipo": "Post de imagem",
+      "titulo": "Rotina, gratidão e motivação",
+      "url": "https://www.instagram.com/samux.ui/p/DXWX_cMDpTT/",
+      "resumo": "Mensagem pessoal de início de semana; sem regra técnica de UI.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXUIa8WjYFK",
+      "tipo": "Post de imagem",
+      "titulo": "Discordar com fundamento",
+      "url": "https://www.instagram.com/samux.ui/p/DXUIa8WjYFK/",
+      "resumo": "Relata troca de vermelho por azul e afirma aumento de 40% de conversão. Sem dados ou desenho experimental para verificar a atribuição.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DgC6YAHm2Cl",
+      "tipo": "Post de imagem",
+      "titulo": "Contraste no hover de Cancelar tarefa",
+      "url": "https://www.instagram.com/samux.ui/p/DgC6YAHm2Cl/",
+      "resumo": "Mostra perda de legibilidade no estado hover e informa abertura de uma issue no OpenBot. Lição: revisar contraste também nos estados interativos.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXMNncfDeUO",
+      "tipo": "Post de imagem",
+      "titulo": "Defender decisões",
+      "url": "https://www.instagram.com/samux.ui/p/DXMNncfDeUO/",
+      "resumo": "Defende justificar cor, função e detalhes de interface com razões claras.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXJ15rUDYTq",
+      "tipo": "Post de imagem",
+      "titulo": "Análise antes da execução",
+      "url": "https://www.instagram.com/samux.ui/p/DXJ15rUDYTq/",
+      "resumo": "Cita referências, briefing e problema como base antes de criar.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DXHMc_gjR1L",
+      "tipo": "Post de imagem",
+      "titulo": "Validar e refinar saídas de IA",
+      "url": "https://www.instagram.com/samux.ui/p/DXHMc_gjR1L/",
+      "resumo": "Distingue gerar uma imagem/fluxo e avaliar sua adequação ao projeto.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DWhyvUgDWyL",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 019 — ranking",
+      "url": "https://www.instagram.com/samux.ui/p/DWhyvUgDWyL/",
+      "resumo": "Cinco páginas. Reaproveita uma tela de outro desafio com refinamento: ranking, posição do usuário e convite por link.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DWXVZBfD9NF",
+      "tipo": "Carrossel",
+      "titulo": "PIXEL — jogo educativo",
+      "url": "https://www.instagram.com/samux.ui/p/DWXVZBfD9NF/",
+      "resumo": "Cinco páginas: narrativa, objetivo, identidade, menu continuar/novo/carregar e configurações de gráfico, som, idioma e sensibilidade.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DVUKoC8jxMQ",
+      "tipo": "Carrossel",
+      "titulo": "Boost Run — corrida",
+      "url": "https://www.instagram.com/samux.ui/p/DVUKoC8jxMQ/",
+      "resumo": "Dez páginas publicadas: autenticação, onboarding, progresso, amigos, eventos, corrida com métricas, ranking e feed social. O autor declara 34 telas no projeto; as demais não estão neste post.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DSiVI7qj0iR",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 014 — contador",
+      "url": "https://www.instagram.com/samux.ui/p/DSiVI7qj0iR/",
+      "resumo": "Três páginas, com animação de contador e ações de cadastro. Letras pequenas e sequência animada parcialmente verificadas.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DRaTDkZj21B",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 013 — mensagens",
+      "url": "https://www.instagram.com/samux.ui/p/DRaTDkZj21B/",
+      "resumo": "Seis páginas: conversa, busca e filtros, estados vazios de conversas/documentos/favoritos com ilustração, explicação e ação correspondente.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DO3i-sMjYZ6",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 012 — loja",
+      "url": "https://www.instagram.com/samux.ui/p/DO3i-sMjYZ6/",
+      "resumo": "Oito páginas: busca, categorias, promoções, produto, preço, avaliações e carrinho com quantidades, subtotal, frete e finalizar.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DNzUA0O2PA7",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 011 — flash messages",
+      "url": "https://www.instagram.com/samux.ui/p/DNzUA0O2PA7/",
+      "resumo": "Três páginas. Feedback de erro e sucesso com ícone, texto e cor semântica; exemplo ligado a envio de comentários.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DNvJJE_Wg1k",
+      "tipo": "Post de imagem",
+      "titulo": "Tags com Uicons/Flaticon",
+      "url": "https://www.instagram.com/samux.ui/p/DNvJJE_Wg1k/",
+      "resumo": "Exemplos de tags com ícone e texto. Família visual consistente para tipos de conteúdo e funções.",
+      "status": "Legenda e imagem examinadas"
+    },
+    {
+      "id": "DNuQI8FWNuh",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 010 — compartilhar",
+      "url": "https://www.instagram.com/samux.ui/p/DNuQI8FWNuh/",
+      "resumo": "Três páginas com conteúdo e CTA de compartilhamento. A legenda também expressa valores pessoais.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DMF_6E7MaEA",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 009 — player",
+      "url": "https://www.instagram.com/samux.ui/p/DMF_6E7MaEA/",
+      "resumo": "Três páginas com mídia, alternância para vídeo, adicionar à playlist, controles e progresso; contexto de frequência de escuta. Autor diz ter removido parte do material por erro na publicação.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DLGaT5-Pjny",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 008 — erro 404",
+      "url": "https://www.instagram.com/samux.ui/p/DLGaT5-Pjny/",
+      "resumo": "Três páginas: título explícito, orientação para verificar URL/contato, voltar ao início e reportar problema.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DKvkJ7XNJ7G",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 007 — configurações",
+      "url": "https://www.instagram.com/samux.ui/p/DKvkJ7XNJ7G/",
+      "resumo": "Três páginas: categorias laterais, ícones relacionados às funções, ações destacadas e uso pontual de cor.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DKgNSgVtX6K",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 006 — perfil",
+      "url": "https://www.instagram.com/samux.ui/p/DKgNSgVtX6K/",
+      "resumo": "Seis páginas: menu de conta familiar, gerenciar conta, múltiplas contas, armazenamento, foto e preferências de aniversário.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DKdcxjnNUip",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 005 — ícone",
+      "url": "https://www.instagram.com/samux.ui/p/DKdcxjnNUip/",
+      "resumo": "Três páginas. Ícone com identidade própria, legibilidade em vários tamanhos e forma simples com intenção.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DKTQuDPNm-L",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 004 — calculadora",
+      "url": "https://www.instagram.com/samux.ui/p/DKTQuDPNm-L/",
+      "resumo": "Três páginas. Estrutura familiar com atenção a espaçamento, legibilidade, contraste e hierarquia das operações.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DKQOb5QvTp4",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 003 — landing page",
+      "url": "https://www.instagram.com/samux.ui/p/DKQOb5QvTp4/",
+      "resumo": "Três páginas. Título claro, benefícios visíveis e chamada para ação; imagem de apoio e módulos.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DKK3rI6PaQU",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 002 — checkout",
+      "url": "https://www.instagram.com/samux.ui/p/DKK3rI6PaQU/",
+      "resumo": "Três páginas. Etapas, seleção de cartão/Pix/boleto, nome, número do cartão, validade e código de segurança; navegação voltar/avançar.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DKFz0bZv6XS",
+      "tipo": "Carrossel",
+      "titulo": "DailyUI 001 — cadastro",
+      "url": "https://www.instagram.com/samux.ui/p/DKFz0bZv6XS/",
+      "resumo": "Duas páginas. Campos nome/email/senha, termos, opções de acesso e CTA. Um botão com ícone do Facebook aparece rotulado como Google; revisar coerência.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DJSj5JNPcIS",
+      "tipo": "Carrossel",
+      "titulo": "Fluxo de perfil e configurações",
+      "url": "https://www.instagram.com/samux.ui/p/DJSj5JNPcIS/",
+      "resumo": "Sete páginas: perfil, email/telefone, segurança, notificações e plano. Abas e ações consistentes. Capa recuperada e examinada em 02/12/2026: apresenta o guia de perfil; páginas de detalhe haviam sido lidas.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DJMoGW2NUj4",
+      "tipo": "Carrossel",
+      "titulo": "Design de dia e de noite",
+      "url": "https://www.instagram.com/samux.ui/p/DJMoGW2NUj4/",
+      "resumo": "Duas páginas sobre preferência pessoal por trabalhar cedo. Sem regra geral de produtividade.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DJKn2JXPnag",
+      "tipo": "Carrossel",
+      "titulo": "Espaçamento",
+      "url": "https://www.instagram.com/samux.ui/p/DJKn2JXPnag/",
+      "resumo": "Quatro páginas: compara 8, 16 e 24 px e relaciona a escolha a leitura, respiro e hierarquia. Não determina um número universal.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DJCz9UCP-0P",
+      "tipo": "Carrossel",
+      "titulo": "Formato de botões",
+      "url": "https://www.instagram.com/samux.ui/p/DJCz9UCP-0P/",
+      "resumo": "Quatro páginas: arredondado descrito como amigável/moderno; quadrado como forte/direto. Associações estéticas, sem comprovação universal.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DJAtGIgPD_f",
+      "tipo": "Carrossel",
+      "titulo": "Biblioteca de ícones",
+      "url": "https://www.instagram.com/samux.ui/p/DJAtGIgPD_f/",
+      "resumo": "Quatro páginas com indicação de biblioteca e tutorial do YouTube: SVG/PNG, uso em Figma/web/mobile, organização e personalização. Tutorial externo ainda não lido.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DI6cBpLtXnl",
+      "tipo": "Carrossel",
+      "titulo": "Rebranding Samux.ui",
+      "url": "https://www.instagram.com/samux.ui/p/DI6cBpLtXnl/",
+      "resumo": "Oito páginas: paleta por papéis, temas claro/escuro, tipografia Outfit, logo/favicon, padrões e variantes de controles.",
+      "status": "Legenda lida; páginas percorridas; detalhes de animação/legibilidade conforme resumo"
+    },
+    {
+      "id": "DFSwwMnORM5",
+      "tipo": "Post de imagem",
+      "titulo": "Certificação Design System Essentials",
+      "url": "https://www.instagram.com/samux.ui/p/DFSwwMnORM5/",
+      "resumo": "Registro de formação. Não disponibiliza o conteúdo do curso.",
+      "status": "Legenda e imagem examinadas"
+    }
+  ],
+  "destaques": [
+    {
+      "nome": "Certificações",
+      "id": "18264042958282054",
+      "storiesPercorridos": 1,
+      "resumo": "Certificado Design System Essentials; sem aulas do curso.",
+      "status": "Texto e imagem lidos",
+      "url": "https://www.instagram.com/stories/highlights/18264042958282054/"
+    },
+    {
+      "nome": "Materiais",
+      "id": "17963081452437819",
+      "storiesPercorridos": 13,
+      "resumo": "Suporte de celular, mouse Impact, teclados Sani/Horus Pro, apoio de punho, monitor 25UM58, suporte F80N (correção do autor), microfone Blazar, LED Luxeo P200, headset Diomedes H388 e difusor Via Aroma. Preços antigos; não são cotações atuais.",
+      "status": "Quadros e textos lidos; fala pendente",
+      "url": "https://www.instagram.com/stories/highlights/17963081452437819/"
+    },
+    {
+      "nome": "Pages",
+      "id": "17990116183557129",
+      "storiesPercorridos": 14,
+      "resumo": "Portfólio de páginas, responsividade e página longa do Oftalmo Club com proposta, benefícios, público, módulos, inscrição e FAQ. Receita acima de 500k é alegação exibida, sem demonstração de atribuição.",
+      "status": "Quadros examinados; textos pequenos e fala parcialmente inacessíveis",
+      "url": "https://www.instagram.com/stories/highlights/17990116183557129/"
+    },
+    {
+      "nome": "Tutorial Figma",
+      "id": "17993053280002341",
+      "storiesPercorridos": 1,
+      "resumo": "Anúncio de tutorial de post pixelizado.",
+      "video": "https://www.youtube.com/watch?v=I3SHlPctKGI",
+      "status": "Anúncio lido; transcrição automática completa do tutorial lida; visual integral pendente",
+      "url": "https://www.instagram.com/stories/highlights/17993053280002341/"
+    },
+    {
+      "nome": "DICAS DE UI",
+      "id": "18229092307002183",
+      "storiesPercorridos": 17,
+      "resumo": "Espaço negativo e respiro; fundo não precisa ser branco. Anatomia de seção bio. Perguntas sobre verde do WhatsApp e preto puro. Atualização antiga do Figma, texto curvo e demonstração de landing page. Correção escrita: forma não era Auto Layout, mas subtract de retângulo e triângulo; possível relação com bug de sombra é hipótese do autor.",
+      "status": "Textos e quadros examinados; respostas faladas pendentes",
+      "url": "https://www.instagram.com/stories/highlights/18229092307002183/"
+    },
+    {
+      "nome": "Feedbacks",
+      "id": "17907991774950183",
+      "storiesPercorridos": 19,
+      "resumo": "Depoimentos sobre entrega, velocidade, suporte e páginas. Alegações de mais de 90% de conversão, 70 vendas e mais de 200 vendas em um dia não acompanhadas de relatórios ou controle de atribuição.",
+      "status": "Textos públicos lidos; áudios pendentes",
+      "url": "https://www.instagram.com/stories/highlights/17907991774950183/"
+    },
+    {
+      "nome": "Bastidores",
+      "id": "17894072873190648",
+      "storiesPercorridos": 5,
+      "resumo": "Esboços em caderno antes da interface, exercícios, segurança e placa da marca.",
+      "status": "Quadros examinados; fala pendente",
+      "url": "https://www.instagram.com/stories/highlights/17894072873190648/"
+    },
+    {
+      "nome": "Pesquisas",
+      "id": "17944170104437515",
+      "storiesPercorridos": 2,
+      "resumo": "Usuário relata não ter entendido o produto a tempo. Enquete sobre formulário na primeira dobra: 33%/67%; sem amostra ou método, não generalizar.",
+      "status": "Textos lidos; fala pendente",
+      "url": "https://www.instagram.com/stories/highlights/17944170104437515/"
+    }
+  ],
+  "site": {
+    "estado": "Leitura do conteúdo textual disponível concluída nas páginas identificadas; estudo audiovisual do Instagram ainda incompleto.",
+    "paginasLidas": [
+      "https://samux.me/",
+      "https://samux.me/sobre",
+      "https://samux.me/projetos/playbook",
+      "https://samux.me/projetos/taggui-rh",
+      "https://samux.me/projetos/megasul-varejocloud",
+      "https://samux.me/projetos/braip",
+      "https://samux.me/projetos/foundey",
+      "https://samux.me/termos",
+      "https://samux.me/projetos/processo-de-design",
+      "https://samux.me/projetos/design-para-conversao",
+      "https://samux.me/projetos/estrategia-de-produto",
+      "https://samux.me/projetos/auditoria-de-interface",
+      "https://samux.me/projetos/experiencia-mobile"
+    ],
+    "pendentes": [
+      "Vídeo de apresentação; detalhes pequenos e interações não exaustivamente verificados"
+    ],
+    "metodo": [
+      "Diagnóstico: entender produto, contexto, restrições e problema.",
+      "Arquitetura: organizar informação, jornadas e prioridades.",
+      "Design system: converter decisões em componentes e regras repetíveis.",
+      "Entrega: refinar, documentar e preparar implementação/evolução."
+    ]
+  },
+  "cuidados": [
+    "Percentuais de conversão, ganhos de tempo e proporção 95/5 são declarações do autor; não medições independentes.",
+    "Não universalizar significados de cor ou formato de botão.",
+    "Há exemplo antigo com toggles e botão Salvar, diferente da orientação do Reel recente sobre efeito imediato.",
+    "Não instalar plugins nem executar comandos citados nos posts só para estudá-los."
+  ],
+  "tutoriaisRelacionados": [
+    {
+      "titulo": "Post pixelizado no Figma",
+      "url": "https://www.youtube.com/watch?v=I3SHlPctKGI",
+      "status": "Transcrição automática completa lida; execução e imagens não conferidas integralmente"
+    },
+    {
+      "titulo": "Biblioteca de ícones como alternativa paga",
+      "url": "https://www.youtube.com/watch?v=zsUgN9QPHpk",
+      "status": "Transcrição integral lida; interface externa não operada"
+    },
+    {
+      "titulo": "Três formas de texto curvo",
+      "url": "https://www.youtube.com/watch?v=OYuI-nc_0Go",
+      "status": "Transcrição automática completa lida; alguns nomes e atalhos exigem confirmação visual"
+    },
+    {
+      "titulo": "Atualização do Figma de maio de 2022",
+      "url": "https://www.youtube.com/watch?v=PvmjN8kz1Bw",
+      "status": "Transcrição automática completa lida; conteúdo histórico, sem validação de menus atuais"
+    }
+  ],
+  "ultimaRevisao": "2026-12-02",
+  "revisoes": [
+    {
+      "data": "2026-12-02",
+      "titulo": "Checkbox: regra esclarecida",
+      "texto": "Texto do vídeo e respostas do autor esclarecem posição à esquerda, espaço para valores à direita e alinhamento à primeira linha em textos longos. A sequência audiovisual integral permanece pendente.",
+      "url": "https://www.instagram.com/samux.ui/reel/DgPkjJPR-ZV/"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "Capa de perfil recuperada",
+      "texto": "Imagem antes indisponível agora carregou. A capa apresenta o guia visual de perfil, com prévia de campos e abas.",
+      "url": "https://www.instagram.com/samux.ui/p/DJSj5JNPcIS/"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "Skeleton: esclarecimentos nos comentários",
+      "texto": "O autor esclarece busca com cards previsíveis, inserção de produto novo e atualização de quantidade no carrinho. A decisão também considera se há espera perceptível. A fonte externa indicada por ele foi conferida separadamente.",
+      "url": "https://www.instagram.com/samux.ui/reel/Df67dDHpY8z/"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "Brief original da Foundey lido",
+      "texto": "As duas páginas confirmam um desafio seletivo, prazo de 48 horas, justificativa de problema/hipóteses/prioridades e solução com ao menos uma parte em alta fidelidade. IA é permitida; o raciocínio e as decisões devem ser do candidato. O painel original já tinha uma fila de atenção: a proposta do case deve ser avaliada pelo que explicita e reorganiza, além de simplesmente criar uma fila.",
+      "url": "https://drive.google.com/file/d/1zSyCR9Rim05eV6W53BB6UzOnjaNiUpUz/view"
+    }
+  ],
+  "publicacoesAdicionaisIdentificadas": [
+    {
+      "id": "Dgdp5n5JHM8",
+      "titulo": "Hierarquia e estados de botões",
+      "url": "https://www.instagram.com/samux.ui/reel/Dgdp5n5JHM8/",
+      "resumo": "Legenda exibida diferencia hierarquia Primary/Secondary/Tertiary de estados enabled/disabled/hover/focus/pressed. Recomenda ação principal evidente, recuo visualmente subordinado e estados claros para teclado e mouse. A legenda cita um artigo da NN/g, conferido nesta revisão como fonte complementar.",
+      "status": "Legenda da prévia lida; vídeo integral não analisado."
+    },
+    {
+      "id": "DgZy-JZB7MB",
+      "titulo": "Campo e ação visíveis com teclado mobile",
+      "url": "https://www.instagram.com/samux.ui/reel/DgZy-JZB7MB/",
+      "resumo": "Legenda exibida propõe elevar o campo acima do teclado, rolar a tela para mantê-lo visível e posicionar a ação acima das teclas.",
+      "status": "Legenda da prévia lida; vídeo integral não analisado."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "nome": "UI | UX - Leonardo Costa",
+  "repositorioPretendido": "TheLeo1979/UI-UX-Leonardo-Costa",
+  "estado": "Preparado localmente; ainda não publicado",
+  "arquivos": [
+    {
+      "path": ".gitignore",
+      "bytes": 68,
+      "sha256": "4142df355a21b42867353e195933c91aa9d10c6091063cf2f7795b526db230c7"
+    },
+    {
+      "path": "ale-catalogo.tsv",
+      "bytes": 32837,
+      "sha256": "ecf77967d71a3c291f456735beecafdce92636f98033f7d187a8f3443a6bc207"
+    },
+    {
+      "path": "ale-cobertura.csv",
+      "bytes": 89993,
+      "sha256": "8ba98795dd2b277ced2204b55732aa8dbd313baa8fe54699b091ef3616fcda1d"
+    },
+    {
+      "path": "ale-estudo.json",
+      "bytes": 143175,
+      "sha256": "1a469cbf0a57bc79675b9076824184467a6b599a684a29f792ad9272706c8e04"
+    },
+    {
+      "path": "ale-revisoes-visuais.json",
+      "bytes": 19225,
+      "sha256": "50e1b9eb93ea00f4cc0044b70faf6ef00259e482346c4e86521d513b2b40b63c"
+    },
+    {
+      "path": "ale-roteiro-estudo.html",
+      "bytes": 186825,
+      "sha256": "af1aeaa57527fc9e8fb554c593a2b1d8326d784f470430eb8c4a1af886608570"
+    },
+    {
+      "path": "ale-site-e-tutoriais.json",
+      "bytes": 3926,
+      "sha256": "73374490a332512ac92b101867e4b17d9f014534683645e0803fa16ac481a72a"
+    },
+    {
+      "path": "analise-skill-ux/auditar_base.py",
+      "bytes": 4092,
+      "sha256": "b683252e608511acc1b64ff64f6d91f1b953a5c49436a00326be18ec3a81bc6d"
+    },
+    {
+      "path": "analise-skill-ux/contrato-regras-e-entrevista.json",
+      "bytes": 28820,
+      "sha256": "c65212fb5ad94d8f951b46dc4b4fcd4bc5e4b9340029847ef8d9bf310084e366"
+    },
+    {
+      "path": "analise-skill-ux/especificacao-produto.json",
+      "bytes": 61448,
+      "sha256": "94a84a2b6aee622ca7aacff2ef03dc281f8cd8027cd802ef48ce0450e6c78f88"
+    },
+    {
+      "path": "analise-skill-ux/evidencias/consultas.json",
+      "bytes": 41830,
+      "sha256": "15e730ede56c3c3c7e0c592ddde9f4b0e34dda847f383d8d7f6834e6d497b610"
+    },
+    {
+      "path": "analise-skill-ux/evidencias/contraste-paletas.json",
+      "bytes": 181109,
+      "sha256": "f3881da1ec3d1574dd17431e7521e144fbeb65ac7a81beb27c831784d0260d80"
+    },
+    {
+      "path": "analise-skill-ux/evidencias/estrutura.json",
+      "bytes": 54211,
+      "sha256": "0414211a493341f827ca6165dbb4194b95cb1b336cb17e5be35c7c45b837cc00"
+    },
+    {
+      "path": "analise-skill-ux/inventario.json",
+      "bytes": 93429,
+      "sha256": "abd7c42a2dce0b0c3d8f4f4cf5be30d2c460401f609e2cbaa7aaaf18c9c33338"
+    },
+    {
+      "path": "analise-skill-ux/montar_proposta.py",
+      "bytes": 43008,
+      "sha256": "5829d7b7ef748f10c537907e6df7026cbf066c1eb3e3e7ee5863b3c0c8ff6af2"
+    },
+    {
+      "path": "analise-skill-ux/proposta-produto.html",
+      "bytes": 68922,
+      "sha256": "4c1121cd4f51500608e31e2af173815d988141588201b5b7c162a299e33bb85a"
+    },
+    {
+      "path": "analise-skill-ux/revisao-anamnese.json",
+      "bytes": 16910,
+      "sha256": "0a1822cda943b66b83a44274e270645d8f6cf6b810ccd2e547b01ab59c60ab59"
+    },
+    {
+      "path": "docs/engenharia-e-ux.md",
+      "bytes": 2621,
+      "sha256": "af3af4194379c82b1fb7b77c161d59756d9162f00b58e5cd7f42194d1a4c4927"
+    },
+    {
+      "path": "estudo-ui-ux-estado.json",
+      "bytes": 1775,
+      "sha256": "73ed392bab1bd8a5c136dd7111af5c4a420422e8ec8cd5381baca02469772a33"
+    },
+    {
+      "path": "licenses/UI-UX-Pro-Max-MIT.txt",
+      "bytes": 1075,
+      "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2878,
+      "sha256": "ed41ccd7bde75b0e969153b61a9e2afbd7302ded8e6dc8ff9b5ba89aef19094e"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 1339,
+      "sha256": "677c932ed396f69c25186125a26f76fc51898987e3254eec07eca385814a20dd"
+    },
+    {
+      "path": "samux-cobertura.csv",
+      "bytes": 42672,
+      "sha256": "c156551bccf2ba133989da0c6bf9ac5964043a5621e0e166c24b6a884712210e"
+    },
+    {
+      "path": "samux-estudo.json",
+      "bytes": 51397,
+      "sha256": "b8475bd430bd3d3b001b91cae7d36e28d9b18ada7972adb616a280c8f15a533b"
+    },
+    {
+      "path": "samux-roteiro-estudo.html",
+      "bytes": 107243,
+      "sha256": "78a8406234094bce9584a878f84ab66f4304c5517ab704c018e1042f791a5743"
+    },
+    {
+      "path": "samux-site-e-tutoriais.json",
+      "bytes": 27210,
+      "sha256": "13c5a5dac3a4577284766d459020035eed023cc463074c84983d614852ac6b1c"
+    }
+  ]
+}

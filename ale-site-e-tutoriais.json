@@ -1,0 +1,105 @@
+{
+  "data": "2026-12-03",
+  "metodo": "Leitura pela interface do navegador, sem download de vídeos.",
+  "vinculo": "Tutoriais antigos do Instagram mencionam @alessio.the.designer. O canal encontrado usa Ale | UX UI Design e @ale.the.designer; a descrição dos vídeos conserva o identificador antigo e o canal apresenta os mesmos temas. A página Sobre aponta o Linktree abaixo.",
+  "canal": "https://www.youtube.com/@ale.the.designer",
+  "site": {
+    "url": "https://linktr.ee/ale.the.designer",
+    "titulo": "Alessio | UX UI Design",
+    "cobertura": "Página inteira lida. É uma central de links para sete ferramentas e serviços; não apresentou aulas próprias. Links genéricos de recomendação do Linktree foram excluídos.",
+    "links": [
+      {
+        "nome": "Lovable",
+        "url": "https://lovable.dev/"
+      },
+      {
+        "nome": "AI Ease — filtro Ghibli",
+        "url": "https://bit.ly/41S8LT2"
+      },
+      {
+        "nome": "Relume",
+        "url": "https://relume.io/?via=ale-uiux",
+        "observacao": "URL com indicação de afiliado"
+      },
+      {
+        "nome": "VirtualThreads",
+        "url": "https://www.virtualthreads.io/"
+      },
+      {
+        "nome": "Phase",
+        "url": "https://www.phase.com/"
+      },
+      {
+        "nome": "OpenUI",
+        "url": "https://openui.fly.dev/ai/new"
+      },
+      {
+        "nome": "Designlab",
+        "url": "https://designlab.pxf.io/21nNeG",
+        "observacao": "URL com indicação de afiliado"
+      }
+    ]
+  },
+  "tutoriais": [
+    {
+      "id": "OCUK9R-5Syc",
+      "titulo": "How to animate a curved Infinite slider in Figma!",
+      "duracao": "5:25",
+      "cobertura": "Aberto; player informou ausência de legendas. Procedimento completo ainda não recuperado."
+    },
+    {
+      "id": "WDSrzOsyhiU",
+      "titulo": "Create an AMAZING hover effect in Figma!",
+      "duracao": "6:48",
+      "cobertura": "Identificado no canal; não analisado integralmente."
+    },
+    {
+      "id": "qI4BGWwAEfE",
+      "titulo": "How to create an animate landing page in Figma",
+      "duracao": "6:19",
+      "cobertura": "Identificado no canal; não analisado integralmente."
+    },
+    {
+      "id": "pLw800fiwbM",
+      "titulo": "How to create an animated Log In button in Figma",
+      "duracao": "1:23",
+      "cobertura": "Aberto; player informou ausência de legendas. Leitura parcial de quadros: botão Log in, estados Idle e Hovered, inserção de seta e uso de versões em frames. Gatilhos, duração e curvas completos não foram recuperados; não é um tutorial integralmente analisado."
+    },
+    {
+      "id": "v8tW2vQWMBA",
+      "titulo": "How to create a clock animation in Figma",
+      "duracao": "2:47",
+      "cobertura": "Identificado no canal; não analisado integralmente."
+    },
+    {
+      "id": "IIm7IQsodT4",
+      "titulo": "How to create a rocket button animation in Figma",
+      "duracao": "3:13",
+      "cobertura": "Identificado no canal; não analisado integralmente."
+    },
+    {
+      "id": "BqT_Ov6lt3Q",
+      "titulo": "How to create a Liquid loader animation in Figma",
+      "duracao": "2:57",
+      "cobertura": "Identificado no canal; não analisado integralmente."
+    },
+    {
+      "id": "kRYp4nlw6iM",
+      "titulo": "How to make an animated carousel in Figma",
+      "duracao": "4:31",
+      "cobertura": "Identificado no canal; não analisado integralmente."
+    },
+    {
+      "id": "964h3pxes5U",
+      "titulo": "How to create a button in Figma",
+      "duracao": "2:11",
+      "cobertura": "Identificado no canal; não analisado integralmente."
+    },
+    {
+      "id": "pSPsHxAVN0U",
+      "titulo": "FIGMA TUTORIAL - 3D carousel effect in Figma",
+      "duracao": "0:59",
+      "cobertura": "Identificado na busca; não analisado integralmente."
+    }
+  ]
+}

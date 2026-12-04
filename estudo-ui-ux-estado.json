@@ -1,0 +1,26 @@
+{
+  "atualizadoEm": "2026-12-03",
+  "orientacaoAtual": "Não baixar vídeos. Assistir ao que estiver acessível; quando não estiver, analisar as legendas. Iniciar Ale.uiux imediatamente, sem aguardar recuperação integral das falas de Samux.",
+  "samux": {
+    "roteiro": "samux-roteiro-estudo.html",
+    "estado": "Conteúdo acessível estudado; revisão de legendas e respostas realizada. Fala não recuperada deve permanecer explicitamente identificada, sem exigir arquivos do usuário."
+  },
+  "ale": {
+    "url": "https://www.instagram.com/ale.uiux/",
+    "estado": "Roteiro salvo; leitura textual de 290 miniaturas e sequência completa dos quatro carrosséis; audiovisual parcial",
+    "cabecalhoObservado": 291,
+    "linksUnicos": 290,
+    "reels": 286,
+    "carrosseis": 4,
+    "conferenciaReels": "Grade exclusiva percorrida até o fim: mesmos 286 links, nenhum adicional",
+    "roteiro": "ale-roteiro-estudo.html",
+    "catalogo": "ale-estudo.json",
+    "cobertura": "ale-cobertura.csv",
+    "site": "Linktree localizado na página Sobre do canal associado aos tutoriais antigos: https://linktr.ee/ale.the.designer. Página inteira lida; sete destinos de ferramentas e serviços, sem aulas próprias.",
+    "destaques": "Não expostos na interface consultada",
+    "pendencias": "Audiovisual parcial; uma publicação do cabeçalho não apareceu nas grades. Detalhes não legíveis e procedimentos ausentes permanecem indicados por fonte; não declarar recuperação de 100% das falas.",
+    "metodo": "Sem download; texto como alternativa; quadros do vídeo e carrosséis quando legíveis; síntese em português com fonte e cobertura.",
+    "fontesComplementares": "ale-site-e-tutoriais.json",
+    "revisoesVisuaisAdicionais": 78
+  }
+}

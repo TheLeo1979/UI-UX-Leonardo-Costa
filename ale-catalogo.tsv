@@ -1,0 +1,291 @@
+n	id	tema	aprendizado
+1	DLAcp2WN78S	Relume	Apresenta transformar design em site com IA; a legenda não documenta a sequência operacional.
+2	DHPCd_It0uP	Fast isometric	Indica o plugin Fast isometric para Figma; parâmetros e operações não aparecem na legenda.
+3	DIbmHdXt2Q2	Relume	Organizar sitemap, wireframes, guia de estilo, identidade e apresentação de variantes. A promessa de velocidade é promocional.
+4	DgdXNbPpLK2	Redesign Netflix	Exibir planos e preços antes do formulário; pedir email na etapa seguinte; compactar benefícios; explicitar cancelamento; organizar contraste e destaque. Conceito não oficial.
+5	DgdCtAcph81	Redesign Prime	Dar destaque à oferta e ao preço, comparar dois planos, tornar benefícios escaneáveis e manter CTA acessível. Exemplos: 24 px de intervalo, raios 12→20, tipos 31/18/14.
+6	DgcE2jLJTFw	Gráficos escuros	Suavizar cores neon, reduzir linhas de grade e identificar séries diretamente no fim das linhas. Exemplos FF1744→FB7185 e 00E676→5EEAD4.
+7	Dgayat5pgPa	Tema escuro	Usar tokens próprios: fundo 121417; superfícies 1C1F24/262A31; texto E6E8EB/A0A6AE; reduzir saturação e medir contraste.
+8	DgaQPs8hKIj	Skills de IA	Lista Frontend Design, integração Figma, Taste Skill, skills de Emil Kowalski e Impeccable. Avaliar sistema visual, escrita, responsividade e movimento.
+9	DgZ7gWltPDc	Diálogos animados	Oito entradas: escala/fade, bottom sheet, mola, zoom da origem, blur, banner, flip e morph. Associar movimento à função; duração exemplificada 0,3–0,6 s.
+10	DgZgBT9pGqw	Confirmação de exclusão	Nomear a ação nos botões, como excluir conta/manter, para evitar ambiguidade de sim/não; destacar risco e permitir cancelamento claro.
+11	DgYN1-YvgA3	IA no processo	Usar screenshot para crítica, gerar alternativas de microtexto com próximo passo e construir protótipos clicáveis para testar com pessoas.
+12	DgYNq4VJkTj	Cards de mídia	Miniatura sem distorção, exemplo 16:9; título até duas linhas; metadados discretos; gradiente sob duração; uma ação de reprodução clara.
+13	DgXdjzSJmE4	Remoção de itens	Swipe, dispensar, desfazer, movimento para lixeira, remoção de chip e reorganização de grade. Preservar orientação ao fechar lacunas.
+14	DgW7Tvdpb01	Paletas 2027	Taupe/Champagne/Tomato; Indigo/Mauve/Aquamarine; Snow/Dark Green/Fuchsia. Distribuir base, apoio e acento; verificar cada par de texto/fundo.
+15	DgTEEZIp-Ix	Humor	Meme sobre prazos, exportação e revisões. Não apresenta procedimento de design.
+16	DgSvgQUpALJ	Visualização de dados	Linha para tempo; barras agrupadas para comparação; donut para partes; área empilhada para composição; KPI com sparkline; heatmap para atividade.
+17	DgSJjTwB9yx	Slider utilizável	Valor ao arrastar, alvo de toque amplo, incrementos adequados, entrada numérica exata e extremos rotulados.
+18	DgRxp4TpmBM	Humor	Meme sobre rotina de designer; não apresenta tutorial.
+19	DgQYY6OpZMB	Texto animado	Typewriter, fluxo por palavras, scramble, retype, pontos de digitação e entrada de letras. Evitar atrasar leitura e interação.
+20	DgPjwtcBNfh	Humor	Meme sobre pedidos de outra tonalidade de azul; sem procedimento de design.
+21	DgPYCbEuxYp	Toggle	Aplicar alteração imediatamente; estado reconhecível sem depender só de cor; rótulo positivo; movimento breve; ampliar área clicável para a linha.
+22	DgN6iWZpWYU	Paletas por produto	Música: Eggplant/Peach/Hot Pink; viagem: Seashell/Teal/Amber; casa: Gunmetal/Periwinkle/Vermilion. Usar acento com parcimônia.
+23	DgNDf5ApFcu	Skeleton	Shimmer, pulse, cartões escalonados, contorno do conteúdo, blur-up e gráficos. Aproximar estrutura final conhecida e evitar deslocamentos.
+24	DgMoCGnp12H	Botões	Rótulo de ação, alvo confortável, padding coerente, contraste e estados padrão/pressionado/carregando/concluído. Valores do exemplo: 48 px e 16/32.
+25	DgLUGlUORly	Accordion	FAQ, cards expansíveis, grupos aninhados, etapas de checkout, ler mais e galeria horizontal. Escolher conforme conteúdo ocultado.
+26	DgIw6tRpYWk	Conceito GTA	Quatro telas com linguagem comum: bloqueio, mensagens de missões, mapa e banco. Hierarquia, contexto e sistema visual consistente.
+27	DgIA0O7JakQ	Mobbin	Pesquisar padrões e estudar fluxos completos, não só telas isoladas; transportar referências elegíveis para Figma. Quantidade anunciada não auditada.
+28	DgHedlfpcUY	Cards	Grade de espaçamento, padding consistente, imagem/título/detalhes, raios aninhados e uma ação principal. Exemplo: grade 8, padding 24, raio externo 12+24.
+29	DgGFPkHJk4M	Paletas por setor	Finanças F5F5F5/2F4F4F/FFD700; fitness 353839/C0C0C0/32CD32; alimentação FAF0E6/800000/FFDB58. Associações visuais propostas pelo autor.
+30	DgFS9m0B7Uh	Atualizar feed II	Spinner nativo, anel, seta, logo, pontos, skeleton, cabeçalho elástico e toast. Avisar novos posts sem deslocar leitura.
+31	DgDSuZwJb94	Navegação inferior II	Preenchimento de ícone, miniplayer, dock dividido, busca expansível, long press, swipe, indicador líquido e folha Mais.
+32	DgCphZFJUtN	Paginação	Pontos/pílula para conjuntos curtos, contador para fotos, segmentos para stories, carregar mais, scroll infinito, números e miniaturas.
+33	DgA7oStJYD-	Cor de acento	Reservar destaque a CTA, chip selecionado e badge. Exemplos 36454F/BCB88A/F28500; FFFDD0/000080/DC143C; E6E6FA/6A5ACD/7FFF00.
+34	DgAxu8ahaI-	Lei de Hick	Reduzir escolhas irrelevantes, agrupar opções e indicar principal. A relação logarítmica apresentada não prevê automaticamente abandono ou tempo de qualquer tarefa.
+35	Df-W1XtJGLA	Navegação lateral II	Drill-down, gesto de borda, tela inteira, pilha 3D, painel à direita, workspaces, busca e trilho com indicador.
+36	Df9tq6YpFFS	Layout dobrável	Ao ampliar, revelar mais conteúdo: uma coluna vira lista/detalhe; adaptar grade e Auto Layout; prototipar transição. Dimensões anunciadas são do exemplo.
+37	Df9LSthpS8C	Construção com IA	Definir público e função numa frase; planejar telas/dados/fluxo; implementar uma tela por vez; testar como usuário e corrigir erros concretos.
+38	Df8GpU_JRPy	Hierarquia de botões	Destacar ação principal, usar rótulos específicos, dimensionar toque e desenhar hover/pressionado/carregando/desabilitado.
+39	Df748l-pyjM	Refino de cards	Padding externo maior que intervalos internos; três níveis tipográficos; preço destacado; raios coerentes; borda/sombra leves; uma CTA; hover breve.
+40	Df7gQJcsfBi	Redesign de app antigo	Reduzir ruído, unificar paleta, melhorar contraste/hierarquia/espaçamento, substituir controles difíceis e explicitar ação e navegação.
+41	Df6_jU-h7Yq	Scroll II	Zoom out, blur, snap, empilhamento, cabeçalho que encolhe, inclinação, contagem e máscara. Escolher efeito conforme seção e tarefa.
+42	Df5TYQDoAQ3	Navegação lateral	Overlay, push, reveal, trilho de ícones, expansão, accordion, dois níveis e painel flutuante; combinar profundidade e espaço disponível.
+43	Df4h6aIIZ4H	Tipos de slider	Intervalo/histograma, passos, valor, vertical, emoji, cor, knob e scrubber com miniatura. Adequar ao domínio do valor.
+44	Df20pNnI69R	Plugins Claude	A legenda anuncia cinco plugins, mas não identifica nomes nem passos. Requer leitura visual para recuperar a lista.
+45	Df2P476DtVf	Navegação inferior	Indicador deslizante, aba expansível, botão central, dock, ocultar ao rolar, badges, recorte e ponto de seleção.
+46	Df14-pxjbN_	Paletas 60/30/10	Cream/Navy/Orange; Ice blue/Ocean/Aqua green; Mint/Purple/Mango. Acento concentrado nas ações importantes.
+47	Df1dQxqFVNQ	Campos de formulário	Label persistente, senha visível/oculta, sugestões, validação contextual, OTP, stepper, tags e máscara de data. Avaliar acessibilidade de cada interação.
+48	Dfz9Om9mWg4	Fluxo de plantas	Câmera → resultado com confiança e alternativas → cuidados editáveis → lembrete contextual. Uma tarefa principal por etapa.
+49	Dfz2-VJG1Ut	Onboarding	Carrossel de valor, coach mark pontual, checklist, tour para complexidade, explicação antes de permissão, interesses, estado vazio e configuração por etapas.
+50	DfzUCvRD8Us	Paletas 60/30/10	Cloud white/Cobalt/Sunshine; Charcoal/Sage/Tangerine; Lavender mist/Indigo/Aqua. Fundo dominante, apoio secundário, destaque restrito.
+51	Dfy_vnOHNHH	Popovers	Tooltip, dropdown, menu contextual, card informativo, calendário, reações, preview de perfil e compartilhar. Manter tarefa no contexto.
+52	DfxmF2ZDJV8	Progresso em fluxos	Stepper, timeline, segmentos, pontos, anel, abas de checkout, contador e checklist; indicar localização e etapas restantes.
+53	DfxSTuFk6G7	Ícones animados	Menu/X, curtida, sino, play/pause, check, download, excluir e tema. Confirmar ação e mudança de estado.
+54	DfwvHujkXAv	Paletas 60/30/10	Fog grey/Ocean teal/Coral; Ink navy/Mint/Hot pink; Butter cream/Plum/Spring green. Acento deve direcionar atenção.
+55	DfwavjimeIa	Atualização de conteúdo	Puxar, elasticidade, indicação de soltar, novos posts, inserção ao vivo, autoload, carregar mais e botão atualizar. Preservar posição de leitura.
+56	DfvAY82DSvD	Loaders	Spinner, pontos, barra, skeleton, shimmer de IA, anel, pull-to-refresh e morph. Usar progresso determinado quando existe informação real.
+57	DfuxovhkyaE	Estilos de botão	Glass, liquid glass, neumorphism, neobrutalismo, brilho, clay, 3D e morph. São opções estéticas, sujeitas a legibilidade e coerência.
+58	DfuRU7Zko1C	Notificações	Toast, banner, pill, badge, alerta inline, diálogo, pilha e toast com progresso. Reservar interrupção para decisões relevantes.
+59	Dftu2zGj6i2	Transições de tela	Slide, fade, zoom, elemento compartilhado, sheet, flip, revelação circular e pilha. Preservar orientação entre origem e destino.
+60	DfsK5dcihXy	Estilos de toggle	Clássico, elástico, dia/noite, check, on/off, preenchimento, rocker e neon. Estado deve continuar distinguível sem cor.
+61	Dfr0Ws7D98x	Padrões de navegação	Tab bar, drawer, pill, abas superiores, bottom sheet, speed dial, menu inteiro e busca de comandos.
+62	Dfpley3FJkX	Scroll I	Fade up, parallax, sticky, horizontal, scale in, revelação de texto, entradas escalonadas e barra de progresso.
+63	DforP07imc2	Demonstrações de IA	Alega produzir cena three.js, simulação física, verificador de contraste e leitura de gráfico. Resultados e modelo citados não foram verificados externamente.
+64	DfnUwzUo8zc	Cores	Organizar base neutra, superfícies de apoio e acento, com 60/30/10 como heurística de equilíbrio.
+65	DfmOzV3oXUC	Notícia de IA	Apresenta alegações e números sobre Fable 5.2. Não tratar benchmarks, versões e descobertas como fatos confirmados.
+66	DfkORLnonyL	Notícia de IA	Anuncia modelo e capacidade de agentes, imagens/PDF/3D. Legenda promocional sem demonstração reproduzível.
+67	DfjteRwIn3b	Acessibilidade	Indica WebAIM Contrast Checker e Stark para verificar contraste. Percentual geral anunciado exige fonte/data; não serve como medição do projeto.
+68	DLSidAtNiWg	Phase	Indica Phase como ferramenta de prototipação; a legenda não documenta o fluxo de uso.
+69	DJjqCV0MIOP	Recursos	Indica pushkeen.ai, designsystemforfigma.com e appshots.design.
+70	DJZX0o6MQ2V	Figma Config 2025	Anuncia novidades do evento sem listar recursos na legenda; detalhe depende do vídeo.
+71	DJW7mivMKhs	Recursos	Indica cta.gallery, deck.gallery e tinyblocks.cc.
+72	DIwR5gmtk0Z	Recursos	Indica Designspells, Minimalmockups e Evaicons.
+73	DIollbQNShL	Recursos	Indica Mobbin, comunidade Framer e Spline.
+74	DIl3tW4tR5T	Recursos	Indica shots.so, typefaceanimator.com e godly.website.
+75	DIhGwfusaKF	Fontes	Anuncia recursos de fontes gratuitas; nomes não constam na legenda.
+76	DIeNgrpt1hp	Plugin	Indica Displace; passos e parâmetros não estão na legenda.
+77	DIT7BrpN2f8	Plugin	Indica Color palettes para Figma.
+78	DIRWrKSNn4-	Gerador de imagens	Anuncia ferramenta de IA comparada ao Midjourney; nome e teste comparativo não aparecem na legenda.
+79	DIJrurltNR_	Plugin	Indica Illustrations para Figma.
+80	DICQqQfNEG5	Fontes	Anuncia alternativas gratuitas; nomes ausentes da legenda.
+81	DH_X3KjNGt7	AIEase	Indica edição/geração de imagens com IA e transformação de estilo; não documenta configuração nem resultado comparativo.
+82	DH8_DNhMPrU	Plugin	Indica Beautiful Shadows.
+83	DH6V0pZNcHe	Carreira	Anuncia plataformas de vagas remotas; nomes não expostos na legenda.
+84	DH3hDm0tl9b	Logos 3D	Anuncia ferramenta para criar logos 3D; nome e passos ausentes da legenda.
+85	DH03DaSNVF7	Liquid metal	Anuncia transformar ícones e logos em metal líquido; ferramenta não identificada na legenda.
+86	DHvr3iwtn4t	Plugin	Indica Pixels.
+87	DHts8c0NImD	Cores	Propõe alternativas ao azul habitual; códigos não aparecem na legenda.
+88	DHtEmMQtqhX	Fundamentos UX/UI	Carrossel lido até o fim: UX abrange experiência sentida; UI trata de elementos visuais/interativos; simplicidade, consistência, acesso e feedback; hierarquia, tipos e cores; evitar excesso, padrões incoerentes, navegação ruim e ausência de adaptação mobile.
+89	DHrS6LgtKbm	Webapps	Anuncia construir e publicar apps; ferramenta e procedimento não constam na legenda.
+90	DHoMeJhN4s3	SVG em 3D	Anuncia conversão; ferramenta não identificada na legenda.
+91	DHl4EYNtf9h	Plugin	Indica Clay Mockup.
+92	DHjEuLjNuS5	Plugin	Indica QR code generator.
+93	DHeNmMrNwW2	Imagens	Anuncia banco/gerador de imagens com IA; ferramenta ausente da legenda.
+94	DHbpVLxt3yA	Cursos	Anuncia cursos para formação em UX/UI; lista não consta na legenda.
+95	DHZYL_QN6V-	Plugin	Indica html.to.design.
+96	DHWWQBque-b	Reescrita com IA	Indica Rewritify.ai e faz promessa de evitar detecção de texto de IA; promessa não comprovada e não é princípio de UX.
+97	DHT6KulNZOn	Mockups de moda	Indica virtualthreads.io para mockups animados.
+98	DHEbnz_NVOa	Relume	Fluxo de sitemap, wireframe e guia de estilo apoiado por IA; ganho de 10 vezes é alegação promocional.
+99	DHDXrmRtfJx	Entrevista UX/UI	Preparar exemplos de processo, crítica, UX versus UI, pesquisa, desafio resolvido, metas de negócio, tendências, colaboração, justificativa de decisão e métricas.
+100	DHB74u6tq8t	Recursos	Anuncia recursos essenciais; lista ausente da legenda.
+101	DG_flXutTyN	Motion	Anuncia site de inspiração em movimento; nome ausente da legenda.
+102	DG3u4fXNMZ6	Plugin	Generative background para gerar fundos em gradiente.
+103	DGv6JC9NTY7	Plugin	Map Maker para inserir mapas em interfaces.
+104	DGl9Be6t_B4	Webapps com IA	Anuncia criar e publicar webapps; ferramenta ausente da legenda.
+105	DGgdf71tG2o	Mockups	Anuncia gerador para apresentar interfaces; nome ausente da legenda.
+106	DGd-EtUNMoK	Dez erros de UX/UI	Ouvir usuários; reduzir excesso de funções; melhorar navegação; manter consistência; adaptar mobile; otimizar carregamento; incluir acessibilidade; iterar; priorizar legibilidade; testar.
+107	DGZS7ZUtIwk	Portfólio	Mostrar estudos de caso e processo; ser conciso; cuidar da própria navegação e mobile; contextualizar trabalho; adequar candidatura; apresentar visual com qualidade; evidenciar usabilidade; atualizar conteúdo.
+108	DGTqrvettHO	Paletas com IA	Anuncia gerar combinações; ferramenta ausente da legenda.
+109	DGRNA2_t4zV	Ícones animados	Anuncia recurso de ícones; nome ausente da legenda.
+110	DGL25ZnNPf9	IA para interfaces	Anuncia gerar UI e código a partir de imagem/prompt; ferramenta não nomeada na legenda.
+111	DGJWN7MNkvD	Inspiração	Anuncia referências de landing pages; sites não listados na legenda.
+112	DGB2j26tKNi	Prática	Anuncia sites para exercitar UX/UI; nomes não listados na legenda.
+113	DF-5NI0t_-3	Relume	Sitemap, wireframes e guia de estilo com IA; repetir processo não valida promessa de maior renda ou velocidade.
+114	DF7-Vb4NwGr	Recursos	Anuncia recursos escondidos; nomes ausentes da legenda.
+115	DF5OlSftzkt	Componentes	Anuncia sites de componentes gratuitos; nomes ausentes da legenda.
+116	DF3jKV9Nns2	Figma	Tutorial anunciado de loader líquido; operações não descritas na legenda.
+117	DFyaYu7tGut	Tipografia	Recomenda ferramenta para escala tipográfica; nome/valores ausentes da legenda.
+118	DFvp2NrNbSH	Inspiração	Anuncia sites; nomes ausentes da legenda.
+119	DFs7pG3tTzb	Portfólio Framer	Usar template como base e personalizar apresentação das habilidades e projetos; a legenda não fornece sequência de cliques.
+120	DFr5gJIsWCc	Ilustrações	Anuncia recursos animados; nomes ausentes da legenda.
+121	DFqS-0PsQw_	Fontes	Indica Goodtypefoundry, Fontspring e Freefaces.gallery. Conferir licenças de cada família no projeto real.
+122	DFpsauWt3is	Fontes	Anuncia recursos; nomes ausentes da legenda.
+123	DFn0SuDtyBZ	Wireframes	Anuncia kits de wireframe Figma; nomes ausentes da legenda.
+124	DFa8-ucNdes	Gradientes	Anuncia gerador gratuito animado; nome ausente da legenda.
+125	DE74Tw9tXJe	Portfólio	Anuncia exemplos para iniciantes; sites ausentes da legenda.
+126	DEiVlA_th-y	Recursos	Anuncia sites; nomes ausentes da legenda.
+127	DDxWu_9NbIr	Prática	Recomenda exercitar habilidades em sites; nomes ausentes da legenda.
+128	DDnLD9JNdBC	Fundos com IA	Anuncia geradores; nomes ausentes da legenda.
+129	DDh8xzVtlAQ	Inspiração	Anuncia sites; nomes ausentes da legenda.
+130	DDXxttENVz0	Cinco princípios	Carrossel lido até a última lâmina: foco nas necessidades e preferências dos usuários, facilidade de uso, inclusão de pessoas com deficiência, clareza e padrões consistentes.
+131	DDSxlx5NMpI	Microinterações	Indica 60fps.design para inspiração de movimento e microinterações.
+132	DDIWh5_NmhD	Fontes	Anuncia alternativas de fontes; nomes ausentes da legenda.
+133	DDFhXHjtKIU	Cinco dicas de UX/UI	Oito lâminas lidas: pesquisar necessidades/preferências/dores; focar elementos essenciais; manter cores/fontes/ícones coerentes; contraste/fontes legíveis/texto alternativo; testar com usuários reais e iterar.
+134	DDDMRDZt9gY	Figma	Anuncia animação de fundo; passos ausentes da legenda.
+135	DC97HrmNkn6	Ilustrações	Indica Sapiens, em sapiens.ui8.net/6f3c3c2.
+136	DC7LZmNtXJH	Microinterações	Indica designspells.com para inspiração.
+137	DCsBx-wtwrm	Tema escuro	Anuncia combinações de cores; valores ausentes da legenda.
+138	DCpS8NtNNrc	Figma	Anuncia animação de spinner; passos ausentes da legenda.
+139	DCmtBk7t3K8	Wireframes	Anuncia três kits da comunidade Figma; nomes ausentes da legenda.
+140	DCkCMxvtbrA	Tipografia	Recomenda ferramenta de escala; nome e valores ausentes da legenda.
+141	DChpb4itxtV	Conceito	Apresenta conceito visual; legenda sem explicação operacional.
+142	DCfA7Xvt3zB	Ícones	Anuncia ícones animados; nomes ausentes da legenda.
+143	DCcnRuZt9qp	Fundamentos	Recomenda estudar princípios de UX; lista ausente da legenda.
+144	DCZ-PeKNACH	Inspiração	Anuncia sites; nomes ausentes da legenda.
+145	DCXSu6gNOy-	Fundamentos	Anuncia sites de princípios UX; nomes ausentes da legenda.
+146	DCU1xjcNk4m	Ilustrações	Anuncia recursos animados; nomes ausentes da legenda.
+147	DCSXZl2trAx	Wireframe para UI	Demonstra transformação no Figma; a legenda só informa o tema.
+148	DCPhyewNkor	Wireframe para UI	Demonstra transformação visual; a legenda só informa o tema.
+149	DCND1aqtnYo	IA	Anuncia ferramentas para designers; nomes ausentes da legenda.
+150	DCKaMbaNVia	Preto puro	Propõe tons escuros matizados por conforto e profundidade. Afirmações gerais sobre acessibilidade e impressão precisam de contexto; preto puro não é automaticamente incorreto.
+151	DCHuD0xNr9P	Fundos	Propõe alternativas ao fundo habitual; códigos ausentes da legenda.
+152	DCFSrS0NvH5	Antes e depois	Comparação visual sem ensino especificado na legenda.
+153	DCCo5lJtmAH	Neon	Anuncia plugin para efeito neon; nome ausente da legenda.
+154	DCAKSOptrYf	Plugin	Indica Glassmorphism para o efeito visual no Figma.
+155	DB9e7QrtnQq	Ilustrações	Sapiens.ui8.net para personalizar ilustrações de diferentes situações.
+156	DB7DKK0NONK	Recursos	Anuncia sites; nomes ausentes da legenda.
+157	DByTR5ntIU8	Figma	Anuncia loader líquido; passos ausentes da legenda.
+158	DBwtdFutjDR	Fundos	Anuncia recursos de fundos e padrões; nomes ausentes da legenda.
+159	DBraL0NNy6d	Bento grid	Anuncia criação de grade no Figma; passos ausentes da legenda.
+160	DBmmSBRtHRU	Mockups	Anuncia sites de mockups 3D animados; nomes ausentes da legenda.
+161	DBj3FTctqN8	Figma	Anuncia efeito elástico em imagem; passos ausentes da legenda.
+162	DBjDV_iNwFX	Figma	Anuncia efeito líquido; passos ausentes da legenda.
+163	DBg6SjrtTpU	Ilustrações	Anuncia recurso gratuito; nome ausente da legenda.
+164	DBgK4dNNIJf	Conceito mobile	A legenda só informa apresentação de interface de app.
+165	DBepXRptF18	Figma	Anuncia efeito com aparência 3D; passos ausentes da legenda.
+166	DBbkBElN-N_	Figma	Anuncia loading; passos ausentes da legenda.
+167	DBZTAGAtjAZ	Imagens	Indica Lummi AI como repositório de imagens.
+168	DBYZwwyiEWA	Figma	Anuncia criação de campo de busca; passos ausentes da legenda.
+169	DBRtLfqikLe	Figma	Anuncia animação de loader; passos ausentes da legenda.
+170	DBO2ogrqYXe	Framer	Anuncia componentes gratuitos; fonte não nomeada na legenda.
+171	DBMYvS7iOsP	Gradientes	Anuncia gerador e plugin Figma de gradientes animados; nomes ausentes da legenda.
+172	DBGvIppirKj	Recursos	Anuncia recursos; nomes ausentes da legenda.
+173	DA_hCV4C9BZ	Plugins	Anuncia plugins Figma; nomes ausentes da legenda.
+174	DA81p4yi_q3	Componentes	Anuncia sites gratuitos; nomes ausentes da legenda.
+175	DA3x2ylCuSX	Prática	Anuncia sites de exercícios; nomes ausentes da legenda.
+176	DA1NrLWCU7r	Construtores	Anuncia construtores de sites; nomes ausentes da legenda.
+177	DAtxd6qCvKs	Inspiração	Anuncia referências de landing pages; nomes ausentes da legenda.
+178	DAq7z_hC40-	Motion	Anuncia recursos de inspiração; nomes ausentes da legenda.
+179	DAohKYACWSE	Fontes	Anuncia sites para escolher tipos; nomes ausentes da legenda.
+180	DAl5YKZCri8	Scroll curvo	Conceito Figma de rolagem infinita curva; remete a tutorial em @alessio.the.designer no YouTube.
+181	DAjIXtqCJQ9	Ilustrações	Anuncia recursos animados; nomes ausentes da legenda.
+182	DAgsO4ZiJC0	Scroll curvo	Outra publicação sobre rolagem curva e tutorial no YouTube; passos não transcritos na legenda.
+183	DAbO4jgCQty	Carteira cripto	Conceito de wireframe para UI no Figma; não comprova produto implantado ou pesquisa.
+184	DAYknuFCujv	IA	Anuncia ferramentas para designers; nomes ausentes da legenda.
+185	DAWgTCwCZYn	Imóveis	Conceito: wireframe Miro → UI Figma.
+186	DAWF7QNiIVe	Aprendizagem	Anuncia recursos para melhorar habilidades; nomes ausentes da legenda.
+187	DARW7kpiyU_	Aprendizagem	Anuncia recursos; nomes ausentes da legenda.
+188	DANt54Hixdy	Referências	Anuncia repositório de UI; nome e abrangência não demonstrados na legenda.
+189	DAJnUa3CqDC	Moda	Landing page conceitual: wireframe no Miro → UI Figma.
+190	DAGLWiJCPYF	Carreira	Anuncia vagas sênior; sites ausentes da legenda.
+191	DAElN3ZCme5	Streaming mobile	Wireframe Miro → interface e animações Figma; conceito visual.
+192	C__TtXSi-PJ	Planetas	Conceito de site: wireframe Miro → UI/animação Figma.
+193	C_86LFfiFMh	Casa inteligente	Landing page conceitual: wireframe Miro → UI/animações Figma.
+194	C_31_3wi1IJ	Inspiração	Anuncia sites de referência; nomes ausentes da legenda.
+195	C_2gPaAitzh	Jornada	Anuncia ferramentas de customer journey; nomes ausentes da legenda. Templates não substituem pesquisa.
+196	C_yf7NuCWGk	Personas	Anuncia geradores de persona; nomes ausentes da legenda. Distinguir hipóteses de dados de usuários reais.
+197	C_wIkkdiJXy	Humor	Comentário de preferência por cantos arredondados; sem tutorial na legenda.
+198	C_vTIFeC9HP	Streaming	Wireframe Miro → UI/animação Figma; conceito.
+199	C_unSDwCpVF	Mockups	Anuncia recursos; nomes ausentes da legenda.
+200	C_sgo-LCivz	3D	Anuncia recursos; nomes ausentes da legenda.
+201	C_q2hmwCWJ0	Streaming	Conceito de app feito no Figma; legenda sem processo detalhado.
+202	C_qrgwmCNhS	Fontes	Anuncia recursos; nomes ausentes da legenda.
+203	C_lU2NYiFK_	Trilhas	App local de hiking: wireframe → UI final; conceito sem validação documentada na legenda.
+204	C_jQxyUih5k	Recursos	Ilustrações animadas editáveis, ondas, padrões de fundo e mesh gradients animados; nomes ausentes da legenda.
+205	C_h8m2RCP19	Recursos	Repete quatro categorias: ilustração animada, ondas, padrões e mesh gradients. Nomes ausentes da legenda.
+206	C_gfbawCuwI	Figma	Anuncia hover em botão; parâmetros ausentes da legenda.
+207	C_gfMWiCNZP	Figma	Anuncia hover em botão; parâmetros ausentes da legenda.
+208	C_eByp2Cfhu	Portfólio	Indica Wix, Framer, Webflow e Squarespace como opções em publicação de 2024.
+209	C_bTFpqiRAC	IA e atenção	Propõe gerar UI por prompt e simular atenção com mapas. Predição não equivale a eye tracking medido nem prova compreensão ou sucesso.
+210	C_av7m8CoU0	Carreira júnior	Anuncia plataformas para primeira vaga; nomes ausentes da legenda.
+211	C_avznZiu55	Carreira sênior	Anuncia plataformas para posições experientes; nomes ausentes da legenda.
+212	C_TzEnZCTeO	Carreira júnior	Incentiva buscar primeira vaga em plataformas específicas; nomes ausentes da legenda.
+213	C_S0WjWieJk	Landing page	Conceito Figma; sem procedimento na legenda.
+214	C_Q8i-KiGun	Neon	Anuncia plugin de efeito neon; nome ausente da legenda.
+215	C_QdymViemi	Figma	Anuncia botão de curtida animado; passos ausentes da legenda.
+216	C_OZiRVisT8	Figma	Anuncia botão de curtida animado; passos ausentes da legenda.
+217	C_NkKlfC4RQ	Figma	Anuncia animação de landing page; passos ausentes da legenda.
+218	C_MHg7YCTZW	Fontes	Indica freefaces.gallery, typespiration.com e toools.design.
+219	C_LGvfhCiWW	Recursos	Anuncia repositório geral para designers; nome ausente da legenda.
+220	C_IquNfCzq-	Figma	Recriar interação do botão de login Figma e experimentar outros usos; tutorial maior anunciado no YouTube.
+221	C_GnHODioQJ	Figma	Anuncia relógio animado e tutorial no YouTube; passos ausentes da legenda.
+222	C_EQAxuih_O	Tipografia	Anuncia ferramenta para pareamento de fontes; nome ausente da legenda.
+223	C_DGMI7iq1g	Imagens	Recomenda remoção de fundo da Adobe por qualidade; comparação é opinião do autor sem teste documentado.
+224	C_Bd-0zCbdg	Mockups 3D	Anuncia biblioteca personalizável e opções gratuitas/pagas; nome ausente da legenda; condições históricas não verificadas.
+225	C--_wCLCaKt	Portfólio iniciante	Usar briefs para construir estudos de caso quando ainda não há cliente. Identificar como projeto autoral, sem inventar cliente ou resultados.
+226	C-8qaJMiumx	Figma	Anuncia hover em botão; tutorial/curso promovidos; passos ausentes da legenda.
+227	C-5utlsCypi	Figma	Anuncia botão com foguete; passos ausentes da legenda.
+228	C-xk_ZKCsfE	Botões	Comparação júnior/sênior anunciada; diferenças não explicitadas na legenda.
+229	C-qZRMRi-lh	Botões	Comparação júnior/sênior anunciada; diferenças não explicitadas na legenda.
+230	C-n49lyCRQP	Figma	Anuncia uso de componentes interativos; operações ausentes da legenda.
+231	C-lXJAJiUt6	Ilustrações	Indica Lottiefiles, DrawKit e Pixeltrue pack para ilustrações animadas.
+232	C-iXe-MiffF	Figma	Anuncia loading líquido e tutorial YouTube; passos ausentes da legenda.
+233	C-f6WYxCKI3	Recursos	Anuncia ferramenta gratuita; nome ausente da legenda.
+234	C-dINQDiDtk	Motion	Anuncia repositório de animações web; nome ausente da legenda.
+235	C-am472iDZt	Recursos	Anuncia repositório de UX/UI; nome ausente da legenda.
+236	C-aPmJtCKOL	Wireframe de café	Duas imagens lidas: estrutura cinza de hero e seção de produto vira página bege com café, embalagens grandes à direita, textos/CTAs à esquerda e navegação superior. Transformação visual, sem prova de melhoria de usabilidade.
+237	C-aCUociz-u	Figma	Anuncia tutorial de card de produto animado; passos ausentes da legenda.
+238	C-YWKw-CVVh	Referências	Anuncia biblioteca de telas reais; nome ausente da legenda; quantidade é alegação histórica.
+239	C-XeGkaCqg-	Card interativo	Conceito de produto; interações não detalhadas na legenda.
+240	C-VyNAZCEwE	Figma	Anuncia criação de card interativo; passos ausentes da legenda.
+241	C-VGVsYCOLe	Conceito	Pergunta sobre dificuldade de implementação; não fornece ensino escrito.
+242	C-TX_nJinJI	Planetas	Conceito de animação de site; sem procedimento escrito.
+243	C-TFtx4CYeS	Conceito	Pergunta sobre tempo de implementação; sem procedimento escrito.
+244	C-Qj6XKiAk_	Humor e conceito	Provocação sobre dificuldade para desenvolvedores; sem procedimento escrito.
+245	C-ORjFbijuG	Figma	Efeito de rotação 3D; apenas solicita interesse em tutorial na legenda.
+246	C-LRE4giA0j	Figma	Anuncia tutorial de carrossel com efeito 3D; passos ausentes da legenda.
+247	C-I41dMiwsx	Conceito	Solicita interesse em tutorial; tema não especificado pela legenda.
+248	C-Il2jzi2tI	Viagens	Conceito de site de agência com carrossel em 3D; sem passos escritos.
+249	C-DYGbLifxl	Attention Insight	Predizer atenção visual com IA; cupom promocional. Não confundir previsão com rastreamento ocular de participantes reais.
+250	C-DCRMfC9By	Figma	Anuncia carrossel interativo e versão maior no YouTube; passos ausentes da legenda.
+251	C9-GSjqC-IH	Plugins de motion	Anuncia três plugins Figma; nomes ausentes da legenda.
+252	C99lp_BiR2y	Figma	Conceito de interação em site; procedimento não descrito.
+253	C95CuTyiZ12	Figma	Anuncia carrossel; passos ausentes da legenda.
+254	C93F0vNiW0U	Figma	Anuncia loader; passos ausentes da legenda.
+255	C8tlSzJCiBQ	Figma Slides	Apresenta Slides no contexto Config 2024; descrição histórica sem demonstração transcrita.
+256	C8q9XaRC794	Figma	Anuncia hover em botão; passos ausentes da legenda.
+257	C8Y8Usyizy1	Figma	Legenda em italiano anuncia tutorial de slider elegante; passos ausentes do texto.
+258	C8VAfOmi3b0	Figma	Anuncia criação de toggle; passos ausentes da legenda.
+259	C7_0OpaCy7n	Relógio de luxo	Conceito de UX/UI; legenda sem processo.
+260	C7_0IvQCv4V	Relógio de luxo	Conceito de UX/UI; legenda sem processo.
+261	C7_z88mCY1B	Noodles	Conceito de app de alimentação; legenda sem processo.
+262	C7_z1F0CT7A	Speedart	Execução visual acelerada; legenda sem procedimento.
+263	C7UKwaGirsn	Sem texto útil	Nenhuma dica textual recuperada da miniatura; requer leitura visual ou legenda da página do Reel.
+264	C7NDr-7iTT-	Conceito futurista	Apresenta web design futurista; legenda sem processo.
+265	C69pFFOC4U7	Figma	Anuncia carrossel simples; passos ausentes da legenda.
+266	C66vNLvCMj2	Figma	Anuncia carrossel simples; passos ausentes da legenda.
+267	C61tGlQCtFE	Wireframe para UI	Miro → Figma; passos específicos ausentes da legenda.
+268	C6ysvPHCw02	Wireframe para UI	Miro → Figma; passos específicos ausentes da legenda.
+269	C6roVjJCZuj	Wireframe para UI	Miro → Figma; passos específicos ausentes da legenda.
+270	C6o3jnLit3a	App médico	Wireframe Miro → UI Figma; conceito, sem validação clínica ou usabilidade documentada na legenda.
+271	C6eTP9Uiihz	Plugins	Anuncia três plugins Figma; nomes ausentes da legenda.
+272	C6cConICn6k	Seguros	Apresenta design de site para seguradora italiana; legenda sem processo ou comprovação de implantação.
+273	C6KKcVPieXy	Viagens mobile	Conceito de app; legenda sem processo.
+274	C6JLYJqiZ0Y	Plugins	Anuncia três plugins Figma; nomes ausentes da legenda.
+275	C6D57-7C4tH	Figma	Anuncia carrossel e possibilidade de tutorial maior; passos ausentes da legenda.
+276	C51KCm9Cxff	GIFs	Anuncia GIFs animados gratuitos no Figma; fonte ausente da legenda.
+277	C5y8EksCgEh	Dynamic Island	Anuncia design no Figma; passos ausentes da legenda.
+278	C5wGUlsi0Ho	Botão	Speedart de conceito de botão; passos ausentes da legenda.
+279	C5s-LJTC0uq	Luzes inteligentes	Speedart de UI para controle de iluminação; passos ausentes da legenda.
+280	C5omrzGiA-S	Figma	Anuncia loader simples e possível tutorial; passos ausentes da legenda.
+281	C5mA43-CSVA	Leis de UX II	Anuncia princípios; nomes ausentes da legenda.
+282	C5jZs7lix01	Leis de UX I	Anuncia princípios; nomes ausentes da legenda.
+283	C5iNwzcimNl	Figma	Anuncia loading; passos ausentes da legenda.
+284	C5g4dclii5D	Portfólio	Recomenda gerar projetos de prática para primeira vaga; sites ausentes da legenda.
+285	C5fwqcxCb87	Portfólio	Recomenda gerar projetos de prática; sites ausentes da legenda.
+286	C5b3p2qiutB	Plugins	Anuncia três plugins Figma; nomes ausentes da legenda.
+287	C5Zft8ICSkv	Componentes	Anuncia repositório com copiar/colar para Figma; nome ausente da legenda.
+288	C5YS3BfCfUy	Cursores Figma	Apresenta personalização de cursores com cores/imagens; novidade histórica, não verificação de disponibilidade atual.
+289	C5Rnw1yi8wQ	Auto Layout	Usar Auto Layout em botões para redimensionamento e alinhamento dinâmicos; parâmetros ausentes da legenda.
+290	C5GhDdCCzyw	Ilustrações	Anuncia recursos gratuitos; nomes ausentes da legenda.
