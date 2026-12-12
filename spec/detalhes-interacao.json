@@ -1,0 +1,186 @@
+{
+  "versao": "0.3.1-especificacao",
+  "politica": "Avaliar pertinência no escopo; aplicar detalhes úteis e registrar justificativa, decisão, verificação e pendência. Os efeitos visuais não são obrigatórios em toda interface. Não ampliar o projeto para usar decoração.",
+  "origem": "Lista de dez títulos fornecida pelo usuário em imagem; procedimentos são a síntese operacional, sem alegar observação do vídeo original.",
+  "detalhes": [
+    {
+      "id": "DET-01",
+      "nome": "Pulsar para confirmar",
+      "quando": "Comando que precisa de reconhecimento perceptível.",
+      "obrigacao": "Distinguir recebimento do comando de sucesso efetivo; usar pulso breve apenas se comunicar o estado correto.",
+      "acessibilidade": "Feedback textual ou semântico equivalente; respeitar movimento reduzido e não usar animação como única informação.",
+      "verificacao": "Testar entrada, processamento, sucesso e erro separadamente, inclusive sem animação.",
+      "limite": "Não indicar sucesso antes da confirmação real; a tarefa não depende de animationend.",
+      "regrasRelacionadas": [
+        "UX-009",
+        "UX-012",
+        "UX-037",
+        "UX-039",
+        "UX-040"
+      ],
+      "leisRelacionadas": [],
+      "interpretacao": "Descrição operacional; não fixa uma animação universal."
+    },
+    {
+      "id": "DET-02",
+      "nome": "Expandir o cartão",
+      "quando": "Detalhes relacionados que podem ser revelados mantendo contexto.",
+      "obrigacao": "Definir gatilho, estado aberto, fechamento, escopo de ações e retorno; preservar contexto de leitura.",
+      "acessibilidade": "Usar controle nomeado com estado de expansão e relação programática quando pertinente; teclado e foco coerentes.",
+      "verificacao": "Verificar abertura e fechamento por teclado e toque, reflow, retorno, textos longos e foco.",
+      "limite": "Expansão inline não exige prender o foco; se virar diálogo modal, aplicar o contrato modal correspondente.",
+      "regrasRelacionadas": [
+        "UX-013",
+        "UX-017",
+        "UX-030",
+        "UX-035",
+        "UX-037"
+      ],
+      "leisRelacionadas": [],
+      "interpretacao": "O título não determina se o padrão original era inline ou modal."
+    },
+    {
+      "id": "DET-03",
+      "nome": "Ícone com desfoque",
+      "quando": "Proposta de brilho, sombra ou transição de ícone que precisa ter seu objetivo definido.",
+      "obrigacao": "Explicitar se o desfoque é camada decorativa ou transição, manter o símbolo principal reconhecível e preservar significado do estado.",
+      "acessibilidade": "Manter nome acessível e pistas suficientes; decoração não cria informação indispensável nem interfere no acionamento.",
+      "verificacao": "Comparar com e sem efeito, em temas e fundos pertinentes, com teclado e movimento reduzido.",
+      "limite": "O título isolado não identifica a técnica original. Registrar a interpretação escolhida; não apresentar uma delas como fato observado.",
+      "regrasRelacionadas": [
+        "UX-023",
+        "UX-033",
+        "UX-035",
+        "UX-039",
+        "UX-040"
+      ],
+      "leisRelacionadas": [],
+      "interpretacao": "Ambíguo na imagem: pode ser brilho ou sombra desfocada ou uma transição; procedimento exige escolha explícita."
+    },
+    {
+      "id": "DET-04",
+      "nome": "Efeito elástico",
+      "quando": "Transição com comportamento de mola que ajude a compreender resposta ou posicionamento.",
+      "obrigacao": "Usar oscilação controlada somente se servir à interação; permitir novo comando e não atrasar disponibilidade da ação.",
+      "acessibilidade": "Substituir movimento não essencial na preferência por movimento reduzido, mantendo foco, conteúdo e estado.",
+      "verificacao": "Conferir repetição rápida, interrupção, uso recorrente e alternativa sem oscilação.",
+      "limite": "Não impor mola em toda ação nem amplitudes e durações fixas; evitar movimento que cause desconforto ou confusão.",
+      "regrasRelacionadas": [
+        "UX-037",
+        "UX-038",
+        "UX-039",
+        "UX-040"
+      ],
+      "leisRelacionadas": [],
+      "interpretacao": "Padrão de movimento possível, não obrigação estética."
+    },
+    {
+      "id": "DET-05",
+      "nome": "Revelar com máscara",
+      "quando": "Revelação por recorte que explique aparecimento ou ligação entre estados.",
+      "obrigacao": "Definir conteúdo revelado, área de recorte, início e fim; garantir disponibilidade correta e alternativa estática.",
+      "acessibilidade": "Elementos ocultos indisponíveis não recebem foco ou acionamento indevido; estado visual, DOM e semântica permanecem coerentes.",
+      "verificacao": "Testar teclado, recorte responsivo, interrupção, falha de animação e movimento reduzido.",
+      "limite": "Não esconder informação ou foco essenciais, atrasar a tarefa ou depender de evento de animação para concluir a operação.",
+      "regrasRelacionadas": [
+        "UX-030",
+        "UX-035",
+        "UX-037",
+        "UX-039",
+        "UX-040",
+        "UX-042"
+      ],
+      "leisRelacionadas": [],
+      "interpretacao": "Máscara é técnica de apresentação, não validação de estado."
+    },
+    {
+      "id": "DET-06",
+      "nome": "Escurecer o fundo",
+      "quando": "Camada em destaque que precisa comunicar sua relação com o restante da interface.",
+      "obrigacao": "Definir primeiro se a camada é modal ou não modal; ajustar fundo e interatividade ao contrato escolhido.",
+      "acessibilidade": "Em modal, levar e conter foco no diálogo, tornar o fundo inerte e prever saída e retorno pertinentes; em camada não modal, não prender foco indevidamente.",
+      "verificacao": "Conferir teclado, leitor de tela, saída prevista, retorno ao acionador e ausência de clique através da camada.",
+      "limite": "Backdrop sozinho não implementa um modal; clique fora e Escape dependem do contrato, sem criar uma situação sem saída.",
+      "regrasRelacionadas": [
+        "UX-011",
+        "UX-035",
+        "UX-041",
+        "UX-042"
+      ],
+      "leisRelacionadas": [],
+      "interpretacao": "O escurecimento pode acompanhar diferentes componentes; não presume modalidade."
+    },
+    {
+      "id": "DET-07",
+      "nome": "Uso frequente",
+      "quando": "Ações repetidas ou tarefas recorrentes identificadas no levantamento.",
+      "obrigacao": "Priorizar acesso a ações frequentes com evidência ou hipótese explícita; considerar atalhos e manter posição previsível.",
+      "acessibilidade": "Não esconder ações raras críticas, rótulos essenciais ou caminhos para quem não usa atalhos; comunicar atalhos quando oferecidos.",
+      "verificacao": "Avaliar primeiro uso, uso recorrente, retorno após intervalo, estabilidade e ações de alto impacto.",
+      "limite": "Não reorganizar controles silenciosamente nem inferir competência apenas por contagem de uso.",
+      "regrasRelacionadas": [
+        "UX-014",
+        "UX-023",
+        "UX-044",
+        "UX-047"
+      ],
+      "leisRelacionadas": [],
+      "interpretacao": "Interpretação provável: facilitar tarefas frequentes; não comprova o exemplo original."
+    },
+    {
+      "id": "DET-08",
+      "nome": "Lei de Fitts",
+      "quando": "Dimensionamento e posicionamento de alvos.",
+      "obrigacao": "Aplicar LEI-01 às áreas realmente acionáveis, distância e separação de ações, conforme tarefa e plataforma.",
+      "acessibilidade": "Conferir alternativas de teclado e critérios de alvo aplicáveis com suas unidades.",
+      "verificacao": "Inspecionar área de clique, toque, espaçamento e precisão no dispositivo pertinente.",
+      "limite": "Reutilizar LEI-01; não duplicar regra nem impor medida normativa sem fonte ou contexto.",
+      "regrasRelacionadas": [
+        "UX-035",
+        "UX-036",
+        "UX-057"
+      ],
+      "leisRelacionadas": [
+        "LEI-01"
+      ],
+      "interpretacao": "Já integra o catálogo das vinte leis."
+    },
+    {
+      "id": "DET-09",
+      "nome": "Lei de Hick",
+      "quando": "Escolha entre alternativas e organização de opções.",
+      "obrigacao": "Aplicar LEI-02 para organizar escolhas por tarefa com rótulos compreensíveis e revelação progressiva quando útil.",
+      "acessibilidade": "Preservar descoberta e acesso às alternativas necessárias; não esconder opções essenciais para reduzir contagem.",
+      "verificacao": "Avaliar compreensão, erros, descoberta e esforço de decisão, sem reduzir a análise ao número de cliques.",
+      "limite": "Reutilizar LEI-02; menos opções visíveis não garante tarefa mais simples.",
+      "regrasRelacionadas": [
+        "UX-014",
+        "UX-017",
+        "UX-057"
+      ],
+      "leisRelacionadas": [
+        "LEI-02"
+      ],
+      "interpretacao": "Já integra o catálogo das vinte leis."
+    },
+    {
+      "id": "DET-10",
+      "nome": "Referência de 400 ms",
+      "quando": "Latência entre comando, feedback e conclusão.",
+      "obrigacao": "Aplicar LEI-08; registrar separadamente tempo até reconhecimento perceptível e tempo até conclusão real, em condições de medição definidas.",
+      "acessibilidade": "Manter processamento, sucesso e falha compreensíveis sem exigir animação nem sinal visual isolado.",
+      "verificacao": "Medir entrada até feedback e até conclusão com ambiente, rede e volume pertinentes; verificar espera, erro e nova tentativa.",
+      "limite": "400 ms é referência histórica contextual, não SLA universal, duração obrigatória de animação ou autorização para simular sucesso.",
+      "regrasRelacionadas": [
+        "UX-008",
+        "UX-009",
+        "UX-012",
+        "UX-057"
+      ],
+      "leisRelacionadas": [
+        "LEI-08"
+      ],
+      "interpretacao": "O título da imagem diz limite; a skill preserva a interpretação contextual já definida em LEI-08."
+    }
+  ]
+}

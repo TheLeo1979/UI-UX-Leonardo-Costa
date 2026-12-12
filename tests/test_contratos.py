@@ -72,5 +72,14 @@ class Contratos(unittest.TestCase):
    c['nivel']='Produto';a=c['leis'].pop();c['leis'][0]['ids'].extend(a['ids'])
   self.mutate('exemplos/cobertura-conhecimento.json',change)
   self.assertTrue(any('registro individual' in e for e in validator.validate(self.root)))
+ def test_rejeita_detalhe_perdido(self):
+  self.mutate('spec/detalhes-interacao.json',lambda c:c['detalhes'].pop())
+  self.assertTrue(any('Dez detalhes' in e for e in validator.validate(self.root)))
+ def test_rejeita_efeito_sem_acessibilidade(self):
+  self.mutate('spec/detalhes-interacao.json',lambda c:c['detalhes'][3].update(acessibilidade=''))
+  self.assertTrue(any('sem contexto, acesso' in e for e in validator.validate(self.root)))
+ def test_rejeita_doherty_sem_relacao(self):
+  self.mutate('spec/detalhes-interacao.json',lambda c:c['detalhes'][9].update(leisRelacionadas=[]))
+  self.assertTrue(any('lei existente não reutilizada' in e for e in validator.validate(self.root)))
 
 if __name__=='__main__':unittest.main()

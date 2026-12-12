@@ -1,5 +1,5 @@
 {
-  "versao": "0.3.0-especificacao",
+  "versao": "0.3.1-especificacao",
   "natureza": "Contrato de comportamento do produto: levantamento de requisitos, experiência, interface e engenharia de front-end.",
   "regraCentral": "Aplicar as regras operacionais pertinentes ao contexto do projeto. Cada regra deve ter condição de aplicação, obrigação, justificativa e verificação. Registrar conflitos, exceções e pendências; não declarar execução sem evidência.",
   "entrevista": {
@@ -428,7 +428,8 @@
         "UX-037",
         "UX-038",
         "UX-039",
-        "UX-040"
+        "UX-040",
+        "UX-059"
       ]
     },
     {
@@ -1057,6 +1058,11 @@
       "id": "UX-058",
       "familia": "R15",
       "obrigacao": "Fazer a triagem dos métodos do acervo, aplicar os procedimentos pertinentes e vincular método, decisão, aceite e evidência, sem tratar exemplos, pontuações ou receitas como resultados ou normas universais."
+    },
+    {
+      "id": "UX-059",
+      "familia": "R11",
+      "obrigacao": "Avaliar os dez detalhes de interação pertinentes ao escopo, explicitar interpretações ambíguas e vincular feedback, estados, foco, movimento reduzido e verificação à tarefa, sem impor efeitos decorativos nem prazo universal de 400 ms."
     }
   ],
   "glossario": {
@@ -1140,6 +1146,7 @@
         "pendencia"
       ],
       "semMemoria": "Salvar cobertura e continuidade no projeto quando possível; sem escrita, entregar registro em texto. Não presumir memória entre IAs."
-    }
+    },
+    "detalhes": "spec/detalhes-interacao.json"
   }
 }

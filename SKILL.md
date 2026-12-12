@@ -33,7 +33,7 @@ Se o impacto crescer, avisar, justificar o novo nível e completar as lacunas an
 3. Resolver contradições materiais ou indicar a decisão bloqueada. Não preencher desconhecidos com respostas inventadas.
 4. Registrar requisitos e matriz da interação conforme o nível. Os modelos são exemplos de registro, não executam validação por si mesmos.
 5. Fazer a triagem obrigatória das [vinte leis](docs/leis-ux.md) e dos [métodos do acervo](docs/metodos-acervo.md), com cobertura proporcional ao escopo. Aplicar os procedimentos pertinentes e registrar conflitos e não pertinência. Selecionar as regras UX pertinentes em [regras de design](docs/regras-design.md), identificando a família R, o comportamento exigido e como verificar.
-6. Projetar ou implementar apenas a solução correspondente ao pedido. Reutilizar a stack, tokens e componentes que atendem ao requisito.
+6. Ao projetar ou revisar a interação, avaliar os [dez detalhes](docs/detalhes-interacao.md) pertinentes, sem impor efeitos decorativos; registrar estados, acesso e verificação. Projetar ou implementar apenas a solução correspondente ao pedido. Reutilizar a stack, tokens e componentes que atendem ao requisito.
 7. Conferir os marcos aplicáveis do [contrato](spec/contrato-operacional.json) e executar as verificações disponíveis e proporcionais.
 8. Entregar o resultado e a cobertura relevante: requisito, decisão, regras, verificação e pendências. Diferenciar execução, inspeção e planejamento.
 
@@ -44,6 +44,7 @@ A avaliação das vinte leis e a seleção justificada dos métodos fazem parte 
 ## Carregamento sob demanda
 
 - [Exemplo de cobertura](exemplos/cobertura-conhecimento.json): triagem fictícia das vinte leis e dos 66 métodos; não demonstra execução real.
+- [Dez detalhes](docs/detalhes-interacao.md): feedback, expansão, desfoque, elasticidade, máscara, fundo, frequência, alvos, escolhas e latência.
 - [Vinte leis](docs/leis-ux.md): obrigações, limites, fontes e verificação.
 - [Métodos](docs/metodos-acervo.md): 24 procedimentos ativos e 66 métodos completos consultáveis.
 - [Avisos de terceiros](THIRD-PARTY-NOTICES.md): licença preservada do acervo.

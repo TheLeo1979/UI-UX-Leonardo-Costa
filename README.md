@@ -2,7 +2,7 @@
 
 Skill de UX, UI e engenharia de front-end com levantamento obrigatório de requisitos, regras contextualizadas e verificação rastreável.
 
-**Versão 0.3.0-especificacao.** O pacote contém o ponto de entrada Agent Skills, contratos, regras, parâmetros e exemplos fictícios. Validação estrutural e avaliação do comportamento da IA são atividades diferentes; compatibilidade entre plataformas só é declarada após teste no ambiente.
+**Versão 0.3.1-especificacao.** O pacote contém o ponto de entrada Agent Skills, contratos, regras, parâmetros e exemplos fictícios. Validação estrutural e avaliação do comportamento da IA são atividades diferentes; compatibilidade entre plataformas só é declarada após teste no ambiente.
 
 ## Usar
 
@@ -44,3 +44,7 @@ python -m unittest discover -s tests
 Os comandos verificam estrutura e contratos. Não certificam UX, acessibilidade de uma implementação ou desempenho de um agente.
 
 Responsável pelo produto: **Leonardo Costa**.
+
+## Detalhes de interação da versão 0.3.1
+
+Dez detalhes operacionais em [guia de interação](docs/detalhes-interacao.md), com UX-059, condições, acesso, verificação e limites. Fitts, Hick e Doherty reutilizam as leis existentes. O catálogo agora contém 59 regras UX; os 24 procedimentos e o acervo anterior permanecem disponíveis.

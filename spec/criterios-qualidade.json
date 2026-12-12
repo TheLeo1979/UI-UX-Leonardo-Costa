@@ -14,7 +14,8 @@
     "compatibilidade é demonstrada por ambiente",
     "vinte leis avaliadas com contexto, limite e cobertura",
     "métodos selecionados têm procedimento, decisão e evidência",
-    "biblioteca de referência e licença preservadas"
+    "biblioteca de referência e licença preservadas",
+    "feedback distingue comando recebido de conclusão real; efeitos preservam foco e alternativa de movimento"
   ],
   "casos": [
     "brief incompleto",
@@ -28,7 +29,7 @@
     "mudança de escopo",
     "foco durante carregamento"
   ],
-  "versao": "0.3.0-especificacao",
+  "versao": "0.3.1-especificacao",
   "exemplosIlustrativos": [
     "exemplos/fila-prioridade.json",
     "exemplos/lista-vazia.json"

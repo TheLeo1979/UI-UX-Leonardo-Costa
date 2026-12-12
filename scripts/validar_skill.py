@@ -53,7 +53,7 @@ def validate(root=ROOT, strict_folder=False):
  quality=get('spec/criterios-qualidade.json')
  req_model=get('spec/modelos/requisito.json');rule_model=get('spec/modelos/regra.json')
  if not all(x is not None for x in [contract,params,quality,req_model,rule_model]):return errors
- check(contract.get('versao')=='0.3.0-especificacao','Versão do contrato divergente')
+ check(contract.get('versao')=='0.3.1-especificacao','Versão do contrato divergente')
  check(params.get('versao')==quality.get('versao')==contract.get('versao'),'Versões estruturadas divergentes')
  families=contract.get('familiasDeRegras',[]);rules=contract.get('regrasUX',[])
  famids=[f['id'] for f in families];ruleids=[r['id'] for r in rules]
@@ -99,6 +99,20 @@ def validate(root=ROOT, strict_folder=False):
   check(licensepath.is_file() and 'Copyright (c) 2025 Wondel.ai sp. z o.o.' in licensepath.read_text(encoding='utf-8'),'Licença Wondel ausente')
   coverage=get('exemplos/cobertura-conhecimento.json')
   if coverage:errors.extend(validate_coverage(coverage,lawids,methodids))
+ details=get('spec/detalhes-interacao.json')
+ if details:
+  check(details.get('versao')==contract['versao'],'Versão dos detalhes divergente')
+  items=details.get('detalhes',[]);ids=[x['id'] for x in items]
+  check(set(ids)=={f'DET-{i:02}' for i in range(1,11)} and len(ids)==10,'Dez detalhes ausentes ou repetidos')
+  check('UX-059' in ruleids and contract.get('conhecimentoAplicado',{}).get('detalhes')=='spec/detalhes-interacao.json','Detalhes sem integração ao contrato')
+  lawrefs={x['id'] for x in (laws or {}).get('leis',[])}
+  for item in items:
+   check(all(item.get(k) for k in ['nome','quando','obrigacao','acessibilidade','verificacao','limite','interpretacao']),f'{item["id"]}: detalhe sem contexto, acesso ou limite')
+   check(set(item.get('regrasRelacionadas',[]))<=set(ruleids),f'{item["id"]}: regra UX desconhecida')
+   check(set(item.get('leisRelacionadas',[]))<=lawrefs,f'{item["id"]}: lei desconhecida')
+  for did,expected in [('DET-08','LEI-01'),('DET-09','LEI-02'),('DET-10','LEI-08')]:
+   linked=next((x for x in items if x['id']==did),{})
+   check(linked.get('leisRelacionadas')==[expected],f'{did}: lei existente não reutilizada')
  doc=(root/'docs/regras-design.md').read_text(encoding='utf-8')
  documented=re.findall(r'\*\*(UX-\d{3}) \((R\d{2})\):\*\*\s*([^\n]+)',doc)
  check(Counter(x[0] for x in documented)==Counter(ruleids),'Documento e catálogo UX divergem')

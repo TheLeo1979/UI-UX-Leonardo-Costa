@@ -83,6 +83,8 @@ Cada regra tem uma família principal única. Outras relações podem ser regist
 - **UX-039 (R11):** Manter resposta compreensível sem depender de animação decorativa.
 - **UX-040 (R11):** Prever redução de movimento e alternativas pertinentes.
 
+- **UX-059 (R11):** Avaliar os dez detalhes de interação pertinentes ao escopo, explicitar interpretações ambíguas e vincular feedback, estados, foco, movimento reduzido e verificação à tarefa, sem impor efeitos decorativos nem prazo universal de 400 ms.
+
 ## R12 Dados, gráficos e prioridade
 
 - **UX-043 (R12):** Escolher gráfico pela pergunta e oferecer distinção compreensível das séries.
