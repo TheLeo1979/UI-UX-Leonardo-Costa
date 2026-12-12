@@ -1,0 +1,336 @@
+{
+  "versao": "0.3.0-especificacao",
+  "politica": {
+    "triagemObrigatoria": true,
+    "produto": "Avaliar as vinte leis e a pertinência dos 66 métodos; registrar cada lei e os métodos selecionados ou excluídos por grupo com motivo verificável.",
+    "pontualIncremental": "Fazer a mesma triagem em relação ao escopo alterado; pode agrupar itens não pertinentes com motivo comum, mantendo IDs recuperáveis. Não ampliar o projeto só para aplicar um método.",
+    "precedencia": "Requisitos de acesso, segurança, integridade e obrigações normativas aplicáveis não são dispensados por heurísticas; resolver conflitos com requisitos e contexto documentados.",
+    "evidencia": "Obrigação de considerar não equivale a afirmar aplicação ou aprovação; registrar teste não executado e decisão bloqueada.",
+    "estados": [
+      "aplicada e verificada",
+      "aplicada com verificação pendente",
+      "não aplicável com motivo",
+      "conflito explícito a resolver"
+    ],
+    "camposDeRegistro": [
+      "ids",
+      "escopo",
+      "estado",
+      "justificativa",
+      "decisao",
+      "metodoDeVerificacao",
+      "evidencia",
+      "pendencia"
+    ],
+    "semMemoria": "Salvar cobertura e continuidade no projeto quando possível; sem escrita, entregar registro em texto. Não presumir memória entre IAs."
+  },
+  "leis": [
+    {
+      "id": "LEI-01",
+      "nome": "Fitts",
+      "quando": "Alvos e ações com ponteiro ou toque",
+      "obrigacao": "Dimensionar e posicionar alvos conforme precisão, distância e contexto; separar ações incompatíveis.",
+      "verificacao": "Conferir área acionável, espaçamento, toque e teclado em tarefas reais.",
+      "limite": "Não determina sozinho tamanho normativo; seguir critério e unidade da plataforma.",
+      "fonte": "https://lawsofux.com/fittss-law/",
+      "regrasRelacionadas": [
+        "UX-035",
+        "UX-036"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-02",
+      "nome": "Hick",
+      "quando": "Escolha entre alternativas",
+      "obrigacao": "Organizar escolhas compreensíveis por tarefa, com categorias e revelação progressiva quando úteis.",
+      "verificacao": "Avaliar tempo, erros, compreensão e descoberta no conjunto pertinente.",
+      "limite": "Reduzir opções ou esconder controles pode piorar a tarefa; não impor contagem fixa.",
+      "fonte": "https://lawsofux.com/hicks-law/",
+      "regrasRelacionadas": [
+        "UX-014",
+        "UX-017"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-03",
+      "nome": "Jakob",
+      "quando": "Padrões de interação e navegação",
+      "obrigacao": "Reutilizar convenções conhecidas do público e da plataforma; justificar desvios.",
+      "verificacao": "Comparar expectativa, rótulos e comportamento; avaliar transferência de aprendizado.",
+      "limite": "Familiaridade não autoriza copiar identidade nem perpetuar padrão inadequado.",
+      "fonte": "https://lawsofux.com/jakobs-law/",
+      "regrasRelacionadas": [
+        "UX-023",
+        "UX-047"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-04",
+      "nome": "Miller",
+      "quando": "Carga de memória e informação",
+      "obrigacao": "Agrupar informação por significado e favorecer reconhecimento, consulta e continuidade.",
+      "verificacao": "Avaliar tarefas com dados reais e intervalos; localizar exigências de memorização.",
+      "limite": "7 mais ou menos 2 não é limite universal de menu, campos ou itens visíveis.",
+      "fonte": "https://lawsofux.com/millers-law/",
+      "regrasRelacionadas": [
+        "UX-013",
+        "UX-025"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-05",
+      "nome": "Tesler",
+      "quando": "Complexidade inevitável da tarefa",
+      "obrigacao": "Reduzir trabalho desnecessário e assumir complexidade no sistema quando viável, mantendo controle e explicação.",
+      "verificacao": "Comparar esforço da pessoa, exceções, automação e possibilidade de correção.",
+      "limite": "Não esconder decisões críticas nem remover complexidade inerente do domínio por aparência.",
+      "fonte": "https://lawsofux.com/teslers-law/",
+      "regrasRelacionadas": [
+        "UX-024",
+        "UX-047"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-06",
+      "nome": "Postel",
+      "quando": "Entrada, importação e integração",
+      "obrigacao": "Aceitar variações benignas de formato quando inequívocas; normalizar com previsibilidade e produzir saída consistente.",
+      "verificacao": "Testar formatos equivalentes, ambiguidade, mensagens, limites e contrato de validação.",
+      "limite": "Não relaxar autorização, integridade ou segurança; datas ambíguas exigem esclarecimento.",
+      "fonte": "https://lawsofux.com/postels-law/",
+      "regrasRelacionadas": [
+        "UX-006",
+        "UX-021"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-07",
+      "nome": "Weber",
+      "quando": "Distinção perceptiva entre valores ou estados",
+      "obrigacao": "Tornar diferenças relevantes perceptíveis no contexto de apresentação, com redundância textual ou semântica.",
+      "verificacao": "Comparar estados em temas, escalas, dispositivos e condições de acesso pertinentes.",
+      "limite": "A relação psicofísica depende do estímulo; não inventar porcentagem universal para cor, espaçamento ou redesign.",
+      "fonte": "https://dictionary.apa.org/webers-law",
+      "regrasRelacionadas": [
+        "UX-033",
+        "UX-034"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-08",
+      "nome": "Doherty",
+      "quando": "Resposta a comando e espera",
+      "obrigacao": "Dar resposta perceptível pronta e medir latência real; indicar processamento, falha e término corretamente.",
+      "verificacao": "Medir entrada até feedback e até conclusão sob condições registradas.",
+      "limite": "O valor histórico de 400 ms não é SLA universal nem substitui métricas da tarefa; não falsificar progresso.",
+      "fonte": "https://lawsofux.com/doherty-threshold/",
+      "regrasRelacionadas": [
+        "UX-008",
+        "UX-009",
+        "UX-012"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-09",
+      "nome": "Von Restorff",
+      "quando": "Destaque e informação prioritária",
+      "obrigacao": "Usar distinção seletiva para a informação ou ação prioritária, sem competição generalizada.",
+      "verificacao": "Conferir hierarquia, estados, reconhecimento e identificação sem depender só da cor.",
+      "limite": "Destaque não garante compreensão ou lembrança; não ocultar custos, riscos e saídas.",
+      "fonte": "https://lawsofux.com/von-restorff-effect/",
+      "regrasRelacionadas": [
+        "UX-025",
+        "UX-031",
+        "UX-034"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-10",
+      "nome": "Estética-usabilidade",
+      "quando": "Direção visual e avaliação",
+      "obrigacao": "Cuidar de consistência e acabamento e avaliar execução de tarefas separadamente da preferência estética.",
+      "verificacao": "Registrar achados funcionais e percepção visual como evidências diferentes.",
+      "limite": "Aparência agradável pode mascarar problemas; não comprova usabilidade ou acessibilidade.",
+      "fonte": "https://lawsofux.com/aesthetic-usability-effect/",
+      "regrasRelacionadas": [
+        "UX-055",
+        "UX-056"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-11",
+      "nome": "Pico-fim",
+      "quando": "Momentos críticos e conclusão de jornada",
+      "obrigacao": "Examinar picos de esforço, falha e valor, e concluir com confirmação e próximos passos compreensíveis.",
+      "verificacao": "Inspecionar jornada completa e observar experiência e lembrança quando houver participantes.",
+      "limite": "Não prolongar sofrimento nem ignorar dificuldades intermediárias para melhorar apenas o final.",
+      "fonte": "https://lawsofux.com/peak-end-rule/",
+      "regrasRelacionadas": [
+        "UX-021",
+        "UX-024"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-12",
+      "nome": "Posição serial",
+      "quando": "Sequências de informação ou escolhas",
+      "obrigacao": "Organizar começo e final relevantes e tornar itens intermediários encontráveis pela tarefa.",
+      "verificacao": "Avaliar localização e recordação sem depender de posição; verificar ordem semântica e teclado.",
+      "limite": "Efeito de memória não define ordem universal de navegação nem autoriza esconder itens do meio.",
+      "fonte": "https://lawsofux.com/serial-position-effect/",
+      "regrasRelacionadas": [
+        "UX-014",
+        "UX-025"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-13",
+      "nome": "Gradiente de meta",
+      "quando": "Progresso de tarefa ou aprendizado",
+      "obrigacao": "Mostrar passos, avanço e trabalho restante verdadeiros; permitir pausa e retorno quando cabíveis.",
+      "verificacao": "Conferir correspondência entre progresso mostrado e estado persistido, inclusive erros e retorno.",
+      "limite": "Não fabricar avanço, criar pressão artificial ou tornar a saída mais difícil.",
+      "fonte": "https://lawsofux.com/goal-gradient-effect/",
+      "regrasRelacionadas": [
+        "UX-009",
+        "UX-013"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-14",
+      "nome": "Pareto",
+      "quando": "Priorização de escopo ou melhoria",
+      "obrigacao": "Concentrar esforço nos problemas de maior impacto com evidência e proteger requisitos críticos.",
+      "verificacao": "Registrar critério, dados disponíveis, riscos e justificativa do que fica para depois.",
+      "limite": "80/20 é heurística, não proporção garantida; minorias e requisitos de acesso não podem ser descartados por frequência.",
+      "fonte": "https://lawsofux.com/pareto-principle/",
+      "regrasRelacionadas": [
+        "UX-044",
+        "UX-053"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-15",
+      "nome": "Occam",
+      "quando": "Alternativas de solução",
+      "obrigacao": "Preferir a alternativa com menor complexidade desnecessária entre as que atendem aos requisitos e evidências.",
+      "verificacao": "Comparar contratos, cobertura, manutenção e custo das alternativas.",
+      "limite": "Menos telas ou linhas de código não significam automaticamente menor complexidade; não eliminar estados essenciais.",
+      "fonte": "https://lawsofux.com/occams-razor/",
+      "regrasRelacionadas": [
+        "UX-047",
+        "UX-056"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-16",
+      "nome": "Proximidade",
+      "quando": "Agrupamento visual de conteúdo e controles",
+      "obrigacao": "Aproximar elementos relacionados e separar grupos pela relação semântica.",
+      "verificacao": "Conferir associação de rótulo e campo, grupos e ritmo nas larguras pertinentes.",
+      "limite": "Proximidade visual não substitui associação programática ou ordem de leitura.",
+      "fonte": "https://lawsofux.com/law-of-proximity/",
+      "regrasRelacionadas": [
+        "UX-020",
+        "UX-026",
+        "UX-035"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-17",
+      "nome": "Semelhança",
+      "quando": "Papéis e padrões recorrentes",
+      "obrigacao": "Manter aparência e comportamento coerentes para funções equivalentes e distinguir funções diferentes.",
+      "verificacao": "Comparar componentes, estados, temas e significado; verificar pistas além da cor.",
+      "limite": "Não deixar itens não interativos parecerem controles nem uniformizar ações de consequências distintas.",
+      "fonte": "https://lawsofux.com/law-of-similarity/",
+      "regrasRelacionadas": [
+        "UX-023",
+        "UX-031",
+        "UX-047"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-18",
+      "nome": "Região comum",
+      "quando": "Cards, grupos e painéis",
+      "obrigacao": "Usar contêineres e limites para tornar relações e escopo de ações compreensíveis.",
+      "verificacao": "Conferir o que pertence ao grupo e quais itens uma ação afeta.",
+      "limite": "Bordas e fundos não criam semântica; excesso de caixas pode prejudicar hierarquia.",
+      "fonte": "https://lawsofux.com/law-of-common-region/",
+      "regrasRelacionadas": [
+        "UX-025",
+        "UX-026",
+        "UX-035"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-19",
+      "nome": "Continuidade perceptiva",
+      "quando": "Alinhamento, caminhos e leitura",
+      "obrigacao": "Criar alinhamentos e percursos visuais coerentes com a sequência da tarefa.",
+      "verificacao": "Inspecionar fluxo visual, ordem no DOM, foco e reorganização responsiva.",
+      "limite": "Esta é continuidade Gestalt, distinta de preservar rascunho; percurso visual não substitui ordem acessível.",
+      "fonte": "https://www.interaction-design.org/literature/topics/law-of-continuity",
+      "regrasRelacionadas": [
+        "UX-025",
+        "UX-030",
+        "UX-035"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    },
+    {
+      "id": "LEI-20",
+      "nome": "Fechamento perceptivo",
+      "quando": "Formas, ícones e representação incompleta",
+      "obrigacao": "Usar síntese de formas somente quando o significado continuar reconhecível; completar pistas necessárias à tarefa.",
+      "verificacao": "Avaliar compreensão de ícones, limites, estados e conteúdo cortado com alternativa textual.",
+      "limite": "Fechamento Gestalt não é conclusão de transação; nunca omitir dado, rótulo ou estado crítico para a pessoa adivinhar.",
+      "fonte": "https://www.interaction-design.org/literature/topics/law-of-closure",
+      "regrasRelacionadas": [
+        "UX-023",
+        "UX-028",
+        "UX-035"
+      ],
+      "tipo": "princípio contextual; avaliação obrigatória",
+      "dataDaConsulta": "2026-12-11"
+    }
+  ]
+}

@@ -19,3 +19,7 @@ Definir participantes pertinentes, tarefas sem induzir o caminho, condições, r
 ## Experiência completa
 
 Examinar mensagens, suporte, continuidade entre canais e responsabilidades por atualização. Acompanhar resultado após a entrega. Se não houver acesso a usuários ou dados, registrar a limitação e manter as decisões correspondentes como hipóteses.
+
+## Procedimentos obrigatórios pertinentes
+
+Aplicar PROC-01 a PROC-10 e PROC-24 de [métodos](metodos-acervo.md) conforme a investigação. Formular hipótese, público, método, medida, critério prévio de decisão e limitações. Admitir resultado inconclusivo. Um protótipo de fluxo não comprova viabilidade técnica nem desempenho real. Avaliar a pertinência das [vinte leis](leis-ux.md), incluindo conflitos e verificação pendente.

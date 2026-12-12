@@ -11,7 +11,10 @@
     "identidade e arquitetura existentes são respeitadas",
     "aplicação das regras é registrada",
     "verificação distingue execução e pendência",
-    "compatibilidade é demonstrada por ambiente"
+    "compatibilidade é demonstrada por ambiente",
+    "vinte leis avaliadas com contexto, limite e cobertura",
+    "métodos selecionados têm procedimento, decisão e evidência",
+    "biblioteca de referência e licença preservadas"
   ],
   "casos": [
     "brief incompleto",
@@ -25,7 +28,7 @@
     "mudança de escopo",
     "foco durante carregamento"
   ],
-  "versao": "0.2.0-especificacao",
+  "versao": "0.3.0-especificacao",
   "exemplosIlustrativos": [
     "exemplos/fila-prioridade.json",
     "exemplos/lista-vazia.json"

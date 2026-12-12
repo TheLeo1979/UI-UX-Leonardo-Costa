@@ -14,7 +14,7 @@ def package(output):
   if not p.is_file() or p.resolve()==output:continue
   rel=p.relative_to(ROOT)
   if any(part in {'.git','__pycache__','dist','.validation-deps'} for part in rel.parts):continue
-  if p.suffix not in {'.md','.json','.py'} and p.name!='.gitignore':continue
+  if p.suffix not in {'.md','.json','.py','.txt'} and p.name!='.gitignore':continue
   selected.append((p,rel))
  with ZipFile(output,'w',ZIP_DEFLATED) as archive:
   for p,rel in selected:archive.write(p,'ui-ux-leonardo-costa/'+rel.as_posix())
@@ -25,5 +25,5 @@ def package(output):
 
 if __name__=='__main__':
  parser=argparse.ArgumentParser(description=__doc__)
- parser.add_argument('--output',default=str(ROOT.parent/'UI-UX-Leonardo-Costa-0.2.0.zip'))
+ parser.add_argument('--output',default=str(ROOT.parent/'UI-UX-Leonardo-Costa-0.3.0.zip'))
  print(json.dumps(package(parser.parse_args().output),ensure_ascii=True))

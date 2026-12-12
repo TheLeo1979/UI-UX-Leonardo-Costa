@@ -4,9 +4,26 @@ from collections import Counter
 import argparse
 import json
 import re
+import hashlib
 
 ROOT=Path(__file__).resolve().parents[1]
 EXPECTED_LEVELS={'1.4.3':'AA','1.4.11':'AA','2.4.7':'AA','2.4.11':'AA','2.4.13':'AAA','2.5.8':'AA','2.3.3':'AAA'}
+
+def validate_coverage(record, lawids, methodids):
+ errors=[]
+ states={'aplicada e verificada','aplicada com verificação pendente','não aplicável com motivo','conflito explícito a resolver'}
+ for key,expected in [('leis',lawids),('metodos',methodids)]:
+  rows=record.get(key,[]);seen=[]
+  for row in rows:
+   seen.extend(row.get('ids',[]))
+   if row.get('estado') not in states:errors.append(f'{key}: estado de cobertura inválido')
+   if not all(row.get(x) for x in ['escopo','justificativa','decisao','metodoDeVerificacao']):errors.append(f'{key}: decisão de cobertura incompleta')
+   if row.get('estado')=='aplicada e verificada' and not row.get('evidencia'):errors.append(f'{key}: verificação sem evidência')
+   if row.get('estado') in {'aplicada com verificação pendente','conflito explícito a resolver'} and not row.get('pendencia'):errors.append(f'{key}: pendência não informada')
+   if record.get('nivel')=='Produto' and key=='leis' and len(row.get('ids',[]))!=1:errors.append('Produto: leis exigem registro individual')
+  if set(seen)!=set(expected) or len(seen)!=len(set(seen)):errors.append(f'{key}: cobertura incompleta, repetida ou desconhecida')
+ if record.get('ficticio') and any(r.get('estado')=='aplicada e verificada' for k in ['leis','metodos'] for r in record.get(k,[])):errors.append('Exemplo fictício não demonstra execução real')
+ return errors
 
 def validate(root=ROOT, strict_folder=False):
  root=Path(root).resolve();errors=[]
@@ -36,7 +53,7 @@ def validate(root=ROOT, strict_folder=False):
  quality=get('spec/criterios-qualidade.json')
  req_model=get('spec/modelos/requisito.json');rule_model=get('spec/modelos/regra.json')
  if not all(x is not None for x in [contract,params,quality,req_model,rule_model]):return errors
- check(contract.get('versao')=='0.2.0-especificacao','Versão do contrato divergente')
+ check(contract.get('versao')=='0.3.0-especificacao','Versão do contrato divergente')
  check(params.get('versao')==quality.get('versao')==contract.get('versao'),'Versões estruturadas divergentes')
  families=contract.get('familiasDeRegras',[]);rules=contract.get('regrasUX',[])
  famids=[f['id'] for f in families];ruleids=[r['id'] for r in rules]
@@ -54,6 +71,34 @@ def validate(root=ROOT, strict_folder=False):
  for r in rules:
   check(r.get('familia') in famids,f'{r["id"]}: família inexistente')
   check(bool(r.get('obrigacao')),f'{r["id"]}: obrigação vazia')
+ laws=get('spec/leis-ux.json');methods=get('spec/metodos-acervo.json');procedures=get('spec/procedimentos-metodos.json')
+ if laws and methods and procedures:
+  check(laws.get('versao')==methods.get('versao')==procedures.get('versao')==contract['versao'],'Versão do conhecimento divergente')
+  lawids=[x['id'] for x in laws.get('leis',[])]
+  methodids=[x['id'] for x in methods.get('metodos',[])]
+  check(set(lawids)=={f'LEI-{i:02}' for i in range(1,21)} and len(lawids)==20,'Vinte leis ausentes ou repetidas')
+  check(set(methodids)=={f'MET-{i:02}' for i in range(1,67)} and len(methodids)==66,'Métodos do acervo ausentes ou repetidos')
+  check({x['id'] for x in procedures.get('procedimentos',[])}=={f'PROC-{i:02}' for i in range(1,25)},'Procedimentos ausentes')
+  check({'UX-057','UX-058'}<=set(ruleids),'Regras de avaliação do conhecimento ausentes')
+  check(contract.get('conhecimentoAplicado',{}).get('politica',{}).get('triagemObrigatoria') is True,'Triagem obrigatória ausente')
+  for law in laws.get('leis',[]):
+   check(all(law.get(k) for k in ['nome','quando','obrigacao','verificacao','limite','fonte']),f'{law["id"]}: lei sem contexto, limite ou verificação')
+   check(set(law.get('regrasRelacionadas',[]))<=set(ruleids),f'{law["id"]}: referência UX inexistente')
+  for method in methods.get('metodos',[]):
+   check(all(method.get(k) for k in ['quando','obrigacao','verificacao','limite','arquivo']),f'{method["id"]}: método incompleto')
+  members=methods.get('arquivos',[])
+  check(len(members)==424 and len({m['arquivo'] for m in members})==424,'Biblioteca canônica incompleta ou repetida')
+  for member in members:
+   file=(root/member['arquivo']).resolve()
+   check(file.is_relative_to(root) and file.is_file(),f'Biblioteca ausente: {member["arquivo"]}')
+   if file.is_relative_to(root) and file.is_file():check(hashlib.sha256(file.read_bytes()).hexdigest()==member['sha256'],f'Biblioteca alterada: {member["arquivo"]}')
+  paths={m['arquivo'] for m in members}
+  for method in methods.get('metodos',[]):
+   check(method['arquivo'] in paths and set(method.get('referencias',[]))<=paths,f'{method["id"]}: arquivo não catalogado')
+  licensepath=root/'references/wondel/LICENSE.txt'
+  check(licensepath.is_file() and 'Copyright (c) 2025 Wondel.ai sp. z o.o.' in licensepath.read_text(encoding='utf-8'),'Licença Wondel ausente')
+  coverage=get('exemplos/cobertura-conhecimento.json')
+  if coverage:errors.extend(validate_coverage(coverage,lawids,methodids))
  doc=(root/'docs/regras-design.md').read_text(encoding='utf-8')
  documented=re.findall(r'\*\*(UX-\d{3}) \((R\d{2})\):\*\*\s*([^\n]+)',doc)
  check(Counter(x[0] for x in documented)==Counter(ruleids),'Documento e catálogo UX divergem')

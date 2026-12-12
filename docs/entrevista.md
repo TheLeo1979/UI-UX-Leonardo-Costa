@@ -184,3 +184,7 @@ Consolidar os requisitos e devolver o entendimento para correção. Esclarecer l
 ## Aplicação por nível
 
 Antes de percorrer o roteiro, selecionar Pontual, Incremental ou Produto conforme [visão do produto](visao-produto.md). Os blocos são áreas de cobertura, não um formulário que deve ser repetido integralmente. Campos materiais não conhecidos precisam de esclarecimento.
+
+## Descoberta e incerteza
+
+Investigar o último episódio, ações, alternativas e consequências. Distinguir relato, observação e medida. Identificar suposições de necessidade, usabilidade, viabilidade técnica e negócio; priorizar impacto e incerteza. Não repetir essas perguntas se o contexto já trouxer resposta verificável. Escolher investigação pela decisão pendente, conforme [métodos](metodos-acervo.md).

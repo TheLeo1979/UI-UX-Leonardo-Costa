@@ -46,5 +46,31 @@ class Contratos(unittest.TestCase):
  def test_rejeita_pendencia_inexistente(self):
   self.mutate('exemplos/lista-vazia.json',lambda c:c['coberturaFinal'][0]['pendencias'].append('PEN-999'))
   self.assertTrue(any('pendência inexistente' in e for e in validator.validate(self.root)))
+ def test_rejeita_lei_perdida(self):
+  self.mutate('spec/leis-ux.json',lambda c:c['leis'].pop())
+  self.assertTrue(any('Vinte leis' in e for e in validator.validate(self.root)))
+ def test_rejeita_lei_sem_limite(self):
+  self.mutate('spec/leis-ux.json',lambda c:c['leis'][3].update(limite=''))
+  self.assertTrue(any('sem contexto, limite' in e for e in validator.validate(self.root)))
+ def test_rejeita_metodo_perdido(self):
+  self.mutate('spec/metodos-acervo.json',lambda c:c['metodos'].pop())
+  self.assertTrue(any('Métodos do acervo' in e for e in validator.validate(self.root)))
+ def test_rejeita_licenca_ausente(self):
+  (self.root/'references/wondel/LICENSE.txt').unlink()
+  self.assertTrue(any('Licença Wondel' in e for e in validator.validate(self.root)))
+ def test_rejeita_acervo_alterado(self):
+  p=self.root/'references/wondel/mom-test/SKILL.md.txt';p.write_text('alterado',encoding='utf-8')
+  self.assertTrue(any('Biblioteca alterada' in e for e in validator.validate(self.root)))
+ def test_rejeita_cobertura_incompleta(self):
+  self.mutate('exemplos/cobertura-conhecimento.json',lambda c:c['leis'].pop())
+  self.assertTrue(any('cobertura incompleta' in e for e in validator.validate(self.root)))
+ def test_rejeita_verificacao_sem_prova(self):
+  self.mutate('exemplos/cobertura-conhecimento.json',lambda c:c['leis'][0].update(estado='aplicada e verificada',evidencia=None))
+  self.assertTrue(any('verificação sem evidência' in e for e in validator.validate(self.root)))
+ def test_rejeita_produto_com_leis_agrupadas(self):
+  def change(c):
+   c['nivel']='Produto';a=c['leis'].pop();c['leis'][0]['ids'].extend(a['ids'])
+  self.mutate('exemplos/cobertura-conhecimento.json',change)
+  self.assertTrue(any('registro individual' in e for e in validator.validate(self.root)))
 
 if __name__=='__main__':unittest.main()

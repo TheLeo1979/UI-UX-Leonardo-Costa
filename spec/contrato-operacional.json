@@ -1,5 +1,5 @@
 {
-  "versao": "0.2.0-especificacao",
+  "versao": "0.3.0-especificacao",
   "natureza": "Contrato de comportamento do produto: levantamento de requisitos, experiência, interface e engenharia de front-end.",
   "regraCentral": "Aplicar as regras operacionais pertinentes ao contexto do projeto. Cada regra deve ter condição de aplicação, obrigação, justificativa e verificação. Registrar conflitos, exceções e pendências; não declarar execução sem evidência.",
   "entrevista": {
@@ -33,7 +33,9 @@
           "Pode contar uma situação real recente?",
           "Que resultado a pessoa usuária e a organização precisam obter?",
           "Como saberemos que o projeto funcionou? Existe uma medida atual para comparar?",
-          "O que já existe, o que deve ser preservado e o que está fora do escopo?"
+          "O que já existe, o que deve ser preservado e o que está fora do escopo?",
+          "Na última ocorrência, quais ações, alternativas e consequências existiram? O que é relato, observação ou medida?",
+          "Quais suposições sobre necessidade, usabilidade, viabilidade técnica e negócio poderiam invalidar a solução?"
         ],
         "saida": "Problemas, evidências disponíveis, hipóteses, objetivos, limites e critérios de sucesso."
       },
@@ -380,7 +382,8 @@
         "UX-026",
         "UX-028",
         "UX-029",
-        "UX-055"
+        "UX-055",
+        "UX-057"
       ]
     },
     {
@@ -467,7 +470,8 @@
       "verificacao": "Relato final corresponde aos artefatos e às verificações reais; regras aplicadas e pendências são rastreáveis.",
       "regras": [
         "UX-052",
-        "UX-053"
+        "UX-053",
+        "UX-058"
       ]
     }
   ],
@@ -1043,6 +1047,16 @@
       "id": "UX-056",
       "familia": "R13",
       "obrigacao": "Planejar e executar verificações proporcionais à mudança e registrar impacto sobre os comportamentos existentes."
+    },
+    {
+      "id": "UX-057",
+      "familia": "R07",
+      "obrigacao": "Avaliar as vinte leis de UX em relação ao escopo e registrar aplicação, verificação pendente, não pertinência justificada ou conflito, respeitando requisitos obrigatórios e limites de cada princípio."
+    },
+    {
+      "id": "UX-058",
+      "familia": "R15",
+      "obrigacao": "Fazer a triagem dos métodos do acervo, aplicar os procedimentos pertinentes e vincular método, decisão, aceite e evidência, sem tratar exemplos, pontuações ou receitas como resultados ou normas universais."
     }
   ],
   "glossario": {
@@ -1098,5 +1112,34 @@
   "parametrosDeExemplo": {
     "arquivo": "spec/parametros-referencia.json",
     "politica": "Separar requisito normativo, orientação de plataforma e exemplo ajustável. Consultar contexto, exceções e fonte antes de usar; valor a verificar não pode ser tratado como confirmado."
+  },
+  "conhecimentoAplicado": {
+    "leis": "spec/leis-ux.json",
+    "metodos": "spec/metodos-acervo.json",
+    "procedimentos": "spec/procedimentos-metodos.json",
+    "politica": {
+      "triagemObrigatoria": true,
+      "produto": "Avaliar as vinte leis e a pertinência dos 66 métodos; registrar cada lei e os métodos selecionados ou excluídos por grupo com motivo verificável.",
+      "pontualIncremental": "Fazer a mesma triagem em relação ao escopo alterado; pode agrupar itens não pertinentes com motivo comum, mantendo IDs recuperáveis. Não ampliar o projeto só para aplicar um método.",
+      "precedencia": "Requisitos de acesso, segurança, integridade e obrigações normativas aplicáveis não são dispensados por heurísticas; resolver conflitos com requisitos e contexto documentados.",
+      "evidencia": "Obrigação de considerar não equivale a afirmar aplicação ou aprovação; registrar teste não executado e decisão bloqueada.",
+      "estados": [
+        "aplicada e verificada",
+        "aplicada com verificação pendente",
+        "não aplicável com motivo",
+        "conflito explícito a resolver"
+      ],
+      "camposDeRegistro": [
+        "ids",
+        "escopo",
+        "estado",
+        "justificativa",
+        "decisao",
+        "metodoDeVerificacao",
+        "evidencia",
+        "pendencia"
+      ],
+      "semMemoria": "Salvar cobertura e continuidade no projeto quando possível; sem escrita, entregar registro em texto. Não presumir memória entre IAs."
+    }
   }
 }

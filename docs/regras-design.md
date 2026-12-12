@@ -56,6 +56,8 @@ Cada regra tem uma família principal única. Outras relações podem ser regist
 - **UX-029 (R07):** Relacionar raios, bordas e distâncias nos elementos aninhados.
 - **UX-055 (R07):** Justificar direção estética por tarefa, conteúdo, marca e contexto; avaliar conteúdo real para evitar composição genérica.
 
+- **UX-057 (R07):** Avaliar as vinte leis de UX em relação ao escopo e registrar aplicação, verificação pendente, não pertinência justificada ou conflito, respeitando requisitos obrigatórios e limites de cada princípio.
+
 ## R08 Cores e temas
 
 - **UX-031 (R08):** Definir cores por papéis semânticos e concentrar destaque nas prioridades.
@@ -102,6 +104,8 @@ Cada regra tem uma família principal única. Outras relações podem ser regist
 
 - **UX-052 (R15):** Relatar apenas verificações efetivamente realizadas e distinguir resultado observado, expectativa e pendência.
 - **UX-053 (R15):** Entregar a ligação entre requisito, decisão, regra e critério de aceite, com limitações materiais explícitas.
+
+- **UX-058 (R15):** Fazer a triagem dos métodos do acervo, aplicar os procedimentos pertinentes e vincular método, decisão, aceite e evidência, sem tratar exemplos, pontuações ou receitas como resultados ou normas universais.
 
 ## Qualidade visual e direção estética
 

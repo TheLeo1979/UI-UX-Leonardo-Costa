@@ -1,0 +1,173 @@
+{
+  "versao": "0.3.0-especificacao",
+  "procedimentos": [
+    {
+      "id": "PROC-01",
+      "quando": "Descoberta com usuários",
+      "obrigacao": "Perguntar por episódio concreto, contexto, ações, alternativa usada e consequência antes de apresentar a solução",
+      "verificacao": "Roteiro sem perguntas indutivas; relatos identificados como relatos, não observação direta",
+      "relacoes": "UX-049/051; mom-test"
+    },
+    {
+      "id": "PROC-02",
+      "quando": "Definição de produto ou jornada",
+      "obrigacao": "Formular o progresso desejado pela pessoa sem depender do nome da solução; registrar alternativas, inclusive improvisos e não agir",
+      "verificacao": "Problema compreensível sem citar funcionalidades",
+      "relacoes": "UX-049; jobs-to-be-done"
+    },
+    {
+      "id": "PROC-03",
+      "quando": "Escolha entre soluções relevantes",
+      "obrigacao": "Relacionar resultado pretendido, oportunidade, soluções alternativas e teste da incerteza",
+      "verificacao": "Encadeamento explícito; separar oportunidades de funcionalidades",
+      "relacoes": "UX-051/053; continuous-discovery"
+    },
+    {
+      "id": "PROC-04",
+      "quando": "Evidência insuficiente e risco material",
+      "obrigacao": "Priorizar suposições por impacto e incerteza; testar primeiro o que pode invalidar a decisão",
+      "verificacao": "Suposição, consequência do erro, evidência disponível e investigação escolhida",
+      "relacoes": "UX-051; lean-ux"
+    },
+    {
+      "id": "PROC-05",
+      "quando": "Experimento de produto",
+      "obrigacao": "Definir público, mudança, comportamento esperado, medida, período e decisão antes de observar o resultado",
+      "verificacao": "Plano datado; expectativa separada do resultado; conclusão limitada pelo método",
+      "relacoes": "UX-052/053; lean-ux, cro-methodology"
+    },
+    {
+      "id": "PROC-06",
+      "quando": "Validação com protótipo",
+      "obrigacao": "Escolher fidelidade pela dúvida; tornar claro o que é simulação; avaliar tarefas sem ensinar o caminho",
+      "verificacao": "Protocolo, tarefas e registro das intervenções; nunca chamar protótipo de produto operacional",
+      "relacoes": "UX-048/052; design-sprint"
+    },
+    {
+      "id": "PROC-07",
+      "quando": "Produto em evolução",
+      "obrigacao": "Definir quando rever oportunidades e hipóteses, com responsável e eventos que disparam nova pesquisa",
+      "verificacao": "Registro de revisão e próxima ação; cadência acordada, sem impor reunião semanal universal",
+      "relacoes": "UX-053; continuous-discovery"
+    },
+    {
+      "id": "PROC-08",
+      "quando": "Auditoria de interface",
+      "obrigacao": "Registrar achado por tela/estado, consequência, evidência, heurística, gravidade e recomendação",
+      "verificacao": "Achados reproduzíveis; gravidade justificada e incerteza explícita",
+      "relacoes": "UX-052/056; ux-heuristics"
+    },
+    {
+      "id": "PROC-09",
+      "quando": "Heurísticas em conflito",
+      "obrigacao": "Resolver pela tarefa, risco, frequência e acesso; documentar a concessão",
+      "verificacao": "Alternativas comparadas e critério usado; não maximizar uma heurística isolada",
+      "relacoes": "UX-053; ux-heuristics"
+    },
+    {
+      "id": "PROC-10",
+      "quando": "Falha de compreensão ou ação",
+      "obrigacao": "Investigar sinalizadores, mapeamento, restrições e feedback antes de atribuir o problema à pessoa",
+      "verificacao": "Revisão do caminho de ação e da compreensão do resultado",
+      "relacoes": "UX-023/035; design-everyday-things"
+    },
+    {
+      "id": "PROC-11",
+      "quando": "Sistema visual",
+      "obrigacao": "Usar papéis e escalas coerentes; verificar hierarquia também sem depender da cor",
+      "verificacao": "Comparação com conteúdo real, contraste e prioridade perceptiva",
+      "relacoes": "UX-025/026/027/031; refactoring-ui"
+    },
+    {
+      "id": "PROC-12",
+      "quando": "Seleção de fonte",
+      "obrigacao": "Avaliar legibilidade, caracteres do idioma, pesos necessários, licença e custo de carregamento",
+      "verificacao": "Amostra real, caracteres críticos e estados de fallback",
+      "relacoes": "UX-027/030/054; web-typography"
+    },
+    {
+      "id": "PROC-13",
+      "quando": "Texto e layout responsivos",
+      "obrigacao": "Verificar leitura, quebras, ampliação e estabilidade durante carregamento da fonte",
+      "verificacao": "Inspeção em larguras e condições pertinentes, sem declarar aprovação só por usar clamp()",
+      "relacoes": "UX-030/056; web-typography"
+    },
+    {
+      "id": "PROC-14",
+      "quando": "Microinteração repetível",
+      "obrigacao": "Definir gatilho, regra, feedback, repetição, término e comportamento do mesmo gesto em modos diferentes",
+      "verificacao": "Cenários de repetição, falha, cancelamento e mudança de modo",
+      "relacoes": "UX-011/012/037; microinteractions"
+    },
+    {
+      "id": "PROC-15",
+      "quando": "Ajuda adaptativa ou personalização",
+      "obrigacao": "Manter ações reconhecíveis e forma de recuperar ajuda; não inferir competência apenas pela contagem de uso",
+      "verificacao": "Teste de retorno após intervalo, acessibilidade e controle da adaptação",
+      "relacoes": "UX-013/020/035; microinteractions"
+    },
+    {
+      "id": "PROC-16",
+      "quando": "Mensagens, instruções e CTA",
+      "obrigacao": "Usar vocabulário do público e explicar resultado ou próximo passo; preservar informações necessárias",
+      "verificacao": "Leitura no contexto da tarefa; erro informa correção e ação informa consequência",
+      "relacoes": "UX-019/021/023; made-to-stick, technical-documentation"
+    },
+    {
+      "id": "PROC-17",
+      "quando": "Ativação e retenção",
+      "obrigacao": "Diagnosticar capacidade, motivação e momento do aviso antes de aumentar notificações ou recompensas",
+      "verificacao": "Hipótese ligada a benefício real; controle de frequência e saída compreensível",
+      "relacoes": "UX-041/053; improve-retention, hooked-ux"
+    },
+    {
+      "id": "PROC-18",
+      "quando": "Oferta, cobrança e persuasão",
+      "obrigacao": "Manter condições, preço, consentimento e cancelamento compreensíveis; exigir evidência para prova social e escassez",
+      "verificacao": "Inspeção das afirmações, escolhas e saída; nenhuma evidência fabricada",
+      "relacoes": "UX-023/048; influence-psychology, ux-heuristics"
+    },
+    {
+      "id": "PROC-19",
+      "quando": "Decisão arquitetural com impacto futuro",
+      "obrigacao": "Registrar alternativas, consequências e reversibilidade; separar política de negócio de detalhes de apresentação e integração quando houver benefício concreto",
+      "verificacao": "Contratos e dependências coerentes com a decisão; sem camadas cerimoniais",
+      "relacoes": "UX-047/056; clean-architecture, pragmatic-programmer"
+    },
+    {
+      "id": "PROC-20",
+      "quando": "Extração de componente ou módulo",
+      "obrigacao": "Criar abstração por responsabilidade compartilhada e variação conhecida; evitar esconder complexidade em interfaces frágeis",
+      "verificacao": "Exemplos de uso e alteração; comparação com solução direta",
+      "relacoes": "UX-047; software-design-philosophy, clean-code"
+    },
+    {
+      "id": "PROC-21",
+      "quando": "Refatoração de fluxo existente",
+      "obrigacao": "Identificar comportamento a preservar, criar verificação relevante e aplicar transformações pequenas",
+      "verificacao": "Evidência anterior/posterior; mudança funcional explicitamente separada",
+      "relacoes": "UX-056; working-with-legacy-code, refactoring-patterns"
+    },
+    {
+      "id": "PROC-22",
+      "quando": "Suspeita de lentidão",
+      "obrigacao": "Medir contexto, caminho crítico e gargalo antes de otimizar; fixar orçamento pertinente ao produto",
+      "verificacao": "Medidas comparáveis e ambiente registrado; não inferir desempenho de aparência fluida",
+      "relacoes": "UX-052/056; high-perf-browser"
+    },
+    {
+      "id": "PROC-23",
+      "quando": "Integração assíncrona ou rede instável",
+      "obrigacao": "Definir timeout, tentativa, cancelamento, validade dos dados e recuperação; impedir duplicação de efeitos relevantes",
+      "verificacao": "Cenários de atraso, resposta fora de ordem, desconexão, repetição e falha parcial",
+      "relacoes": "UX-010/012/045; release-it, ddia-systems"
+    },
+    {
+      "id": "PROC-24",
+      "quando": "Retomada entre chats ou IAs",
+      "obrigacao": "Registrar objetivo, nível, fase, decisões, requisitos, evidências, pendências e próxima ação; conferir o estado antes de continuar",
+      "verificacao": "Outro agente consegue retomar usando os arquivos sem presumir memória compartilhada",
+      "relacoes": "UX-049/052/053; jornadas compostas"
+    }
+  ]
+}

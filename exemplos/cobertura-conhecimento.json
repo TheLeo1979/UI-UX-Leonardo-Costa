@@ -1,0 +1,392 @@
+{
+  "ficticio": true,
+  "nivel": "Pontual",
+  "descricao": "Registro ilustrativo de triagem; não é entrega nem teste de interface real.",
+  "leis": [
+    {
+      "ids": [
+        "LEI-01"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Avaliar alvo, padrão, formato, resposta, simplicidade e associação do campo.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Conferir área acionável, espaçamento, toque e teclado em tarefas reais.",
+      "evidencia": null,
+      "pendencia": "Inspeção e testes na aplicação real ainda não executados."
+    },
+    {
+      "ids": [
+        "LEI-02"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Avaliar tempo, erros, compreensão e descoberta no conjunto pertinente.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-03"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Avaliar alvo, padrão, formato, resposta, simplicidade e associação do campo.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Comparar expectativa, rótulos e comportamento; avaliar transferência de aprendizado.",
+      "evidencia": null,
+      "pendencia": "Inspeção e testes na aplicação real ainda não executados."
+    },
+    {
+      "ids": [
+        "LEI-04"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Avaliar tarefas com dados reais e intervalos; localizar exigências de memorização.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-05"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Comparar esforço da pessoa, exceções, automação e possibilidade de correção.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-06"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Avaliar alvo, padrão, formato, resposta, simplicidade e associação do campo.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Testar formatos equivalentes, ambiguidade, mensagens, limites e contrato de validação.",
+      "evidencia": null,
+      "pendencia": "Inspeção e testes na aplicação real ainda não executados."
+    },
+    {
+      "ids": [
+        "LEI-07"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Comparar estados em temas, escalas, dispositivos e condições de acesso pertinentes.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-08"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Avaliar alvo, padrão, formato, resposta, simplicidade e associação do campo.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Medir entrada até feedback e até conclusão sob condições registradas.",
+      "evidencia": null,
+      "pendencia": "Inspeção e testes na aplicação real ainda não executados."
+    },
+    {
+      "ids": [
+        "LEI-09"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Conferir hierarquia, estados, reconhecimento e identificação sem depender só da cor.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-10"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Registrar achados funcionais e percepção visual como evidências diferentes.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-11"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Inspecionar jornada completa e observar experiência e lembrança quando houver participantes.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-12"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Avaliar localização e recordação sem depender de posição; verificar ordem semântica e teclado.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-13"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Conferir correspondência entre progresso mostrado e estado persistido, inclusive erros e retorno.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-14"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Registrar critério, dados disponíveis, riscos e justificativa do que fica para depois.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-15"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Avaliar alvo, padrão, formato, resposta, simplicidade e associação do campo.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Comparar contratos, cobertura, manutenção e custo das alternativas.",
+      "evidencia": null,
+      "pendencia": "Inspeção e testes na aplicação real ainda não executados."
+    },
+    {
+      "ids": [
+        "LEI-16"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Avaliar alvo, padrão, formato, resposta, simplicidade e associação do campo.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Conferir associação de rótulo e campo, grupos e ritmo nas larguras pertinentes.",
+      "evidencia": null,
+      "pendencia": "Inspeção e testes na aplicação real ainda não executados."
+    },
+    {
+      "ids": [
+        "LEI-17"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Avaliar alvo, padrão, formato, resposta, simplicidade e associação do campo.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Comparar componentes, estados, temas e significado; verificar pistas além da cor.",
+      "evidencia": null,
+      "pendencia": "Inspeção e testes na aplicação real ainda não executados."
+    },
+    {
+      "ids": [
+        "LEI-18"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Conferir o que pertence ao grupo e quais itens uma ação afeta.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-19"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Inspecionar fluxo visual, ordem no DOM, foco e reorganização responsiva.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "LEI-20"
+      ],
+      "escopo": "Caso fictício: edição e gravação de um campo numérico existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Este ajuste preserva composição, sequência, progresso e jornada existentes; não há decisão nova relacionada a este princípio. Rever a pertinência se o escopo mudar.",
+      "decisao": "Manter campo nomeado, entrada precisa e formato inequívoco; mostrar gravação e falha com preservação do valor.",
+      "metodoDeVerificacao": "Avaliar compreensão de ícones, limites, estados e conteúdo cortado com alternativa textual.",
+      "evidencia": null,
+      "pendencia": null
+    }
+  ],
+  "metodos": [
+    {
+      "ids": [
+        "MET-51",
+        "MET-66"
+      ],
+      "escopo": "Edição e gravação de campo em produto existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Verificar contrato, feedback e preservação de comportamento.",
+      "decisao": "Ler métodos de interação e manutenção pertinentes e verificar o campo.",
+      "metodoDeVerificacao": "Conferir casos de edição válida, inválida, gravação, erro e retorno.",
+      "evidencia": null,
+      "pendencia": "Execução e avaliação na aplicação ainda pendentes."
+    },
+    {
+      "ids": [
+        "MET-01",
+        "MET-04",
+        "MET-05",
+        "MET-15",
+        "MET-19",
+        "MET-25",
+        "MET-27",
+        "MET-49",
+        "MET-53",
+        "MET-56",
+        "MET-59",
+        "MET-61"
+      ],
+      "escopo": "Edição e gravação de campo em produto existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Não há nova decisão de estratégia, crescimento, arquitetura, identidade ou pesquisa de produto no escopo deste ajuste.",
+      "decisao": "Preservar decisões existentes; não executar uma jornada ampla.",
+      "metodoDeVerificacao": "Conferir casos de edição válida, inválida, gravação, erro e retorno.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "MET-02",
+        "MET-09",
+        "MET-10",
+        "MET-11",
+        "MET-12",
+        "MET-16",
+        "MET-22",
+        "MET-23",
+        "MET-24",
+        "MET-30",
+        "MET-31",
+        "MET-32",
+        "MET-34",
+        "MET-54"
+      ],
+      "escopo": "Edição e gravação de campo em produto existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Não há nova decisão de estratégia, crescimento, arquitetura, identidade ou pesquisa de produto no escopo deste ajuste.",
+      "decisao": "Preservar decisões existentes; não executar uma jornada ampla.",
+      "metodoDeVerificacao": "Conferir casos de edição válida, inválida, gravação, erro e retorno.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "MET-03",
+        "MET-06",
+        "MET-07",
+        "MET-13",
+        "MET-14",
+        "MET-21",
+        "MET-26",
+        "MET-29",
+        "MET-39",
+        "MET-42",
+        "MET-45",
+        "MET-46",
+        "MET-47",
+        "MET-48",
+        "MET-50",
+        "MET-55",
+        "MET-58",
+        "MET-60",
+        "MET-63"
+      ],
+      "escopo": "Edição e gravação de campo em produto existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Não há nova decisão de estratégia, crescimento, arquitetura, identidade ou pesquisa de produto no escopo deste ajuste.",
+      "decisao": "Preservar decisões existentes; não executar uma jornada ampla.",
+      "metodoDeVerificacao": "Conferir casos de edição válida, inválida, gravação, erro e retorno.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "MET-08",
+        "MET-18",
+        "MET-36",
+        "MET-38",
+        "MET-40",
+        "MET-41",
+        "MET-44"
+      ],
+      "escopo": "Edição e gravação de campo em produto existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Não há nova decisão de estratégia, crescimento, arquitetura, identidade ou pesquisa de produto no escopo deste ajuste.",
+      "decisao": "Preservar decisões existentes; não executar uma jornada ampla.",
+      "metodoDeVerificacao": "Conferir casos de edição válida, inválida, gravação, erro e retorno.",
+      "evidencia": null,
+      "pendencia": null
+    },
+    {
+      "ids": [
+        "MET-43",
+        "MET-64"
+      ],
+      "escopo": "Edição e gravação de campo em produto existente.",
+      "estado": "aplicada com verificação pendente",
+      "justificativa": "Verificar contrato, feedback e preservação de comportamento.",
+      "decisao": "Ler métodos de interação e manutenção pertinentes e verificar o campo.",
+      "metodoDeVerificacao": "Conferir casos de edição válida, inválida, gravação, erro e retorno.",
+      "evidencia": null,
+      "pendencia": "Execução e avaliação na aplicação ainda pendentes."
+    },
+    {
+      "ids": [
+        "MET-17",
+        "MET-20",
+        "MET-28",
+        "MET-33",
+        "MET-35",
+        "MET-37",
+        "MET-52",
+        "MET-57",
+        "MET-62",
+        "MET-65"
+      ],
+      "escopo": "Edição e gravação de campo em produto existente.",
+      "estado": "não aplicável com motivo",
+      "justificativa": "Não há nova decisão de estratégia, crescimento, arquitetura, identidade ou pesquisa de produto no escopo deste ajuste.",
+      "decisao": "Preservar decisões existentes; não executar uma jornada ampla.",
+      "metodoDeVerificacao": "Conferir casos de edição válida, inválida, gravação, erro e retorno.",
+      "evidencia": null,
+      "pendencia": null
+    }
+  ]
+}

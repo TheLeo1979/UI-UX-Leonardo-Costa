@@ -1,6 +1,6 @@
 # Plano de desenvolvimento
 
-## Definido na versão 0.2.0-especificacao
+## Definido na versão 0.3.0-especificacao
 
 - Ponto de entrada SKILL.md com carregamento sob demanda.
 - Níveis Pontual, Incremental e Produto com entrevista, matriz, marcos e escalonamento.
@@ -9,6 +9,13 @@
 - Glossário, modelos de registro e direção visual.
 - Dois casos fictícios resolvidos com requisitos, matrizes, regras, aceite e pendências.
 - Validação estrutural reproduzível e protocolo de avaliação comportamental.
+
+## Incorporado nesta evolução
+
+- 20 leis contextualizadas, com verificação e limites.
+- 24 procedimentos de pesquisa, design e engenharia ativos.
+- 66 métodos completos e 358 referências consultáveis sem rede, sob MIT preservada.
+- Triagem obrigatória e exemplos de cobertura sem execução fictícia.
 
 ## Próximas entregas
 

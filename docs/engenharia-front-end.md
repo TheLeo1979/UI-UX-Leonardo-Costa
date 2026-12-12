@@ -19,3 +19,7 @@ Escolher verificações conforme o comportamento e o risco: regras e transforma�
 ## Entrega e evolução
 
 Conferir critérios de aceite, registrar limitações e orientar configuração e manutenção. Identificar impactos de mudanças sobre requisitos, contratos e testes. Não declarar segurança, compatibilidade ou resultado sem verificação correspondente.
+
+## Disciplina de engenharia aplicada
+
+Aplicar PROC-19 a PROC-24 de [métodos](metodos-acervo.md) quando pertinentes. Registrar decisões difíceis de reverter e fronteiras justificadas; caracterizar comportamento relevante antes de refatorar, mudar em passos pequenos e verificar regressão. Não descartar alterações preexistentes. Em migração de contrato, considerar expandir, migrar e remover somente depois da transição. Medir antes de otimizar; tratar falha parcial, expiração, cancelamento e resposta fora de ordem no contrato da interação. Não impor DDD, camadas ou framework universal a uma alteração pontual.
