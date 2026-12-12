@@ -2,7 +2,7 @@
 
 Skill de UX, UI e engenharia de front-end com levantamento obrigatório de requisitos, regras contextualizadas e verificação rastreável.
 
-**Versão 0.3.1-especificacao.** O pacote contém o ponto de entrada Agent Skills, contratos, regras, parâmetros e exemplos fictícios. Validação estrutural e avaliação do comportamento da IA são atividades diferentes; compatibilidade entre plataformas só é declarada após teste no ambiente.
+**Versão 0.4.0-especificacao.** O pacote contém o ponto de entrada Agent Skills, contratos, regras, parâmetros e exemplos fictícios. Validação estrutural e avaliação do comportamento da IA são atividades diferentes; compatibilidade entre plataformas só é declarada após teste no ambiente.
 
 ## Usar
 
@@ -12,7 +12,7 @@ O núcleo não exige biblioteca externa nem rede. Quando houver Python, o valida
 
 ## Conhecimento incorporado
 
-A versão inclui avaliação obrigatória de 20 leis de UX, 24 procedimentos e biblioteca consultável com 66 métodos e 358 referências complementares. As 56 regras anteriores são preservadas e acrescidas de UX-057 e UX-058. O acervo textual é carregado por necessidade; não exige instalação global ou rede. Livros citados pela biblioteca não foram lidos integralmente por esta incorporação.
+A versão inclui 60 regras UX, avaliação obrigatória de 20 leis, dez detalhes de interação, 24 procedimentos e biblioteca consultável com 66 métodos e 358 referências complementares. As regras anteriores foram preservadas. O acervo textual é carregado por necessidade; não exige instalação global ou rede. Livros citados pela biblioteca não foram lidos integralmente por esta incorporação.
 
 - [Vinte leis](docs/leis-ux.md)
 - [Métodos e procedimentos](docs/metodos-acervo.md)
@@ -33,6 +33,7 @@ A versão inclui avaliação obrigatória de 20 leis de UX, 24 procedimentos e b
 - [Caso fictício de fila](exemplos/fila-prioridade.md)
 - [Caso fictício de lista](exemplos/lista-vazia.md)
 - [Plano de desenvolvimento](ROADMAP.md)
+- [Avaliação da evolução 0.3.1 para 0.4.0](docs/avaliacao-040.md)
 
 ## Verificar o pacote
 
@@ -45,6 +46,12 @@ Os comandos verificam estrutura e contratos. Não certificam UX, acessibilidade 
 
 Responsável pelo produto: **Leonardo Costa**.
 
-## Detalhes de interação da versão 0.3.1
+## Detalhes de interação
 
-Dez detalhes operacionais em [guia de interação](docs/detalhes-interacao.md), com UX-059, condições, acesso, verificação e limites. Fitts, Hick e Doherty reutilizam as leis existentes. O catálogo agora contém 59 regras UX; os 24 procedimentos e o acervo anterior permanecem disponíveis.
+Dez detalhes operacionais em [guia de interação](docs/detalhes-interacao.md), com UX-059, condições, acesso, verificação e limites. Fitts, Hick e Doherty reutilizam as leis existentes; os 24 procedimentos e o acervo anterior permanecem disponíveis.
+
+## Seleção e integração de componentes
+
+A versão 0.4.0 integra 20 princípios de uso de bibliotecas, com cinco fontes, limites de cobertura e UX-060. O catálogo agora tem 60 regras UX. O [guia de bibliotecas](docs/bibliotecas-componentes.md) aprofunda dependências, registry, hidratação, estado, foco, movimento, CSS e alvos web/nativo. O módulo distribui sínteses próprias, sem componentes das cinco fontes.
+
+O [aprofundamento de padrões Vengeance](docs/padroes-vengeance.md) adiciona dez critérios práticos de compartilhamento, expansão, FAQs, tooltips e conferência de registry às regras já existentes. São critérios condicionais, sem exigir o uso da biblioteca.

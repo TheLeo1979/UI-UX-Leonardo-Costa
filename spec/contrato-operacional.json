@@ -1,5 +1,5 @@
 {
-  "versao": "0.3.1-especificacao",
+  "versao": "0.4.0-especificacao",
   "natureza": "Contrato de comportamento do produto: levantamento de requisitos, experiência, interface e engenharia de front-end.",
   "regraCentral": "Aplicar as regras operacionais pertinentes ao contexto do projeto. Cada regra deve ter condição de aplicação, obrigação, justificativa e verificação. Registrar conflitos, exceções e pendências; não declarar execução sem evidência.",
   "entrevista": {
@@ -461,7 +461,8 @@
       "verificacao": "Cada ferramenta tem finalidade; uso indicado não é confundido com execução ou domínio de todo o serviço.",
       "regras": [
         "UX-048",
-        "UX-054"
+        "UX-054",
+        "UX-060"
       ]
     },
     {
@@ -1063,6 +1064,11 @@
       "id": "UX-059",
       "familia": "R11",
       "obrigacao": "Avaliar os dez detalhes de interação pertinentes ao escopo, explicitar interpretações ambíguas e vincular feedback, estados, foco, movimento reduzido e verificação à tarefa, sem impor efeitos decorativos nem prazo universal de 400 ms."
+    },
+    {
+      "id": "UX-060",
+      "familia": "R14",
+      "obrigacao": "Ao selecionar ou integrar componentes externos, avaliar os princípios de bibliotecas pertinentes e verificar origem, licença, compatibilidade, contrato funcional, acesso e desempenho, distinguindo demonstração, uso em aplicação e redistribuição."
     }
   ],
   "glossario": {
@@ -1147,6 +1153,7 @@
       ],
       "semMemoria": "Salvar cobertura e continuidade no projeto quando possível; sem escrita, entregar registro em texto. Não presumir memória entre IAs."
     },
-    "detalhes": "spec/detalhes-interacao.json"
+    "detalhes": "spec/detalhes-interacao.json",
+    "bibliotecas": "spec/bibliotecas-ui.json"
   }
 }

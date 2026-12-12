@@ -1,6 +1,6 @@
 # Plano de desenvolvimento
 
-## Definido na versão 0.3.1-especificacao
+## Definido na versão 0.4.0-especificacao
 
 - Ponto de entrada SKILL.md com carregamento sob demanda.
 - Níveis Pontual, Incremental e Produto com entrevista, matriz, marcos e escalonamento.
@@ -27,6 +27,10 @@
 
 O pacote agora tem entrada de Agent Skills; isso não prova instalação ou comportamento em toda IA. Exemplos resolvidos e validação estrutural não equivalem a testes com usuários ou comparação de qualidade entre modelos.
 
-## Versão 0.3.1
+## Detalhes e bibliotecas na versão atual
 
 Dez detalhes de interação integrados ao fluxo e contrato, preservando as vinte leis, os métodos e as referências anteriores. Avaliação comportamental em interfaces reais e entre modelos continua pendente.
+
+Cinco bibliotecas de referência e 20 princípios integrados à seleção e à engenharia de componentes. Acesso fechado e conteúdo pago não foram coletados; exemplos de fornecedor não certificam UX, acessibilidade ou desempenho do produto.
+
+A [avaliação comparativa](docs/avaliacao-040.md) registra preservação, ganhos documentais e limites. Melhoria de especificação não deve ser relatada como resultado medido com usuários ou entre modelos.

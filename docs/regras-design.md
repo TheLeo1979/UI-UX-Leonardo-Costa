@@ -102,6 +102,8 @@ Cada regra tem uma família principal única. Outras relações podem ser regist
 - **UX-048 (R14):** Revisar saídas de IA e verificar comportamento; documentar testes não executados.
 - **UX-054 (R14):** Selecionar ferramentas e assets pela necessidade, disponibilidade e licença; não presumir fornecedor ou acesso.
 
+- **UX-060 (R14):** Ao selecionar ou integrar componentes externos, avaliar os princípios de bibliotecas pertinentes e verificar origem, licença, compatibilidade, contrato funcional, acesso e desempenho, distinguindo demonstração, uso em aplicação e redistribuição.
+
 ## R15 Entrega, portfólio e evidência
 
 - **UX-052 (R15):** Relatar apenas verificações efetivamente realizadas e distinguir resultado observado, expectativa e pendência.

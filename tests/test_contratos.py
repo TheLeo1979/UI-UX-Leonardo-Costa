@@ -81,5 +81,14 @@ class Contratos(unittest.TestCase):
  def test_rejeita_doherty_sem_relacao(self):
   self.mutate('spec/detalhes-interacao.json',lambda c:c['detalhes'][9].update(leisRelacionadas=[]))
   self.assertTrue(any('lei existente não reutilizada' in e for e in validator.validate(self.root)))
+ def test_rejeita_biblioteca_sem_cobertura(self):
+  self.mutate('spec/bibliotecas-ui.json',lambda c:c['fontes'][4].update(cobertura=''))
+  self.assertTrue(any('cobertura ausente' in e for e in validator.validate(self.root)))
+ def test_rejeita_fonte_biblioteca_desconhecida(self):
+  self.mutate('spec/bibliotecas-ui.json',lambda c:c['principios'][0]['fontes'].append('INEXISTENTE'))
+  self.assertTrue(any('fonte desconhecida' in e for e in validator.validate(self.root)))
+ def test_rejeita_componentes_restritos_no_modulo(self):
+  self.mutate('spec/bibliotecas-ui.json',lambda c:c.update(codigoDeTerceirosEmbutidoNesteModulo=True))
+  self.assertTrue(any('não deve redistribuir' in e for e in validator.validate(self.root)))
 
 if __name__=='__main__':unittest.main()

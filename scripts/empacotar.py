@@ -25,5 +25,5 @@ def package(output):
 
 if __name__=='__main__':
  parser=argparse.ArgumentParser(description=__doc__)
- parser.add_argument('--output',default=str(ROOT.parent/'UI-UX-Leonardo-Costa-0.3.1.zip'))
+ parser.add_argument('--output',default=str(ROOT.parent/'UI-UX-Leonardo-Costa-0.4.0.zip'))
  print(json.dumps(package(parser.parse_args().output),ensure_ascii=True))

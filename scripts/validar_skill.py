@@ -53,7 +53,7 @@ def validate(root=ROOT, strict_folder=False):
  quality=get('spec/criterios-qualidade.json')
  req_model=get('spec/modelos/requisito.json');rule_model=get('spec/modelos/regra.json')
  if not all(x is not None for x in [contract,params,quality,req_model,rule_model]):return errors
- check(contract.get('versao')=='0.3.1-especificacao','Versão do contrato divergente')
+ check(contract.get('versao')=='0.4.0-especificacao','Versão do contrato divergente')
  check(params.get('versao')==quality.get('versao')==contract.get('versao'),'Versões estruturadas divergentes')
  families=contract.get('familiasDeRegras',[]);rules=contract.get('regrasUX',[])
  famids=[f['id'] for f in families];ruleids=[r['id'] for r in rules]
@@ -113,6 +113,23 @@ def validate(root=ROOT, strict_folder=False):
   for did,expected in [('DET-08','LEI-01'),('DET-09','LEI-02'),('DET-10','LEI-08')]:
    linked=next((x for x in items if x['id']==did),{})
    check(linked.get('leisRelacionadas')==[expected],f'{did}: lei existente não reutilizada')
+ libraries=get('spec/bibliotecas-ui.json')
+ if libraries:
+  check(libraries.get('versao')==contract['versao'],'Versão das bibliotecas divergente')
+  sources=libraries.get('fontes',[]);sourceids=[s['id'] for s in sources]
+  expected={'FONTE-VENGEANCE','FONTE-ANIMATE','FONTE-UIVERSE','FONTE-FORGE','FONTE-UILORA'}
+  check(set(sourceids)==expected and len(sourceids)==5,'Cinco bibliotecas ausentes ou repetidas')
+  principles=libraries.get('principios',[]);ids=[x['id'] for x in principles]
+  check(set(ids)=={f'BIB-{i:02}' for i in range(1,21)} and len(ids)==20,'Princípios de bibliotecas ausentes ou repetidos')
+  check('UX-060' in ruleids and contract.get('conhecimentoAplicado',{}).get('bibliotecas')=='spec/bibliotecas-ui.json','Bibliotecas sem integração ao contrato')
+  check(libraries.get('codigoDeTerceirosEmbutidoNesteModulo') is False,'Módulo não deve redistribuir componentes restritos')
+  for source in sources:
+   check(all(source.get(k) for k in ['nome','url','licenca','cobertura','aplicacao']),f'{source["id"]}: origem, licença ou cobertura ausente')
+   check(source.get('codigoIncluidoNoProduto') is False,f'{source["id"]}: componentes não autorizados no módulo')
+  for principle in principles:
+   check(all(principle.get(k) for k in ['titulo','quando','obrigacao','verificacao','limite','fontes']),f'{principle["id"]}: princípio incompleto')
+   check(set(principle.get('fontes',[]))<=set(sourceids),f'{principle["id"]}: fonte desconhecida')
+   check(set(principle.get('regrasRelacionadas',[]))<=set(ruleids),f'{principle["id"]}: regra desconhecida')
  doc=(root/'docs/regras-design.md').read_text(encoding='utf-8')
  documented=re.findall(r'\*\*(UX-\d{3}) \((R\d{2})\):\*\*\s*([^\n]+)',doc)
  check(Counter(x[0] for x in documented)==Counter(ruleids),'Documento e catálogo UX divergem')

@@ -17,7 +17,7 @@ ChatGPT, Claude, Codex e outros agentes de desenvolvimento terão adaptações d
 
 Não presumir terminal, rede, runtime, conector ou fornecedor específico. Declarar o que foi possível executar e o que ficou pendente. O pacote só será anunciado como compatível após verificação no ambiente correspondente.
 
-## Empacotamento e verificação da versão 0.3.1
+## Empacotamento e verificação da versão 0.4.0
 
 O pacote padrão tem SKILL.md e arquivos relativos. A pasta instalada deve chamar-se `ui-ux-leonardo-costa`; o título público permanece inalterado. O ZIP de distribuição usa essa pasta na raiz. Um arquivo de entrada válido não garante suporte nativo em todo produto.
 
